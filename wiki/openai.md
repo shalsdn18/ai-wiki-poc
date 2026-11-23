@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 AI 모델의 역량 추출을 방지하기 위한 다층적 접근 방식을 개발하고 있으며, GPT-6 Astra 모델은 금융 연구에서 향상된 성능을 보였습니다. 또한, 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench를 도입했습니다.",
+  "current_state": "Perplexity는 AI 모델의 발전을 측정하는 방법으로, 개발자들이 새로운 역량을 평가하는 데 있어 공통된 접근 방식을 확립하는 데 도움을 줄 수 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -541,14 +541,27 @@
         "openai-c1a2af93db54bfcf7c21"
       ],
       "summary": "OpenAI는 최근 AI 모델의 역량 추출을 방지하기 위한 새로운 보안 접근 방식을 발표했으며, 금융 연구 분야에서 GPT-6 Astra의 개선된 성능을 확인했습니다. 또한, 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench를 소개했습니다."
+    },
+    {
+      "published_at": "2026-11-22T00:00:00+00:00",
+      "source_ids": [
+        "openai-1a10f1676d46fc01a909"
+      ],
+      "summary": "Perplexity는 AI 모델의 진행 상황을 측정하는 데 사용되어 왔으며, 그 중요성이 계속해서 강조되고 있습니다."
     }
   ],
   "key_facts": [
-    "OpenAI는 적대적 증류(adversarial distillation)에 맞서기 위해 모델 훈련, 보호 조치, 탐지 및 집행을 결합한 다층적 접근 방식을 사용합니다.",
-    "Hebbia는 GPT-6 Astra를 금융 연구에 테스트했으며, 소스 범위, 인용 관련성 및 발표 품질에서 개선을 확인했습니다.",
-    "MedChemBench는 AI 모델이 분자 구조를 해석하고, 실험적 증거를 추론하며, 초기 신약 개발에서 화합물을 선택하는 능력을 평가합니다."
+    "Perplexity는 AI 모델의 발전을 측정합니다.",
+    "Perplexity는 개발자들이 새로운 역량을 평가하기 위한 공유된 접근 방식을 확립하는 데 기여할 수 있습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-22T00:00:00+00:00",
+      "source_ids": [
+        "openai-1a10f1676d46fc01a909"
+      ],
+      "summary": "Perplexity가 AI 모델 평가에 있어 개발자들 간의 공유된 접근 방식을 구축하는 데 잠재적으로 도움이 될 수 있다는 점이 강조되었습니다."
+    },
     {
       "published_at": "2026-11-20T10:00:00+00:00",
       "source_ids": [
@@ -586,17 +599,6 @@
         "openai-da30645137037f0052cd"
       ],
       "summary": "풀 리퀘스트 워크플로우에서 PR 스캔 결과를 검토하는 시연이 제공되었습니다."
-    },
-    {
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source_ids": [
-        "openai-9342dbf934e428aa00c1",
-        "openai-a890a236270cc5e31862",
-        "openai-17b7a2b39f098895a220",
-        "openai-82fe289fe466dcc1d4f7",
-        "openai-da30645137037f0052cd"
-      ],
-      "summary": "감독 보안 조사를 위한 Daybreak Red의 배포 참조 아키텍처가 공개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -693,6 +695,7 @@
     "80bb9ce908f57e4ec0dbef6e830ab0f0aeaf05c75d3318d110fac549d2f0f8bc",
     "8539e273b47da9492f120888e827cf67641389605e550587344ee150a2e3b570",
     "85d953a63c4281f0caa98bc15c1774c8bec272cb7e6f1d5029feec8b11588d47",
+    "86f350cd5c50e9bd4ea9e583815a562c53f7d12bd242dc7787a1b14f90c6ff2f",
     "871d82bfdb087d7f4fb90fbc2211fba2eaa482e1d78218d33dcd5a2ad005230e",
     "8740ad58255f90886ffa9f687077ed6d2e2b8d7c70bb86a33ebbf8ba827350a9",
     "8891809adc5d5ee604ada9201859f831138e354e7e7027fddc7d74f9e8c66df9",
@@ -800,21 +803,20 @@
 
 ## 현재 상태
 
-OpenAI는 AI 모델의 역량 추출을 방지하기 위한 다층적 접근 방식을 개발하고 있으며, GPT-6 Astra 모델은 금융 연구에서 향상된 성능을 보였습니다. 또한, 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench를 도입했습니다.
+Perplexity는 AI 모델의 발전을 측정하는 방법으로, 개발자들이 새로운 역량을 평가하는 데 있어 공통된 접근 방식을 확립하는 데 도움을 줄 수 있습니다.
 
 ## 핵심 정보
 
-- OpenAI는 적대적 증류(adversarial distillation)에 맞서기 위해 모델 훈련, 보호 조치, 탐지 및 집행을 결합한 다층적 접근 방식을 사용합니다.
-- Hebbia는 GPT-6 Astra를 금융 연구에 테스트했으며, 소스 범위, 인용 관련성 및 발표 품질에서 개선을 확인했습니다.
-- MedChemBench는 AI 모델이 분자 구조를 해석하고, 실험적 증거를 추론하며, 초기 신약 개발에서 화합물을 선택하는 능력을 평가합니다.
+- Perplexity는 AI 모델의 발전을 측정합니다.
+- Perplexity는 개발자들이 새로운 역량을 평가하기 위한 공유된 접근 방식을 확립하는 데 기여할 수 있습니다.
 
 ## 최근 변경 사항
 
+- 2026년 11월 22일 09:00 — Perplexity가 AI 모델 평가에 있어 개발자들 간의 공유된 접근 방식을 구축하는 데 잠재적으로 도움이 될 수 있다는 점이 강조되었습니다. (출처: openai-1a10f1676d46fc01a909)
 - 2026년 11월 20일 19:00 — 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench가 소개되었습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
 - 2026년 11월 20일 19:00 — OpenAI는 적대적 증류에 대응하기 위한 새로운 다층적 보안 접근 방식을 도입했습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
 - 2026년 11월 20일 19:00 — GPT-6 Astra 모델이 금융 연구에서 소스 범위, 인용 관련성, 발표 품질 면에서 개선된 성능을 보였습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
 - 2026년 11월 19일 17:00 — 풀 리퀘스트 워크플로우에서 PR 스캔 결과를 검토하는 시연이 제공되었습니다. (출처: openai-9342dbf934e428aa00c1, openai-a890a236270cc5e31862, openai-17b7a2b39f098895a220, openai-82fe289fe466dcc1d4f7, openai-da30645137037f0052cd)
-- 2026년 11월 19일 17:00 — 감독 보안 조사를 위한 Daybreak Red의 배포 참조 아키텍처가 공개되었습니다. (출처: openai-9342dbf934e428aa00c1, openai-a890a236270cc5e31862, openai-17b7a2b39f098895a220, openai-82fe289fe466dcc1d4f7, openai-da30645137037f0052cd)
 
 ## 변경 이력
 
@@ -876,3 +878,4 @@ OpenAI는 AI 모델의 역량 추출을 방지하기 위한 다층적 접근 방
 - 2026년 11월 18일 19:00 — 최근 OpenAI는 AI의 사회적 영향과 인간 통제 유지 방안, AI 연구 가속화에 기여하는 코딩 에이전트의 역할, 기업 고객의 AI 솔루션 도입 사례, 그리고 AI 위험 관리 및 보안 기술에 대한 다양한 업데이트를 발표했습니다. 이는 AI의 발전과 그에 따른 사회적, 기술적 과제에 대한 OpenAI의 지속적인 노력을 보여줍니다. (출처: openai-184d931227f2504de1a3, openai-58da586369f33999eb92, openai-53d809d7420a3923e8ba, openai-67952d9a918d2536a7bf, openai-99be0c0a7e074380d1a5)
 - 2026년 11월 19일 17:00 — 제공된 정보는 OpenAI의 최근 발표 및 시연에 기반합니다. (출처: openai-9342dbf934e428aa00c1, openai-a890a236270cc5e31862, openai-17b7a2b39f098895a220, openai-82fe289fe466dcc1d4f7, openai-da30645137037f0052cd)
 - 2026년 11월 20일 19:00 — OpenAI는 최근 AI 모델의 역량 추출을 방지하기 위한 새로운 보안 접근 방식을 발표했으며, 금융 연구 분야에서 GPT-6 Astra의 개선된 성능을 확인했습니다. 또한, 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench를 소개했습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
+- 2026년 11월 22일 09:00 — Perplexity는 AI 모델의 진행 상황을 측정하는 데 사용되어 왔으며, 그 중요성이 계속해서 강조되고 있습니다. (출처: openai-1a10f1676d46fc01a909)
