@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google Connected Apps는 연말 작업을 간소화하기 위해 출시되었으며, 사용자는 검색에서 식료품, 신용 점수, 주택 서비스를 직접 관리할 수 있습니다.",
+  "current_state": "Google은 Gemini 모델의 활용을 확장하고 있으며, 새로운 도구인 Gemini Canvas를 출시하고 Google 검색에 개인화된 인텔리전스 기능을 도입하여 사용자 경험을 개선하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -261,15 +261,50 @@
         "gemini-e75dee93f69f4b7eaa0f"
       ],
       "summary": "이 기능은 2026년 11월에 세부 정보가 공개되었습니다."
+    },
+    {
+      "published_at": "2026-11-23T18:00:00+00:00",
+      "source_ids": [
+        "gemini-17a4c12938fd3e486763",
+        "gemini-930259be17ccb09d7c21",
+        "gemini-4f5fe20de68e9dfdec37"
+      ],
+      "summary": "Google은 Gemini 모델의 지속적인 발전과 함께, 새로운 도구와 검색 기능의 통합을 통해 사용자에게 혁신적이고 개인화된 경험을 제공하기 위해 노력하고 있습니다."
     }
   ],
   "key_facts": [
-    "Google Connected Apps는 연말 작업을 간소화합니다.",
-    "사용자는 검색에서 식료품을 관리할 수 있습니다.",
-    "사용자는 검색에서 신용 점수를 관리할 수 있습니다.",
-    "사용자는 검색에서 주택 서비스를 관리할 수 있습니다."
+    "빌더들은 Gemini 4 Hydrogen을 사용하여 가상 환경, 대화형 장면 및 모델 비교를 만들고 있습니다.",
+    "Google Gemini Canvas는 생산성을 높이고, 웹 앱을 구축하며, 맞춤형 학습 도구를 만들고, 글쓰기를 개선하는 데 사용될 수 있습니다.",
+    "Google 검색은 Google Wallet, Google Drive, GMail, Google Photos, Google Calendar와 같은 앱과 연동되는 \"Personal Intelligence\"를 통해 더욱 맞춤화되고 있습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-23T18:00:00+00:00",
+      "source_ids": [
+        "gemini-17a4c12938fd3e486763",
+        "gemini-930259be17ccb09d7c21",
+        "gemini-4f5fe20de68e9dfdec37"
+      ],
+      "summary": "Google 검색에 \"Personal Intelligence\" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다."
+    },
+    {
+      "published_at": "2026-11-23T18:00:00+00:00",
+      "source_ids": [
+        "gemini-17a4c12938fd3e486763",
+        "gemini-930259be17ccb09d7c21",
+        "gemini-4f5fe20de68e9dfdec37"
+      ],
+      "summary": "Google Gemini Canvas라는 새로운 도구가 출시되어 생산성 향상을 위한 다양한 기능을 제공합니다."
+    },
+    {
+      "published_at": "2026-11-23T18:00:00+00:00",
+      "source_ids": [
+        "gemini-17a4c12938fd3e486763",
+        "gemini-930259be17ccb09d7c21",
+        "gemini-4f5fe20de68e9dfdec37"
+      ],
+      "summary": "Gemini 4 Hydrogen을 활용한 빌더들의 새로운 프로젝트들이 공개되었습니다."
+    },
     {
       "published_at": "2026-11-20T18:00:00+00:00",
       "source_ids": [
@@ -284,32 +319,6 @@
         "gemini-efdbd6c83627cffee94d"
       ],
       "summary": "다른 AI 앱에서 Gemini로 채팅 기록을 전송하는 기능이 추가되었습니다."
-    },
-    {
-      "published_at": "2026-11-19T20:30:00+00:00",
-      "source_ids": [
-        "gemini-a89c20fefc5a11322a22",
-        "gemini-efdbd6c83627cffee94d"
-      ],
-      "summary": "Mac에서 Gemini를 사용하여 반복적인 작업을 처리할 수 있게 되었습니다."
-    },
-    {
-      "published_at": "2026-11-18T21:00:00+00:00",
-      "source_ids": [
-        "gemini-be0aed2f51056a6d6c6f",
-        "gemini-a261d2eee241a886eda0",
-        "gemini-0191a8cf5007a7e305ee"
-      ],
-      "summary": "Genie 4가 출시되었습니다."
-    },
-    {
-      "published_at": "2026-11-18T21:00:00+00:00",
-      "source_ids": [
-        "gemini-be0aed2f51056a6d6c6f",
-        "gemini-a261d2eee241a886eda0",
-        "gemini-0191a8cf5007a7e305ee"
-      ],
-      "summary": "Gemini 앱이 저사양 Android 기기에서 사용 가능해졌습니다."
     }
   ],
   "seen_hashes": [
@@ -321,6 +330,7 @@
     "0fad29ea3ad78fa0535e03e17553c2f6f057483f2b8e6fedf08292cf6a9ad37d",
     "1271c9e586091565823bd00c10965cb0e6f897e428aafcc8f132a0fe8d8025ea",
     "132301249d811076bce85255753d9a5eb8e4f435965538f8d63e40fe65782e4d",
+    "1451c09ac5173dc5eb85b66123983aaf4801e6fe4f36b85cd2fd202fc17d2bb8",
     "1521f48d60e8c05208662bef3d7170101df2b1071e78e834b90095cdcc310a3b",
     "1b78aea5c3a7de7a7f3d82fd60d26c390cbbd186e1964ed55ae0fa4abb6152c4",
     "1bdd9bdc4979df1e41056facfaf34c9b5848ac913b9aecabfec455343f1dde81",
@@ -347,6 +357,7 @@
     "79eeed36296fbc9a422ad5aaf7d249edf910ef54e00fba0bb8dee0d95b129be0",
     "7a5d5a2acef7650d6516ebbe7b25b33fb17e2f5484c2d94ebd5ac2db18cee0ac",
     "7d75fe3aad8d72a1bd08a31ea1892e11e1869a4344d00d0873d8a9084880a871",
+    "7f2c424d8b571808acf3dc5c4755de93691fd2654b68f7163fdcdb987f46f332",
     "87640befa7b2b5323e0d649508df6e35869e587e9ac0961ca6ddabf6b1707f1d",
     "8db64e32da73abd6e8a11ec574f2c8b0870d3b54a1202b2aaec763612105a77e",
     "90428287e7330dda1013088381e0035cd878f0020ba20bc9f71cbb464e22c6e5",
@@ -355,6 +366,7 @@
     "9c4cb20f07b4f41261caa5354a0df199b53a536fc5284243f36041924282386c",
     "9f824760b9154289f1664ddf9907bbec54c501949a6bef878284dbd17de09cd0",
     "a0a65f60417ae57b92c0f97917dff28b8f2b51d10d439fc9a8b8bf0db1e4981b",
+    "a1255b7b44600d73644a0b001abedc95960647afb2ca45e0631112b70f660e62",
     "a4ae59de1aa6058b3218dca01912a66f8562477f0c1685e35da525d1610b06a2",
     "ab35c6c99ff4c7ff2451b64f4d658516d56224d88f7d7b4269bbf7738830d387",
     "ab5cf89a39fd6f0c46224a6c910638bcc1b45ac2c85c2b2994785db91fe414fe",
@@ -383,22 +395,21 @@
 
 ## 현재 상태
 
-Google Connected Apps는 연말 작업을 간소화하기 위해 출시되었으며, 사용자는 검색에서 식료품, 신용 점수, 주택 서비스를 직접 관리할 수 있습니다.
+Google은 Gemini 모델의 활용을 확장하고 있으며, 새로운 도구인 Gemini Canvas를 출시하고 Google 검색에 개인화된 인텔리전스 기능을 도입하여 사용자 경험을 개선하고 있습니다.
 
 ## 핵심 정보
 
-- Google Connected Apps는 연말 작업을 간소화합니다.
-- 사용자는 검색에서 식료품을 관리할 수 있습니다.
-- 사용자는 검색에서 신용 점수를 관리할 수 있습니다.
-- 사용자는 검색에서 주택 서비스를 관리할 수 있습니다.
+- 빌더들은 Gemini 4 Hydrogen을 사용하여 가상 환경, 대화형 장면 및 모델 비교를 만들고 있습니다.
+- Google Gemini Canvas는 생산성을 높이고, 웹 앱을 구축하며, 맞춤형 학습 도구를 만들고, 글쓰기를 개선하는 데 사용될 수 있습니다.
+- Google 검색은 Google Wallet, Google Drive, GMail, Google Photos, Google Calendar와 같은 앱과 연동되는 "Personal Intelligence"를 통해 더욱 맞춤화되고 있습니다.
 
 ## 최근 변경 사항
 
+- 2026년 11월 24일 03:00 — Google 검색에 "Personal Intelligence" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
+- 2026년 11월 24일 03:00 — Google Gemini Canvas라는 새로운 도구가 출시되어 생산성 향상을 위한 다양한 기능을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
+- 2026년 11월 24일 03:00 — Gemini 4 Hydrogen을 활용한 빌더들의 새로운 프로젝트들이 공개되었습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 - 2026년 11월 21일 03:00 — Google Connected Apps가 새로 출시되어 검색 내에서 연말 작업을 처리하는 새로운 방법을 제공합니다. (출처: gemini-e75dee93f69f4b7eaa0f)
 - 2026년 11월 20일 05:30 — 다른 AI 앱에서 Gemini로 채팅 기록을 전송하는 기능이 추가되었습니다. (출처: gemini-a89c20fefc5a11322a22, gemini-efdbd6c83627cffee94d)
-- 2026년 11월 20일 05:30 — Mac에서 Gemini를 사용하여 반복적인 작업을 처리할 수 있게 되었습니다. (출처: gemini-a89c20fefc5a11322a22, gemini-efdbd6c83627cffee94d)
-- 2026년 11월 19일 06:00 — Genie 4가 출시되었습니다. (출처: gemini-be0aed2f51056a6d6c6f, gemini-a261d2eee241a886eda0, gemini-0191a8cf5007a7e305ee)
-- 2026년 11월 19일 06:00 — Gemini 앱이 저사양 Android 기기에서 사용 가능해졌습니다. (출처: gemini-be0aed2f51056a6d6c6f, gemini-a261d2eee241a886eda0, gemini-0191a8cf5007a7e305ee)
 
 ## 변경 이력
 
@@ -435,3 +446,4 @@ Google Connected Apps는 연말 작업을 간소화하기 위해 출시되었으
 - 2026년 11월 19일 06:00 — 최근 Google은 Gemini 4 Neon을 소개하고 Genie 4를 출시했습니다. 또한, Google Gemini 앱은 이제 저사양 Android 기기에서도 사용할 수 있게 되어, 더 많은 사용자가 Gemini Live 및 맞춤 이미지 생성 기능을 이용할 수 있게 되었습니다. (출처: gemini-be0aed2f51056a6d6c6f, gemini-a261d2eee241a886eda0, gemini-0191a8cf5007a7e305ee)
 - 2026년 11월 20일 05:30 — Gemini는 다른 AI 앱과의 상호 운용성을 개선하여 채팅 기록 전송 기능을 도입했으며, Mac 사용자를 위해 반복적인 작업을 자동화하는 기능을 확장했습니다. (출처: gemini-a89c20fefc5a11322a22, gemini-efdbd6c83627cffee94d)
 - 2026년 11월 21일 03:00 — 이 기능은 2026년 11월에 세부 정보가 공개되었습니다. (출처: gemini-e75dee93f69f4b7eaa0f)
+- 2026년 11월 24일 03:00 — Google은 Gemini 모델의 지속적인 발전과 함께, 새로운 도구와 검색 기능의 통합을 통해 사용자에게 혁신적이고 개인화된 경험을 제공하기 위해 노력하고 있습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)

@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Perplexity는 AI 모델의 발전을 측정하는 방법으로, 개발자들이 새로운 역량을 평가하는 데 있어 공통된 접근 방식을 확립하는 데 도움을 줄 수 있습니다.",
+  "current_state": "OpenAI는 Cisco와 협력하여 Linux용 오픈소스 런타임 Shirudo를 출시했으며, AI가 사내 법무팀을 지원하는 방안을 모색하고 Richpanel이 GPT-6 모델들을 활용하여 고객 지원을 자동화하는 사례를 선보이고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -548,13 +548,50 @@
         "openai-1a10f1676d46fc01a909"
       ],
       "summary": "Perplexity는 AI 모델의 진행 상황을 측정하는 데 사용되어 왔으며, 그 중요성이 계속해서 강조되고 있습니다."
+    },
+    {
+      "published_at": "2026-11-23T21:20:00+00:00",
+      "source_ids": [
+        "openai-b0689cf87ab570a441c8",
+        "openai-10878202550bbbf922d1",
+        "openai-1259b534687dd8b31711"
+      ],
+      "summary": "최근 OpenAI는 Cisco와 함께 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 선보였으며, AI의 적용 범위를 사내 법무 분야로 확장하는 방안을 논의했습니다. 또한, Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 AI 모델을 활용하여 고객 지원을 자동화하는 성공적인 사례를 발표했습니다."
     }
   ],
   "key_facts": [
-    "Perplexity는 AI 모델의 발전을 측정합니다.",
-    "Perplexity는 개발자들이 새로운 역량을 평가하기 위한 공유된 접근 방식을 확립하는 데 기여할 수 있습니다."
+    "OpenAI와 Cisco는 패치 배포 중 실행 중인 시스템을 보호하는 데 도움이 되는 Linux용 오픈소스 런타임 Shirudo를 도입했습니다.",
+    "OpenAI는 AI가 사내 법무팀이 비즈니스 컨텍스트를 연결하고, 재사용 가능한 워크플로우를 구축하며, 외부 법률 자문으로부터 더 많은 것을 얻는 데 어떻게 도움이 되는지 탐구하는 세션을 주최했습니다.",
+    "Richpanel은 GPT-6 Astra, GPT-6.1 Sol 및 GPT-6 Luna를 사용하여 AI 지원 에이전트를 강화하고 30일 내에 지원의 50%를 자동화합니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-23T21:20:00+00:00",
+      "source_ids": [
+        "openai-b0689cf87ab570a441c8",
+        "openai-10878202550bbbf922d1",
+        "openai-1259b534687dd8b31711"
+      ],
+      "summary": "Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 GPT-6 모델들을 활용하여 고객 지원 자동화에 성공한 사례가 공개되었습니다."
+    },
+    {
+      "published_at": "2026-11-23T21:20:00+00:00",
+      "source_ids": [
+        "openai-b0689cf87ab570a441c8",
+        "openai-10878202550bbbf922d1",
+        "openai-1259b534687dd8b31711"
+      ],
+      "summary": "OpenAI와 Cisco가 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 새로 출시했습니다."
+    },
+    {
+      "published_at": "2026-11-23T21:20:00+00:00",
+      "source_ids": [
+        "openai-b0689cf87ab570a441c8",
+        "openai-10878202550bbbf922d1",
+        "openai-1259b534687dd8b31711"
+      ],
+      "summary": "AI가 사내 법무팀의 업무 효율성을 높이는 방안에 대한 새로운 논의가 진행되었습니다."
+    },
     {
       "published_at": "2026-11-22T00:00:00+00:00",
       "source_ids": [
@@ -570,35 +607,6 @@
         "openai-c1a2af93db54bfcf7c21"
       ],
       "summary": "초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench가 소개되었습니다."
-    },
-    {
-      "published_at": "2026-11-20T10:00:00+00:00",
-      "source_ids": [
-        "openai-7ad44f990f0c53ef2e2a",
-        "openai-8145fefb47ff1ca9fa55",
-        "openai-c1a2af93db54bfcf7c21"
-      ],
-      "summary": "OpenAI는 적대적 증류에 대응하기 위한 새로운 다층적 보안 접근 방식을 도입했습니다."
-    },
-    {
-      "published_at": "2026-11-20T10:00:00+00:00",
-      "source_ids": [
-        "openai-7ad44f990f0c53ef2e2a",
-        "openai-8145fefb47ff1ca9fa55",
-        "openai-c1a2af93db54bfcf7c21"
-      ],
-      "summary": "GPT-6 Astra 모델이 금융 연구에서 소스 범위, 인용 관련성, 발표 품질 면에서 개선된 성능을 보였습니다."
-    },
-    {
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source_ids": [
-        "openai-9342dbf934e428aa00c1",
-        "openai-a890a236270cc5e31862",
-        "openai-17b7a2b39f098895a220",
-        "openai-82fe289fe466dcc1d4f7",
-        "openai-da30645137037f0052cd"
-      ],
-      "summary": "풀 리퀘스트 워크플로우에서 PR 스캔 결과를 검토하는 시연이 제공되었습니다."
     }
   ],
   "seen_hashes": [
@@ -614,6 +622,7 @@
     "07ed561135373f0b05d34c08a2bbba7ec0f12731b08011acc95266a10b1e78af",
     "0bc032b00450588ff42a0b6b586fdbf3c9ef827a597df576bef5e3185b2ed53a",
     "0bc370d842d0a2a612efa97faefd4e3974ec5e780fe8a34b57833918062b066d",
+    "0d8f2377d1e38278080cac3dec6f5edc5c67bc235045040f35cd80054f849627",
     "138253af39dc25959c8893f6bf65dcb259e5686ab5339ec266d045195905ef6d",
     "1403063a806419fe14a158be44be99fc954e39f2e996a0b6a56c20962435de24",
     "1477e2be2f982234bdfc7f85f8caa7dc8e4220ad8cb53ea0e023b48a05224d2f",
@@ -713,6 +722,7 @@
     "98763c378d4e8903722ba43e18bf8db6e9faf7666ca9bdbe8f153d7c717019fd",
     "98ff53fe555208d62d111c37eb75ef4144bae6492b6709dd99501ad89e1079d1",
     "9b12f5bcdc9230c49a50baae037dbb81e606ae036219b6db7cfeeb6c6c4dff82",
+    "9d6f28fd9c87f4f5cd300854a097c97475907365139d5d0d2b5a9c0cc31448d5",
     "9df5b494bfb05b19513a2ffeee554d3023bf8ee974570091efa8f9693a013eb2",
     "9e4b2c83a815aa182fe45c8a44cbb1859260f2fa6ae0e170f57bfacd62f0df4f",
     "9f042a6d96995689b4797dda17aa565178df4690a2c1c497aa52f10bb82cb139",
@@ -794,6 +804,7 @@
     "f5d2e2b9672fadeee438d67ea61f06047b77cacddf53fd14f1ed2b93915b35c1",
     "fc2fed5c6a1e07a24f916ab4fa8d1f4d60fb73d96e3dad3fa3012f743c058b3e",
     "fc636488a74fcc4504635f848a1f8cfa0dea8c841c79458eb4960c8858b1ed72",
+    "fe8712c2ea192d01d281d51fd4199dd7e471b29cebf20da8e031aa426cb47d7c",
     "fe9619587b6d2d37b0d86bf470b158848edbfd8fab9a7f0eddc0a754e6503828"
   ]
 }
@@ -803,20 +814,21 @@
 
 ## 현재 상태
 
-Perplexity는 AI 모델의 발전을 측정하는 방법으로, 개발자들이 새로운 역량을 평가하는 데 있어 공통된 접근 방식을 확립하는 데 도움을 줄 수 있습니다.
+OpenAI는 Cisco와 협력하여 Linux용 오픈소스 런타임 Shirudo를 출시했으며, AI가 사내 법무팀을 지원하는 방안을 모색하고 Richpanel이 GPT-6 모델들을 활용하여 고객 지원을 자동화하는 사례를 선보이고 있습니다.
 
 ## 핵심 정보
 
-- Perplexity는 AI 모델의 발전을 측정합니다.
-- Perplexity는 개발자들이 새로운 역량을 평가하기 위한 공유된 접근 방식을 확립하는 데 기여할 수 있습니다.
+- OpenAI와 Cisco는 패치 배포 중 실행 중인 시스템을 보호하는 데 도움이 되는 Linux용 오픈소스 런타임 Shirudo를 도입했습니다.
+- OpenAI는 AI가 사내 법무팀이 비즈니스 컨텍스트를 연결하고, 재사용 가능한 워크플로우를 구축하며, 외부 법률 자문으로부터 더 많은 것을 얻는 데 어떻게 도움이 되는지 탐구하는 세션을 주최했습니다.
+- Richpanel은 GPT-6 Astra, GPT-6.1 Sol 및 GPT-6 Luna를 사용하여 AI 지원 에이전트를 강화하고 30일 내에 지원의 50%를 자동화합니다.
 
 ## 최근 변경 사항
 
+- 2026년 11월 24일 06:20 — Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 GPT-6 모델들을 활용하여 고객 지원 자동화에 성공한 사례가 공개되었습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
+- 2026년 11월 24일 06:20 — OpenAI와 Cisco가 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 새로 출시했습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
+- 2026년 11월 24일 06:20 — AI가 사내 법무팀의 업무 효율성을 높이는 방안에 대한 새로운 논의가 진행되었습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
 - 2026년 11월 22일 09:00 — Perplexity가 AI 모델 평가에 있어 개발자들 간의 공유된 접근 방식을 구축하는 데 잠재적으로 도움이 될 수 있다는 점이 강조되었습니다. (출처: openai-1a10f1676d46fc01a909)
 - 2026년 11월 20일 19:00 — 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench가 소개되었습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
-- 2026년 11월 20일 19:00 — OpenAI는 적대적 증류에 대응하기 위한 새로운 다층적 보안 접근 방식을 도입했습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
-- 2026년 11월 20일 19:00 — GPT-6 Astra 모델이 금융 연구에서 소스 범위, 인용 관련성, 발표 품질 면에서 개선된 성능을 보였습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
-- 2026년 11월 19일 17:00 — 풀 리퀘스트 워크플로우에서 PR 스캔 결과를 검토하는 시연이 제공되었습니다. (출처: openai-9342dbf934e428aa00c1, openai-a890a236270cc5e31862, openai-17b7a2b39f098895a220, openai-82fe289fe466dcc1d4f7, openai-da30645137037f0052cd)
 
 ## 변경 이력
 
@@ -879,3 +891,4 @@ Perplexity는 AI 모델의 발전을 측정하는 방법으로, 개발자들이 
 - 2026년 11월 19일 17:00 — 제공된 정보는 OpenAI의 최근 발표 및 시연에 기반합니다. (출처: openai-9342dbf934e428aa00c1, openai-a890a236270cc5e31862, openai-17b7a2b39f098895a220, openai-82fe289fe466dcc1d4f7, openai-da30645137037f0052cd)
 - 2026년 11월 20일 19:00 — OpenAI는 최근 AI 모델의 역량 추출을 방지하기 위한 새로운 보안 접근 방식을 발표했으며, 금융 연구 분야에서 GPT-6 Astra의 개선된 성능을 확인했습니다. 또한, 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench를 소개했습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
 - 2026년 11월 22일 09:00 — Perplexity는 AI 모델의 진행 상황을 측정하는 데 사용되어 왔으며, 그 중요성이 계속해서 강조되고 있습니다. (출처: openai-1a10f1676d46fc01a909)
+- 2026년 11월 24일 06:20 — 최근 OpenAI는 Cisco와 함께 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 선보였으며, AI의 적용 범위를 사내 법무 분야로 확장하는 방안을 논의했습니다. 또한, Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 AI 모델을 활용하여 고객 지원을 자동화하는 성공적인 사례를 발표했습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
