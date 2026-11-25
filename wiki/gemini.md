@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google은 Gemini 모델의 활용을 확장하고 있으며, 새로운 도구인 Gemini Canvas를 출시하고 Google 검색에 개인화된 인텔리전스 기능을 도입하여 사용자 경험을 개선하고 있습니다.",
+  "current_state": "Google Gemini는 Golden State와 파트너십을 맺고 Warriors, Valkyries, Chase Center의 팬 경험과 비즈니스 운영을 지원하고 있습니다. 또한, Gemini 4 Neon은 빌더들이 다양한 창작물을 만드는 데 활용되고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -270,14 +270,37 @@
         "gemini-4f5fe20de68e9dfdec37"
       ],
       "summary": "Google은 Gemini 모델의 지속적인 발전과 함께, 새로운 도구와 검색 기능의 통합을 통해 사용자에게 혁신적이고 개인화된 경험을 제공하기 위해 노력하고 있습니다."
+    },
+    {
+      "published_at": "2026-11-24T16:00:00+00:00",
+      "source_ids": [
+        "gemini-a7a0adf7d6c734e350c9",
+        "gemini-141c148d6874e34e1405"
+      ],
+      "summary": "Google Gemini는 Golden State와의 파트너십을 통해 스포츠 및 엔터테인먼트 분야에서 그 활용 범위를 확장하고 있으며, Gemini 4 Neon과 같은 모델은 개발자 커뮤니티에서 창의적인 프로젝트에 사용되고 있습니다."
     }
   ],
   "key_facts": [
-    "빌더들은 Gemini 4 Hydrogen을 사용하여 가상 환경, 대화형 장면 및 모델 비교를 만들고 있습니다.",
-    "Google Gemini Canvas는 생산성을 높이고, 웹 앱을 구축하며, 맞춤형 학습 도구를 만들고, 글쓰기를 개선하는 데 사용될 수 있습니다.",
-    "Google 검색은 Google Wallet, Google Drive, GMail, Google Photos, Google Calendar와 같은 앱과 연동되는 \"Personal Intelligence\"를 통해 더욱 맞춤화되고 있습니다."
+    "Google Gemini는 Golden State와 협력하여 Warriors, Valkyries, Chase Center의 팬 경험 및 비즈니스 운영을 강화합니다.",
+    "Gemini 4 Neon은 5명의 빌더들이 다양한 창작물을 만드는 데 사용되고 있습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-24T16:00:00+00:00",
+      "source_ids": [
+        "gemini-a7a0adf7d6c734e350c9",
+        "gemini-141c148d6874e34e1405"
+      ],
+      "summary": "Google Gemini가 Golden State 조직(Warriors, Valkyries, Chase Center 포함)과 팬들을 위해 팬 경험 및 비즈니스 운영을 지원하는 새로운 파트너십을 맺었습니다."
+    },
+    {
+      "published_at": "2026-11-24T16:00:00+00:00",
+      "source_ids": [
+        "gemini-a7a0adf7d6c734e350c9",
+        "gemini-141c148d6874e34e1405"
+      ],
+      "summary": "Gemini 4 Neon 모델을 활용한 빌더들의 새로운 창작물들이 공개되었습니다."
+    },
     {
       "published_at": "2026-11-23T18:00:00+00:00",
       "source_ids": [
@@ -304,21 +327,6 @@
         "gemini-4f5fe20de68e9dfdec37"
       ],
       "summary": "Gemini 4 Hydrogen을 활용한 빌더들의 새로운 프로젝트들이 공개되었습니다."
-    },
-    {
-      "published_at": "2026-11-20T18:00:00+00:00",
-      "source_ids": [
-        "gemini-e75dee93f69f4b7eaa0f"
-      ],
-      "summary": "Google Connected Apps가 새로 출시되어 검색 내에서 연말 작업을 처리하는 새로운 방법을 제공합니다."
-    },
-    {
-      "published_at": "2026-11-19T20:30:00+00:00",
-      "source_ids": [
-        "gemini-a89c20fefc5a11322a22",
-        "gemini-efdbd6c83627cffee94d"
-      ],
-      "summary": "다른 AI 앱에서 Gemini로 채팅 기록을 전송하는 기능이 추가되었습니다."
     }
   ],
   "seen_hashes": [
@@ -367,6 +375,7 @@
     "9f824760b9154289f1664ddf9907bbec54c501949a6bef878284dbd17de09cd0",
     "a0a65f60417ae57b92c0f97917dff28b8f2b51d10d439fc9a8b8bf0db1e4981b",
     "a1255b7b44600d73644a0b001abedc95960647afb2ca45e0631112b70f660e62",
+    "a42d24491fba02dfcfaab4ee7ccafb092f1089720fa31b4c8c9e8f0e7e86122b",
     "a4ae59de1aa6058b3218dca01912a66f8562477f0c1685e35da525d1610b06a2",
     "ab35c6c99ff4c7ff2451b64f4d658516d56224d88f7d7b4269bbf7738830d387",
     "ab5cf89a39fd6f0c46224a6c910638bcc1b45ac2c85c2b2994785db91fe414fe",
@@ -374,6 +383,7 @@
     "ad88486afcb221923120c26f806fc05ecd66d7d6729a01ebb10639a9ed4306bb",
     "af6aa4ad3655e3844d5e397396360c6047b28e482bfc038c8f9a1a3ad74f8dad",
     "c9e7118463e0ff2f986200a7f648f354a2e9d5d6108b67d2d597f6406e9d8403",
+    "ca7f7a21be8dbacfbb1a08b4866f40a3c13556b824073f2a2a88ead457549834",
     "d02b808db647b483bc4116f28e05fa3c286f047a06c8d055c7a41d76df13b185",
     "d0661df8d48a2cd1946155efcefb44417681c65ad43e71dd4c305b4b53f23152",
     "d149410c20ac0c3373c340018eb404e9a0d4def7d5b2446e545b861975aa4ee5",
@@ -395,21 +405,20 @@
 
 ## 현재 상태
 
-Google은 Gemini 모델의 활용을 확장하고 있으며, 새로운 도구인 Gemini Canvas를 출시하고 Google 검색에 개인화된 인텔리전스 기능을 도입하여 사용자 경험을 개선하고 있습니다.
+Google Gemini는 Golden State와 파트너십을 맺고 Warriors, Valkyries, Chase Center의 팬 경험과 비즈니스 운영을 지원하고 있습니다. 또한, Gemini 4 Neon은 빌더들이 다양한 창작물을 만드는 데 활용되고 있습니다.
 
 ## 핵심 정보
 
-- 빌더들은 Gemini 4 Hydrogen을 사용하여 가상 환경, 대화형 장면 및 모델 비교를 만들고 있습니다.
-- Google Gemini Canvas는 생산성을 높이고, 웹 앱을 구축하며, 맞춤형 학습 도구를 만들고, 글쓰기를 개선하는 데 사용될 수 있습니다.
-- Google 검색은 Google Wallet, Google Drive, GMail, Google Photos, Google Calendar와 같은 앱과 연동되는 "Personal Intelligence"를 통해 더욱 맞춤화되고 있습니다.
+- Google Gemini는 Golden State와 협력하여 Warriors, Valkyries, Chase Center의 팬 경험 및 비즈니스 운영을 강화합니다.
+- Gemini 4 Neon은 5명의 빌더들이 다양한 창작물을 만드는 데 사용되고 있습니다.
 
 ## 최근 변경 사항
 
+- 2026년 11월 25일 01:00 — Google Gemini가 Golden State 조직(Warriors, Valkyries, Chase Center 포함)과 팬들을 위해 팬 경험 및 비즈니스 운영을 지원하는 새로운 파트너십을 맺었습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
+- 2026년 11월 25일 01:00 — Gemini 4 Neon 모델을 활용한 빌더들의 새로운 창작물들이 공개되었습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
 - 2026년 11월 24일 03:00 — Google 검색에 "Personal Intelligence" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 - 2026년 11월 24일 03:00 — Google Gemini Canvas라는 새로운 도구가 출시되어 생산성 향상을 위한 다양한 기능을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 - 2026년 11월 24일 03:00 — Gemini 4 Hydrogen을 활용한 빌더들의 새로운 프로젝트들이 공개되었습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
-- 2026년 11월 21일 03:00 — Google Connected Apps가 새로 출시되어 검색 내에서 연말 작업을 처리하는 새로운 방법을 제공합니다. (출처: gemini-e75dee93f69f4b7eaa0f)
-- 2026년 11월 20일 05:30 — 다른 AI 앱에서 Gemini로 채팅 기록을 전송하는 기능이 추가되었습니다. (출처: gemini-a89c20fefc5a11322a22, gemini-efdbd6c83627cffee94d)
 
 ## 변경 이력
 
@@ -447,3 +456,4 @@ Google은 Gemini 모델의 활용을 확장하고 있으며, 새로운 도구인
 - 2026년 11월 20일 05:30 — Gemini는 다른 AI 앱과의 상호 운용성을 개선하여 채팅 기록 전송 기능을 도입했으며, Mac 사용자를 위해 반복적인 작업을 자동화하는 기능을 확장했습니다. (출처: gemini-a89c20fefc5a11322a22, gemini-efdbd6c83627cffee94d)
 - 2026년 11월 21일 03:00 — 이 기능은 2026년 11월에 세부 정보가 공개되었습니다. (출처: gemini-e75dee93f69f4b7eaa0f)
 - 2026년 11월 24일 03:00 — Google은 Gemini 모델의 지속적인 발전과 함께, 새로운 도구와 검색 기능의 통합을 통해 사용자에게 혁신적이고 개인화된 경험을 제공하기 위해 노력하고 있습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
+- 2026년 11월 25일 01:00 — Google Gemini는 Golden State와의 파트너십을 통해 스포츠 및 엔터테인먼트 분야에서 그 활용 범위를 확장하고 있으며, Gemini 4 Neon과 같은 모델은 개발자 커뮤니티에서 창의적인 프로젝트에 사용되고 있습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)

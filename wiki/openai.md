@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 Cisco와 협력하여 Linux용 오픈소스 런타임 Shirudo를 출시했으며, AI가 사내 법무팀을 지원하는 방안을 모색하고 Richpanel이 GPT-6 모델들을 활용하여 고객 지원을 자동화하는 사례를 선보이고 있습니다.",
+  "current_state": "OpenAI의 모델들이 다양한 분야에서 활용되고 있으며, 특히 GPT-6는 단백질 설계와 같은 고급 추론 능력을 보여주고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -557,14 +557,65 @@
         "openai-1259b534687dd8b31711"
       ],
       "summary": "최근 OpenAI는 Cisco와 함께 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 선보였으며, AI의 적용 범위를 사내 법무 분야로 확장하는 방안을 논의했습니다. 또한, Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 AI 모델을 활용하여 고객 지원을 자동화하는 성공적인 사례를 발표했습니다."
+    },
+    {
+      "published_at": "2026-11-24T13:00:00+00:00",
+      "source_ids": [
+        "openai-ac2f786b30f6d45772c4",
+        "openai-7758c04a629331bf9638",
+        "openai-7e14b56be67443085907",
+        "openai-a3c9028eefd69cfd15ff"
+      ],
+      "summary": "최근 OpenAI는 GPT-6 모델의 단백질 설계 능력, Codex와 Astra를 활용한 외계 행성 탐색, 그리고 dot Aria 및 ChatGPT, Codex, GPT-6 모델을 통한 비즈니스 솔루션 제공 등 다양한 분야에서의 기술 발전과 활용 사례를 발표했습니다."
     }
   ],
   "key_facts": [
-    "OpenAI와 Cisco는 패치 배포 중 실행 중인 시스템을 보호하는 데 도움이 되는 Linux용 오픈소스 런타임 Shirudo를 도입했습니다.",
-    "OpenAI는 AI가 사내 법무팀이 비즈니스 컨텍스트를 연결하고, 재사용 가능한 워크플로우를 구축하며, 외부 법률 자문으로부터 더 많은 것을 얻는 데 어떻게 도움이 되는지 탐구하는 세션을 주최했습니다.",
-    "Richpanel은 GPT-6 Astra, GPT-6.1 Sol 및 GPT-6 Luna를 사용하여 AI 지원 에이전트를 강화하고 30일 내에 지원의 50%를 자동화합니다."
+    "GPT-6 모델은 추론과 코드를 사용하여 단백질 구조와 서열을 설계할 수 있으며, 실험실 테스트에서 5가지 표적에 대한 결합 증거가 발견되었습니다.",
+    "아마추어 천문학자들이 Codex와 Astra를 사용하여 NASA의 케플러 및 TESS 우주 망원경의 공개 데이터에서 잠재적인 외계 행성을 발견했습니다.",
+    "Marina Petrova의 dot Aria는 웹사이트를 조사하고 제안서를 작성하며, 메시지를 사전에 표시하고 문제를 해결하는 데 도움을 줍니다.",
+    "Clay는 ChatGPT 및 Codex 통합을 통해 사용자들이 거래를 조사하고 데이터를 시장 진출 전략으로 전환하도록 돕고 있으며, GPT-6 모델이 추론을 처리합니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-24T13:00:00+00:00",
+      "source_ids": [
+        "openai-ac2f786b30f6d45772c4",
+        "openai-7758c04a629331bf9638",
+        "openai-7e14b56be67443085907",
+        "openai-a3c9028eefd69cfd15ff"
+      ],
+      "summary": "Intentful의 dot Aria가 웹사이트 조사, 제안서 작성, 메시지 플래그 지정 및 문제 해결에 활용되고 있습니다."
+    },
+    {
+      "published_at": "2026-11-24T13:00:00+00:00",
+      "source_ids": [
+        "openai-ac2f786b30f6d45772c4",
+        "openai-7758c04a629331bf9638",
+        "openai-7e14b56be67443085907",
+        "openai-a3c9028eefd69cfd15ff"
+      ],
+      "summary": "GPT-6 모델이 추론 및 코드를 활용하여 단백질을 설계하는 능력을 입증했습니다."
+    },
+    {
+      "published_at": "2026-11-24T13:00:00+00:00",
+      "source_ids": [
+        "openai-ac2f786b30f6d45772c4",
+        "openai-7758c04a629331bf9638",
+        "openai-7e14b56be67443085907",
+        "openai-a3c9028eefd69cfd15ff"
+      ],
+      "summary": "Codex와 Astra가 아마추어 천문학자들에 의해 외계 행성 탐색에 성공적으로 사용되었습니다."
+    },
+    {
+      "published_at": "2026-11-24T13:00:00+00:00",
+      "source_ids": [
+        "openai-ac2f786b30f6d45772c4",
+        "openai-7758c04a629331bf9638",
+        "openai-7e14b56be67443085907",
+        "openai-a3c9028eefd69cfd15ff"
+      ],
+      "summary": "Clay는 ChatGPT, Codex 및 GPT-6 모델을 통합하여 영업 팀의 거래 조사 및 시장 진출 전략 수립을 지원하고 있습니다."
+    },
     {
       "published_at": "2026-11-23T21:20:00+00:00",
       "source_ids": [
@@ -573,40 +624,6 @@
         "openai-1259b534687dd8b31711"
       ],
       "summary": "Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 GPT-6 모델들을 활용하여 고객 지원 자동화에 성공한 사례가 공개되었습니다."
-    },
-    {
-      "published_at": "2026-11-23T21:20:00+00:00",
-      "source_ids": [
-        "openai-b0689cf87ab570a441c8",
-        "openai-10878202550bbbf922d1",
-        "openai-1259b534687dd8b31711"
-      ],
-      "summary": "OpenAI와 Cisco가 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 새로 출시했습니다."
-    },
-    {
-      "published_at": "2026-11-23T21:20:00+00:00",
-      "source_ids": [
-        "openai-b0689cf87ab570a441c8",
-        "openai-10878202550bbbf922d1",
-        "openai-1259b534687dd8b31711"
-      ],
-      "summary": "AI가 사내 법무팀의 업무 효율성을 높이는 방안에 대한 새로운 논의가 진행되었습니다."
-    },
-    {
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "source_ids": [
-        "openai-1a10f1676d46fc01a909"
-      ],
-      "summary": "Perplexity가 AI 모델 평가에 있어 개발자들 간의 공유된 접근 방식을 구축하는 데 잠재적으로 도움이 될 수 있다는 점이 강조되었습니다."
-    },
-    {
-      "published_at": "2026-11-20T10:00:00+00:00",
-      "source_ids": [
-        "openai-7ad44f990f0c53ef2e2a",
-        "openai-8145fefb47ff1ca9fa55",
-        "openai-c1a2af93db54bfcf7c21"
-      ],
-      "summary": "초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench가 소개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -637,7 +654,9 @@
     "25920455f27cc292d5c0c51b433967f5eb1d8ea3eee35e561e5a058107cfacca",
     "259a2243152e8a5ec288be2ba0d58a0a22fca199f80b39aff6cdc83039edb4a5",
     "264fe298791a212010758fa180003ed4e9f798079c3039607494e90c3a12f9eb",
+    "26847aaf596f24cd9ef4dbe3da5975c957687b0d4567ad856c1314aaaf6f7217",
     "28dfe1fc07b1686164cf6c6ecb2802cb3e0abde61e25422442e5a04d7e6f8537",
+    "29b92c1f5c2e2ea91b9175563bd2047641efd938584acf0bc6a7c341fd3037ed",
     "2aac48a05cd79ccc46d75205d8e904d647e03e69ff89da11809cb3c556201abf",
     "2b3e12cb9d7455307ac91c9cf4693b41b8e4bd861a9c045711a6184d48259f50",
     "2b9c9d3e5c26e06da1cd132d3a69c40bd28215ccca0db48b8006c6faa7ce12e1",
@@ -728,6 +747,7 @@
     "9f042a6d96995689b4797dda17aa565178df4690a2c1c497aa52f10bb82cb139",
     "a1d1a396127d4523a345183cbf147abe0eab5a71d9b73984d8e5005a08cbcd98",
     "a25b8961522e5a113e822d8feffe947d2d0f0a7461fa6851343ce2bb799cb2c3",
+    "a3223b2d19169b056464d4db53b94180079da20688d718dde610d63e92a84a72",
     "a3dbe93d4c009e4fd4cecf323a430748eda26451f411473d6074a4877bf26dba",
     "a42228caaad189441381fde895f360b0c95de403d0b41a47a65dec38ef4a855c",
     "a463b53d11803f081d3a0e26f8e308cafac8fe27d6160726c8c4f778ffbf7ab0",
@@ -804,6 +824,7 @@
     "f5d2e2b9672fadeee438d67ea61f06047b77cacddf53fd14f1ed2b93915b35c1",
     "fc2fed5c6a1e07a24f916ab4fa8d1f4d60fb73d96e3dad3fa3012f743c058b3e",
     "fc636488a74fcc4504635f848a1f8cfa0dea8c841c79458eb4960c8858b1ed72",
+    "fd3ce3b219ecf211d5642293751cd950477c01f6c2cb0b4cb439ae7d19abf421",
     "fe8712c2ea192d01d281d51fd4199dd7e471b29cebf20da8e031aa426cb47d7c",
     "fe9619587b6d2d37b0d86bf470b158848edbfd8fab9a7f0eddc0a754e6503828"
   ]
@@ -814,21 +835,22 @@
 
 ## 현재 상태
 
-OpenAI는 Cisco와 협력하여 Linux용 오픈소스 런타임 Shirudo를 출시했으며, AI가 사내 법무팀을 지원하는 방안을 모색하고 Richpanel이 GPT-6 모델들을 활용하여 고객 지원을 자동화하는 사례를 선보이고 있습니다.
+OpenAI의 모델들이 다양한 분야에서 활용되고 있으며, 특히 GPT-6는 단백질 설계와 같은 고급 추론 능력을 보여주고 있습니다.
 
 ## 핵심 정보
 
-- OpenAI와 Cisco는 패치 배포 중 실행 중인 시스템을 보호하는 데 도움이 되는 Linux용 오픈소스 런타임 Shirudo를 도입했습니다.
-- OpenAI는 AI가 사내 법무팀이 비즈니스 컨텍스트를 연결하고, 재사용 가능한 워크플로우를 구축하며, 외부 법률 자문으로부터 더 많은 것을 얻는 데 어떻게 도움이 되는지 탐구하는 세션을 주최했습니다.
-- Richpanel은 GPT-6 Astra, GPT-6.1 Sol 및 GPT-6 Luna를 사용하여 AI 지원 에이전트를 강화하고 30일 내에 지원의 50%를 자동화합니다.
+- GPT-6 모델은 추론과 코드를 사용하여 단백질 구조와 서열을 설계할 수 있으며, 실험실 테스트에서 5가지 표적에 대한 결합 증거가 발견되었습니다.
+- 아마추어 천문학자들이 Codex와 Astra를 사용하여 NASA의 케플러 및 TESS 우주 망원경의 공개 데이터에서 잠재적인 외계 행성을 발견했습니다.
+- Marina Petrova의 dot Aria는 웹사이트를 조사하고 제안서를 작성하며, 메시지를 사전에 표시하고 문제를 해결하는 데 도움을 줍니다.
+- Clay는 ChatGPT 및 Codex 통합을 통해 사용자들이 거래를 조사하고 데이터를 시장 진출 전략으로 전환하도록 돕고 있으며, GPT-6 모델이 추론을 처리합니다.
 
 ## 최근 변경 사항
 
+- 2026년 11월 24일 22:00 — Intentful의 dot Aria가 웹사이트 조사, 제안서 작성, 메시지 플래그 지정 및 문제 해결에 활용되고 있습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
+- 2026년 11월 24일 22:00 — GPT-6 모델이 추론 및 코드를 활용하여 단백질을 설계하는 능력을 입증했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
+- 2026년 11월 24일 22:00 — Codex와 Astra가 아마추어 천문학자들에 의해 외계 행성 탐색에 성공적으로 사용되었습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
+- 2026년 11월 24일 22:00 — Clay는 ChatGPT, Codex 및 GPT-6 모델을 통합하여 영업 팀의 거래 조사 및 시장 진출 전략 수립을 지원하고 있습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
 - 2026년 11월 24일 06:20 — Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 GPT-6 모델들을 활용하여 고객 지원 자동화에 성공한 사례가 공개되었습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
-- 2026년 11월 24일 06:20 — OpenAI와 Cisco가 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 새로 출시했습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
-- 2026년 11월 24일 06:20 — AI가 사내 법무팀의 업무 효율성을 높이는 방안에 대한 새로운 논의가 진행되었습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
-- 2026년 11월 22일 09:00 — Perplexity가 AI 모델 평가에 있어 개발자들 간의 공유된 접근 방식을 구축하는 데 잠재적으로 도움이 될 수 있다는 점이 강조되었습니다. (출처: openai-1a10f1676d46fc01a909)
-- 2026년 11월 20일 19:00 — 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench가 소개되었습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
 
 ## 변경 이력
 
@@ -892,3 +914,4 @@ OpenAI는 Cisco와 협력하여 Linux용 오픈소스 런타임 Shirudo를 출�
 - 2026년 11월 20일 19:00 — OpenAI는 최근 AI 모델의 역량 추출을 방지하기 위한 새로운 보안 접근 방식을 발표했으며, 금융 연구 분야에서 GPT-6 Astra의 개선된 성능을 확인했습니다. 또한, 초기 신약 개발에서 AI 모델의 능력을 평가하는 MedChemBench를 소개했습니다. (출처: openai-7ad44f990f0c53ef2e2a, openai-8145fefb47ff1ca9fa55, openai-c1a2af93db54bfcf7c21)
 - 2026년 11월 22일 09:00 — Perplexity는 AI 모델의 진행 상황을 측정하는 데 사용되어 왔으며, 그 중요성이 계속해서 강조되고 있습니다. (출처: openai-1a10f1676d46fc01a909)
 - 2026년 11월 24일 06:20 — 최근 OpenAI는 Cisco와 함께 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 선보였으며, AI의 적용 범위를 사내 법무 분야로 확장하는 방안을 논의했습니다. 또한, Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 AI 모델을 활용하여 고객 지원을 자동화하는 성공적인 사례를 발표했습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
+- 2026년 11월 24일 22:00 — 최근 OpenAI는 GPT-6 모델의 단백질 설계 능력, Codex와 Astra를 활용한 외계 행성 탐색, 그리고 dot Aria 및 ChatGPT, Codex, GPT-6 모델을 통한 비즈니스 솔루션 제공 등 다양한 분야에서의 기술 발전과 활용 사례를 발표했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
