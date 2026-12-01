@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI의 모델들이 다양한 분야에서 활용되고 있으며, 특히 GPT-6는 단백질 설계와 같은 고급 추론 능력을 보여주고 있습니다.",
+  "current_state": "OpenAI는 기업의 디지털 경험을 혁신하고 AI의 안전한 발전을 위한 표준을 제안하며, 소규모 비즈니스의 운영 효율성을 높이는 데 기여하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -567,15 +567,50 @@
         "openai-a3c9028eefd69cfd15ff"
       ],
       "summary": "최근 OpenAI는 GPT-6 모델의 단백질 설계 능력, Codex와 Astra를 활용한 외계 행성 탐색, 그리고 dot Aria 및 ChatGPT, Codex, GPT-6 모델을 통한 비즈니스 솔루션 제공 등 다양한 분야에서의 기술 발전과 활용 사례를 발표했습니다."
+    },
+    {
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source_ids": [
+        "openai-c342853d324ffd162b14",
+        "openai-ed36a6f663ddfbb00cf6",
+        "openai-a435f3dde9cf1dba2e55"
+      ],
+      "summary": "OpenAI는 기업의 디지털 경험 혁신을 지원하고, AI의 안전한 발전을 위한 표준을 제시하며, 소규모 비즈니스의 운영 효율성을 높이는 데 지속적으로 기여하고 있습니다."
     }
   ],
   "key_facts": [
-    "GPT-6 모델은 추론과 코드를 사용하여 단백질 구조와 서열을 설계할 수 있으며, 실험실 테스트에서 5가지 표적에 대한 결합 증거가 발견되었습니다.",
-    "아마추어 천문학자들이 Codex와 Astra를 사용하여 NASA의 케플러 및 TESS 우주 망원경의 공개 데이터에서 잠재적인 외계 행성을 발견했습니다.",
-    "Marina Petrova의 dot Aria는 웹사이트를 조사하고 제안서를 작성하며, 메시지를 사전에 표시하고 문제를 해결하는 데 도움을 줍니다.",
-    "Clay는 ChatGPT 및 Codex 통합을 통해 사용자들이 거래를 조사하고 데이터를 시장 진출 전략으로 전환하도록 돕고 있으며, GPT-6 모델이 추론을 처리합니다."
+    "Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업의 디지털 세계를 고객이 탐색하는 방식에 맞춰 형성하는 Agentic Digital Experience Studio를 사용합니다.",
+    "OpenAI는 AI의 역량이 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 시작점을 제안합니다.",
+    "Smart Biz iT의 창립자 Shawn Thornton의 'dot'은 그의 소규모 팀이 SecuriNav를 개발하는 동안 고객에게 서비스를 제공하고, 작업을 조정하며, 문제를 파악하는 데 도움을 줍니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source_ids": [
+        "openai-c342853d324ffd162b14",
+        "openai-ed36a6f663ddfbb00cf6",
+        "openai-a435f3dde9cf1dba2e55"
+      ],
+      "summary": "Smart Biz iT는 'dots'를 사용하여 소규모 비즈니스를 위한 사이버 코치를 구축하고 있습니다."
+    },
+    {
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source_ids": [
+        "openai-c342853d324ffd162b14",
+        "openai-ed36a6f663ddfbb00cf6",
+        "openai-a435f3dde9cf1dba2e55"
+      ],
+      "summary": "OpenAI는 AI가 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 돕는 공유 AI 안전 표준의 시작점을 제안했습니다."
+    },
+    {
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source_ids": [
+        "openai-c342853d324ffd162b14",
+        "openai-ed36a6f663ddfbb00cf6",
+        "openai-a435f3dde9cf1dba2e55"
+      ],
+      "summary": "Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업을 위한 Agentic Digital Experience Studio를 출시했습니다."
+    },
     {
       "published_at": "2026-11-24T13:00:00+00:00",
       "source_ids": [
@@ -595,35 +630,6 @@
         "openai-a3c9028eefd69cfd15ff"
       ],
       "summary": "GPT-6 모델이 추론 및 코드를 활용하여 단백질을 설계하는 능력을 입증했습니다."
-    },
-    {
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "source_ids": [
-        "openai-ac2f786b30f6d45772c4",
-        "openai-7758c04a629331bf9638",
-        "openai-7e14b56be67443085907",
-        "openai-a3c9028eefd69cfd15ff"
-      ],
-      "summary": "Codex와 Astra가 아마추어 천문학자들에 의해 외계 행성 탐색에 성공적으로 사용되었습니다."
-    },
-    {
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "source_ids": [
-        "openai-ac2f786b30f6d45772c4",
-        "openai-7758c04a629331bf9638",
-        "openai-7e14b56be67443085907",
-        "openai-a3c9028eefd69cfd15ff"
-      ],
-      "summary": "Clay는 ChatGPT, Codex 및 GPT-6 모델을 통합하여 영업 팀의 거래 조사 및 시장 진출 전략 수립을 지원하고 있습니다."
-    },
-    {
-      "published_at": "2026-11-23T21:20:00+00:00",
-      "source_ids": [
-        "openai-b0689cf87ab570a441c8",
-        "openai-10878202550bbbf922d1",
-        "openai-1259b534687dd8b31711"
-      ],
-      "summary": "Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 GPT-6 모델들을 활용하여 고객 지원 자동화에 성공한 사례가 공개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -640,6 +646,7 @@
     "0bc032b00450588ff42a0b6b586fdbf3c9ef827a597df576bef5e3185b2ed53a",
     "0bc370d842d0a2a612efa97faefd4e3974ec5e780fe8a34b57833918062b066d",
     "0d8f2377d1e38278080cac3dec6f5edc5c67bc235045040f35cd80054f849627",
+    "0e1ff54421784b494feccc9658b0d63bb9b464896c1514819436ed0a58f713d5",
     "138253af39dc25959c8893f6bf65dcb259e5686ab5339ec266d045195905ef6d",
     "1403063a806419fe14a158be44be99fc954e39f2e996a0b6a56c20962435de24",
     "1477e2be2f982234bdfc7f85f8caa7dc8e4220ad8cb53ea0e023b48a05224d2f",
@@ -671,6 +678,7 @@
     "3c316bd8fe17537c69d2dea5517e6f24c8a49d170514b988d86b9745c8b4e8e1",
     "3eeb54801d70b48650e4be9113595f420fc51266139d503d82c32d4ab2ab0c68",
     "3ef898e58e738e8ff03c8130399b584472c5f779c6f1cddd939c6c5a3b61572e",
+    "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78",
     "40fe4df18fa8f4b3f81b1b900ac4a2d82a97ca6ef8e3825eb319f1f279c4f421",
     "41c44dd9c9cbf81ec78ea14ca2e16291027db763a2753e8c902739f58ecfd872",
     "421fe0926ad6fab116baa772b585a66637b6bf4c51b40183032e21ad51f59da9",
@@ -686,6 +694,7 @@
     "4b70b6f7621f6aaad76dfb1e5ec6e1d956d0e3dbcae95cc99fe010f5d3d4a480",
     "4b90a5b89b816077a0f4b6fa7641f1a463066e94eacf383c9088461628d20e11",
     "4cc8c1bf009a00087f63be430507fb1bb20ea0c50c2a0f0e5c4786cdb7861402",
+    "4d00e9f42235a5ecd61799665b78e065955dcb1f44f5498a4e8023e3618a2551",
     "4dd634b4dd1c270ec32fe7599b5de7ab082e41211fda47ff7c348c2f2c090297",
     "4de0242c59f4534b6ee8d39450f01490324a7a7177a1a49d534a3ecc40b63781",
     "4df24210d915f07b3f95e97cc2fd8eeec4e364d6b04f4d2cdf0fa32640b66bd7",
@@ -835,22 +844,21 @@
 
 ## 현재 상태
 
-OpenAI의 모델들이 다양한 분야에서 활용되고 있으며, 특히 GPT-6는 단백질 설계와 같은 고급 추론 능력을 보여주고 있습니다.
+OpenAI는 기업의 디지털 경험을 혁신하고 AI의 안전한 발전을 위한 표준을 제안하며, 소규모 비즈니스의 운영 효율성을 높이는 데 기여하고 있습니다.
 
 ## 핵심 정보
 
-- GPT-6 모델은 추론과 코드를 사용하여 단백질 구조와 서열을 설계할 수 있으며, 실험실 테스트에서 5가지 표적에 대한 결합 증거가 발견되었습니다.
-- 아마추어 천문학자들이 Codex와 Astra를 사용하여 NASA의 케플러 및 TESS 우주 망원경의 공개 데이터에서 잠재적인 외계 행성을 발견했습니다.
-- Marina Petrova의 dot Aria는 웹사이트를 조사하고 제안서를 작성하며, 메시지를 사전에 표시하고 문제를 해결하는 데 도움을 줍니다.
-- Clay는 ChatGPT 및 Codex 통합을 통해 사용자들이 거래를 조사하고 데이터를 시장 진출 전략으로 전환하도록 돕고 있으며, GPT-6 모델이 추론을 처리합니다.
+- Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업의 디지털 세계를 고객이 탐색하는 방식에 맞춰 형성하는 Agentic Digital Experience Studio를 사용합니다.
+- OpenAI는 AI의 역량이 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 시작점을 제안합니다.
+- Smart Biz iT의 창립자 Shawn Thornton의 'dot'은 그의 소규모 팀이 SecuriNav를 개발하는 동안 고객에게 서비스를 제공하고, 작업을 조정하며, 문제를 파악하는 데 도움을 줍니다.
 
 ## 최근 변경 사항
 
+- 2026년 11월 30일 17:00 — Smart Biz iT는 'dots'를 사용하여 소규모 비즈니스를 위한 사이버 코치를 구축하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
+- 2026년 11월 30일 17:00 — OpenAI는 AI가 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 돕는 공유 AI 안전 표준의 시작점을 제안했습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
+- 2026년 11월 30일 17:00 — Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업을 위한 Agentic Digital Experience Studio를 출시했습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
 - 2026년 11월 24일 22:00 — Intentful의 dot Aria가 웹사이트 조사, 제안서 작성, 메시지 플래그 지정 및 문제 해결에 활용되고 있습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
 - 2026년 11월 24일 22:00 — GPT-6 모델이 추론 및 코드를 활용하여 단백질을 설계하는 능력을 입증했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
-- 2026년 11월 24일 22:00 — Codex와 Astra가 아마추어 천문학자들에 의해 외계 행성 탐색에 성공적으로 사용되었습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
-- 2026년 11월 24일 22:00 — Clay는 ChatGPT, Codex 및 GPT-6 모델을 통합하여 영업 팀의 거래 조사 및 시장 진출 전략 수립을 지원하고 있습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
-- 2026년 11월 24일 06:20 — Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 GPT-6 모델들을 활용하여 고객 지원 자동화에 성공한 사례가 공개되었습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
 
 ## 변경 이력
 
@@ -915,3 +923,4 @@ OpenAI의 모델들이 다양한 분야에서 활용되고 있으며, 특히 GPT
 - 2026년 11월 22일 09:00 — Perplexity는 AI 모델의 진행 상황을 측정하는 데 사용되어 왔으며, 그 중요성이 계속해서 강조되고 있습니다. (출처: openai-1a10f1676d46fc01a909)
 - 2026년 11월 24일 06:20 — 최근 OpenAI는 Cisco와 함께 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 선보였으며, AI의 적용 범위를 사내 법무 분야로 확장하는 방안을 논의했습니다. 또한, Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 AI 모델을 활용하여 고객 지원을 자동화하는 성공적인 사례를 발표했습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
 - 2026년 11월 24일 22:00 — 최근 OpenAI는 GPT-6 모델의 단백질 설계 능력, Codex와 Astra를 활용한 외계 행성 탐색, 그리고 dot Aria 및 ChatGPT, Codex, GPT-6 모델을 통한 비즈니스 솔루션 제공 등 다양한 분야에서의 기술 발전과 활용 사례를 발표했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
+- 2026년 11월 30일 17:00 — OpenAI는 기업의 디지털 경험 혁신을 지원하고, AI의 안전한 발전을 위한 표준을 제시하며, 소규모 비즈니스의 운영 효율성을 높이는 데 지속적으로 기여하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)

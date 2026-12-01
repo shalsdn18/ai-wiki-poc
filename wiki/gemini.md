@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google Gemini는 Golden State와 파트너십을 맺고 Warriors, Valkyries, Chase Center의 팬 경험과 비즈니스 운영을 지원하고 있습니다. 또한, Gemini 4 Neon은 빌더들이 다양한 창작물을 만드는 데 활용되고 있습니다.",
+  "current_state": "제공된 정보에 따르면, 2026년 블랙 프라이데이 트렌드와 에이전트가 소프트웨어 엔지니어링을 재편하는 방식에 대한 기사가 존재합니다. 하지만 각 기사의 구체적인 내용은 매우 제한적입니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -278,13 +278,37 @@
         "gemini-141c148d6874e34e1405"
       ],
       "summary": "Google Gemini는 Golden State와의 파트너십을 통해 스포츠 및 엔터테인먼트 분야에서 그 활용 범위를 확장하고 있으며, Gemini 4 Neon과 같은 모델은 개발자 커뮤니티에서 창의적인 프로젝트에 사용되고 있습니다."
+    },
+    {
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "source_ids": [
+        "gemini-c26bc6a4e09f03b2713c",
+        "gemini-af6f245f558be2b21504"
+      ],
+      "summary": "제공된 소스에는 역사적 맥락에 대한 상세한 정보가 없으며, 2026년 11월 30일에 게시된 두 개의 새로운 블로그 게시물에 대한 간략한 언급만 있습니다."
     }
   ],
   "key_facts": [
-    "Google Gemini는 Golden State와 협력하여 Warriors, Valkyries, Chase Center의 팬 경험 및 비즈니스 운영을 강화합니다.",
-    "Gemini 4 Neon은 5명의 빌더들이 다양한 창작물을 만드는 데 사용되고 있습니다."
+    "2026년 블랙 프라이데이 트렌드에 관한 기사가 발행되었습니다.",
+    "에이전트가 소프트웨어 엔지니어링을 어떻게 변화시키는지에 대한 기사에서 Google Antigravity 리더 Varun Mohan이 언급되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "source_ids": [
+        "gemini-c26bc6a4e09f03b2713c",
+        "gemini-af6f245f558be2b21504"
+      ],
+      "summary": "이 기사들은 2026년 블랙 프라이데이 트렌드와 에이전트의 소프트웨어 엔지니어링 재편이라는 주제를 다룹니다."
+    },
+    {
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "source_ids": [
+        "gemini-c26bc6a4e09f03b2713c",
+        "gemini-af6f245f558be2b21504"
+      ],
+      "summary": "2026년 11월 30일에 발행된 새로운 기사들이 있습니다."
+    },
     {
       "published_at": "2026-11-24T16:00:00+00:00",
       "source_ids": [
@@ -309,30 +333,13 @@
         "gemini-4f5fe20de68e9dfdec37"
       ],
       "summary": "Google 검색에 \"Personal Intelligence\" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다."
-    },
-    {
-      "published_at": "2026-11-23T18:00:00+00:00",
-      "source_ids": [
-        "gemini-17a4c12938fd3e486763",
-        "gemini-930259be17ccb09d7c21",
-        "gemini-4f5fe20de68e9dfdec37"
-      ],
-      "summary": "Google Gemini Canvas라는 새로운 도구가 출시되어 생산성 향상을 위한 다양한 기능을 제공합니다."
-    },
-    {
-      "published_at": "2026-11-23T18:00:00+00:00",
-      "source_ids": [
-        "gemini-17a4c12938fd3e486763",
-        "gemini-930259be17ccb09d7c21",
-        "gemini-4f5fe20de68e9dfdec37"
-      ],
-      "summary": "Gemini 4 Hydrogen을 활용한 빌더들의 새로운 프로젝트들이 공개되었습니다."
     }
   ],
   "seen_hashes": [
     "03626549a59abf648ee59163b3b8acbf66c36513cb1e76d6e277bc044c926e30",
     "0615b82fc1c8ac95c6af73bca62266ffba278fc90b657f8d2f77e51f848c4319",
     "0717f46c5acd4ba389433fd6b8fbae54bd24065bccc098cb1dcf184dcbf948e2",
+    "0ced5e19af7545a78ec2bbec4acb9e9679eb9448205cdacbfe4bfaa2eb93b322",
     "0e429b97e6110b86214d4b116a195b2e5e255efdb31e8b27a10d1c3fc92cd559",
     "0fad144de30839477cadd31e4f34e7e5c52b27c5a2a27564abe50dafe17ae2e1",
     "0fad29ea3ad78fa0535e03e17553c2f6f057483f2b8e6fedf08292cf6a9ad37d",
@@ -380,6 +387,7 @@
     "ab35c6c99ff4c7ff2451b64f4d658516d56224d88f7d7b4269bbf7738830d387",
     "ab5cf89a39fd6f0c46224a6c910638bcc1b45ac2c85c2b2994785db91fe414fe",
     "ab6cc8322d79d4a34e66f4fc65c096f3bae411d06b64b5214bc26513cdd33e40",
+    "ac03d4c94041ef09c8538dec5e1fb4044ab346480de643908343c7fb401eee5c",
     "ad88486afcb221923120c26f806fc05ecd66d7d6729a01ebb10639a9ed4306bb",
     "af6aa4ad3655e3844d5e397396360c6047b28e482bfc038c8f9a1a3ad74f8dad",
     "c9e7118463e0ff2f986200a7f648f354a2e9d5d6108b67d2d597f6406e9d8403",
@@ -405,20 +413,20 @@
 
 ## 현재 상태
 
-Google Gemini는 Golden State와 파트너십을 맺고 Warriors, Valkyries, Chase Center의 팬 경험과 비즈니스 운영을 지원하고 있습니다. 또한, Gemini 4 Neon은 빌더들이 다양한 창작물을 만드는 데 활용되고 있습니다.
+제공된 정보에 따르면, 2026년 블랙 프라이데이 트렌드와 에이전트가 소프트웨어 엔지니어링을 재편하는 방식에 대한 기사가 존재합니다. 하지만 각 기사의 구체적인 내용은 매우 제한적입니다.
 
 ## 핵심 정보
 
-- Google Gemini는 Golden State와 협력하여 Warriors, Valkyries, Chase Center의 팬 경험 및 비즈니스 운영을 강화합니다.
-- Gemini 4 Neon은 5명의 빌더들이 다양한 창작물을 만드는 데 사용되고 있습니다.
+- 2026년 블랙 프라이데이 트렌드에 관한 기사가 발행되었습니다.
+- 에이전트가 소프트웨어 엔지니어링을 어떻게 변화시키는지에 대한 기사에서 Google Antigravity 리더 Varun Mohan이 언급되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 1일 04:00 — 이 기사들은 2026년 블랙 프라이데이 트렌드와 에이전트의 소프트웨어 엔지니어링 재편이라는 주제를 다룹니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
+- 2026년 12월 1일 04:00 — 2026년 11월 30일에 발행된 새로운 기사들이 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
 - 2026년 11월 25일 01:00 — Google Gemini가 Golden State 조직(Warriors, Valkyries, Chase Center 포함)과 팬들을 위해 팬 경험 및 비즈니스 운영을 지원하는 새로운 파트너십을 맺었습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
 - 2026년 11월 25일 01:00 — Gemini 4 Neon 모델을 활용한 빌더들의 새로운 창작물들이 공개되었습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
 - 2026년 11월 24일 03:00 — Google 검색에 "Personal Intelligence" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
-- 2026년 11월 24일 03:00 — Google Gemini Canvas라는 새로운 도구가 출시되어 생산성 향상을 위한 다양한 기능을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
-- 2026년 11월 24일 03:00 — Gemini 4 Hydrogen을 활용한 빌더들의 새로운 프로젝트들이 공개되었습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 
 ## 변경 이력
 
@@ -457,3 +465,4 @@ Google Gemini는 Golden State와 파트너십을 맺고 Warriors, Valkyries, Cha
 - 2026년 11월 21일 03:00 — 이 기능은 2026년 11월에 세부 정보가 공개되었습니다. (출처: gemini-e75dee93f69f4b7eaa0f)
 - 2026년 11월 24일 03:00 — Google은 Gemini 모델의 지속적인 발전과 함께, 새로운 도구와 검색 기능의 통합을 통해 사용자에게 혁신적이고 개인화된 경험을 제공하기 위해 노력하고 있습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 - 2026년 11월 25일 01:00 — Google Gemini는 Golden State와의 파트너십을 통해 스포츠 및 엔터테인먼트 분야에서 그 활용 범위를 확장하고 있으며, Gemini 4 Neon과 같은 모델은 개발자 커뮤니티에서 창의적인 프로젝트에 사용되고 있습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
+- 2026년 12월 1일 04:00 — 제공된 소스에는 역사적 맥락에 대한 상세한 정보가 없으며, 2026년 11월 30일에 게시된 두 개의 새로운 블로그 게시물에 대한 간략한 언급만 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
