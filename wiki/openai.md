@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 기업의 디지털 경험을 혁신하고 AI의 안전한 발전을 위한 표준을 제안하며, 소규모 비즈니스의 운영 효율성을 높이는 데 기여하고 있습니다.",
+  "current_state": "OpenAI는 최첨단 추론 모델에 대한 기업의 수요 증가를 분석하고, 전 세계 ChatGPT Plus 사용자에게 Dots 기능을 확대 제공하며, re:Invent 행사에서 AWS와의 파트너십을 확장하여 기업의 사이버 보안 강화와 AI 도입을 지원하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -576,14 +576,41 @@
         "openai-a435f3dde9cf1dba2e55"
       ],
       "summary": "OpenAI는 기업의 디지털 경험 혁신을 지원하고, AI의 안전한 발전을 위한 표준을 제시하며, 소규모 비즈니스의 운영 효율성을 높이는 데 지속적으로 기여하고 있습니다."
+    },
+    {
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source_ids": [
+        "openai-b29cd02dde08de0185eb",
+        "openai-02aec8b53abe4b2322f6",
+        "openai-0578a492dd719d534746"
+      ],
+      "summary": "OpenAI는 최첨단 추론 모델에 대한 비즈니스 수요 분석 보고서를 발표하는 한편, ChatGPT Plus에 Dots 기능을 글로벌 출시하고 AWS와의 파트너십 확장을 통해 기업용 AI 및 보안 역량을 강화하고 있습니다."
     }
   ],
   "key_facts": [
-    "Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업의 디지털 세계를 고객이 탐색하는 방식에 맞춰 형성하는 Agentic Digital Experience Studio를 사용합니다.",
-    "OpenAI는 AI의 역량이 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 시작점을 제안합니다.",
-    "Smart Biz iT의 창립자 Shawn Thornton의 'dot'은 그의 소규모 팀이 SecuriNav를 개발하는 동안 고객에게 서비스를 제공하고, 작업을 조정하며, 문제를 파악하는 데 도움을 줍니다."
+    "OpenAI Economic Research는 비즈니스 환경에서 최첨단 추론 모델의 활용이 증가하는 양상과 역할별 사용 패턴을 조사함.",
+    "Dots 기능이 전 세계 ChatGPT Plus 사용자에게 제공되어 일상 업무, 앱 연동, 가정 및 직장 업무를 지원하는 능동형 어시스턴트로 기능함.",
+    "OpenAI와 AWS는 re:Invent에서 파트너십을 확대하여 기업의 사이버 방어 강화와 AI 프로덕션 도입을 돕기로 함."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source_ids": [
+        "openai-b29cd02dde08de0185eb",
+        "openai-02aec8b53abe4b2322f6",
+        "openai-0578a492dd719d534746"
+      ],
+      "summary": "OpenAI와 AWS의 re:Invent 파트너십 확대 발표"
+    },
+    {
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source_ids": [
+        "openai-b29cd02dde08de0185eb",
+        "openai-02aec8b53abe4b2322f6",
+        "openai-0578a492dd719d534746"
+      ],
+      "summary": "ChatGPT Plus 전 세계 사용자 대상 Dots 기능 출시"
+    },
     {
       "published_at": "2026-11-30T08:00:00+00:00",
       "source_ids": [
@@ -610,26 +637,6 @@
         "openai-a435f3dde9cf1dba2e55"
       ],
       "summary": "Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업을 위한 Agentic Digital Experience Studio를 출시했습니다."
-    },
-    {
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "source_ids": [
-        "openai-ac2f786b30f6d45772c4",
-        "openai-7758c04a629331bf9638",
-        "openai-7e14b56be67443085907",
-        "openai-a3c9028eefd69cfd15ff"
-      ],
-      "summary": "Intentful의 dot Aria가 웹사이트 조사, 제안서 작성, 메시지 플래그 지정 및 문제 해결에 활용되고 있습니다."
-    },
-    {
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "source_ids": [
-        "openai-ac2f786b30f6d45772c4",
-        "openai-7758c04a629331bf9638",
-        "openai-7e14b56be67443085907",
-        "openai-a3c9028eefd69cfd15ff"
-      ],
-      "summary": "GPT-6 모델이 추론 및 코드를 활용하여 단백질을 설계하는 능력을 입증했습니다."
     }
   ],
   "seen_hashes": [
@@ -668,6 +675,7 @@
     "2b3e12cb9d7455307ac91c9cf4693b41b8e4bd861a9c045711a6184d48259f50",
     "2b9c9d3e5c26e06da1cd132d3a69c40bd28215ccca0db48b8006c6faa7ce12e1",
     "3006e2562ed6d9b0ab928737199eb7df315b3d61251113325a29287808cac940",
+    "32d86dedafd17a52ba2336b0b3194fc9e8c6ff4698637666ddbfa8984b19d441",
     "32e75dfd7173585cca708dfb323e63df860f91fe82a2ba9f80f7431b00c20bac",
     "33297446ed46b3f83fd1bba9a83c0d75e5d1089bdff3ec66273c1ddf339188a1",
     "34d84c354ab85428b75ece3d9eb323f416e40efe7d8c17d0201b2e88ef2f4cbd",
@@ -789,6 +797,7 @@
     "c1d7114bbfc38d3b425085fc94225bb06c09977e14f6054efca349182b339596",
     "c2173aac4050b98deb200ce550d4b6e6f7df3d1324808ef18be2f837e3be172f",
     "c597f9098b7c0c0a6f51a3f3baa6bbe46a9766ebbfe2882e5281f0e9869dd7b3",
+    "c82f03807c9825282eec9b6c374a1cf718613b3364c36cc8110737a60288e598",
     "ca132ab622250535a56242db73f75e73d7d3d571b59942c802d2c061b82f18f0",
     "cdb1f58bcbc6981aa685f3d301e1500d122a21b9f439ace0b50d7a3379094efe",
     "ce04fd7a964d5d596076b142987bc6215c70c83d85f26d0c2ad37cafcd2ec139",
@@ -835,7 +844,8 @@
     "fc636488a74fcc4504635f848a1f8cfa0dea8c841c79458eb4960c8858b1ed72",
     "fd3ce3b219ecf211d5642293751cd950477c01f6c2cb0b4cb439ae7d19abf421",
     "fe8712c2ea192d01d281d51fd4199dd7e471b29cebf20da8e031aa426cb47d7c",
-    "fe9619587b6d2d37b0d86bf470b158848edbfd8fab9a7f0eddc0a754e6503828"
+    "fe9619587b6d2d37b0d86bf470b158848edbfd8fab9a7f0eddc0a754e6503828",
+    "ff85c6fe4a80bd6f2c527ec50d36d9c7cd721a8fa1f4b99a171b6303336f2aac"
   ]
 }
 ---
@@ -844,21 +854,21 @@
 
 ## 현재 상태
 
-OpenAI는 기업의 디지털 경험을 혁신하고 AI의 안전한 발전을 위한 표준을 제안하며, 소규모 비즈니스의 운영 효율성을 높이는 데 기여하고 있습니다.
+OpenAI는 최첨단 추론 모델에 대한 기업의 수요 증가를 분석하고, 전 세계 ChatGPT Plus 사용자에게 Dots 기능을 확대 제공하며, re:Invent 행사에서 AWS와의 파트너십을 확장하여 기업의 사이버 보안 강화와 AI 도입을 지원하고 있습니다.
 
 ## 핵심 정보
 
-- Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업의 디지털 세계를 고객이 탐색하는 방식에 맞춰 형성하는 Agentic Digital Experience Studio를 사용합니다.
-- OpenAI는 AI의 역량이 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 시작점을 제안합니다.
-- Smart Biz iT의 창립자 Shawn Thornton의 'dot'은 그의 소규모 팀이 SecuriNav를 개발하는 동안 고객에게 서비스를 제공하고, 작업을 조정하며, 문제를 파악하는 데 도움을 줍니다.
+- OpenAI Economic Research는 비즈니스 환경에서 최첨단 추론 모델의 활용이 증가하는 양상과 역할별 사용 패턴을 조사함.
+- Dots 기능이 전 세계 ChatGPT Plus 사용자에게 제공되어 일상 업무, 앱 연동, 가정 및 직장 업무를 지원하는 능동형 어시스턴트로 기능함.
+- OpenAI와 AWS는 re:Invent에서 파트너십을 확대하여 기업의 사이버 방어 강화와 AI 프로덕션 도입을 돕기로 함.
 
 ## 최근 변경 사항
 
+- 2026년 12월 3일 05:00 — OpenAI와 AWS의 re:Invent 파트너십 확대 발표 (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
+- 2026년 12월 3일 05:00 — ChatGPT Plus 전 세계 사용자 대상 Dots 기능 출시 (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
 - 2026년 11월 30일 17:00 — Smart Biz iT는 'dots'를 사용하여 소규모 비즈니스를 위한 사이버 코치를 구축하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
 - 2026년 11월 30일 17:00 — OpenAI는 AI가 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 돕는 공유 AI 안전 표준의 시작점을 제안했습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
 - 2026년 11월 30일 17:00 — Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업을 위한 Agentic Digital Experience Studio를 출시했습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
-- 2026년 11월 24일 22:00 — Intentful의 dot Aria가 웹사이트 조사, 제안서 작성, 메시지 플래그 지정 및 문제 해결에 활용되고 있습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
-- 2026년 11월 24일 22:00 — GPT-6 모델이 추론 및 코드를 활용하여 단백질을 설계하는 능력을 입증했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
 
 ## 변경 이력
 
@@ -924,3 +934,4 @@ OpenAI는 기업의 디지털 경험을 혁신하고 AI의 안전한 발전을 �
 - 2026년 11월 24일 06:20 — 최근 OpenAI는 Cisco와 함께 Linux 시스템 보호를 위한 오픈소스 런타임 Shirudo를 선보였으며, AI의 적용 범위를 사내 법무 분야로 확장하는 방안을 논의했습니다. 또한, Richpanel이 GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna와 같은 최신 AI 모델을 활용하여 고객 지원을 자동화하는 성공적인 사례를 발표했습니다. (출처: openai-b0689cf87ab570a441c8, openai-10878202550bbbf922d1, openai-1259b534687dd8b31711)
 - 2026년 11월 24일 22:00 — 최근 OpenAI는 GPT-6 모델의 단백질 설계 능력, Codex와 Astra를 활용한 외계 행성 탐색, 그리고 dot Aria 및 ChatGPT, Codex, GPT-6 모델을 통한 비즈니스 솔루션 제공 등 다양한 분야에서의 기술 발전과 활용 사례를 발표했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
 - 2026년 11월 30일 17:00 — OpenAI는 기업의 디지털 경험 혁신을 지원하고, AI의 안전한 발전을 위한 표준을 제시하며, 소규모 비즈니스의 운영 효율성을 높이는 데 지속적으로 기여하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
+- 2026년 12월 3일 05:00 — OpenAI는 최첨단 추론 모델에 대한 비즈니스 수요 분석 보고서를 발표하는 한편, ChatGPT Plus에 Dots 기능을 글로벌 출시하고 AWS와의 파트너십 확장을 통해 기업용 AI 및 보안 역량을 강화하고 있습니다. (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)

@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "제공된 정보에 따르면, 2026년 블랙 프라이데이 트렌드와 에이전트가 소프트웨어 엔지니어링을 재편하는 방식에 대한 기사가 존재합니다. 하지만 각 기사의 구체적인 내용은 매우 제한적입니다.",
+  "current_state": "Google은 Gemini 4 Live, Gemini 4 Live Translate, 그리고 다양한 개발자 프로젝트와 Family Link의 자녀 보호 기능 개선 등 관련 소식을 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -286,13 +286,50 @@
         "gemini-af6f245f558be2b21504"
       ],
       "summary": "제공된 소스에는 역사적 맥락에 대한 상세한 정보가 없으며, 2026년 11월 30일에 게시된 두 개의 새로운 블로그 게시물에 대한 간략한 언급만 있습니다."
+    },
+    {
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "source_ids": [
+        "gemini-8914fd3ef0b5b92c8744",
+        "gemini-d75d27e44fe63040f902",
+        "gemini-78c71abb22e8c65f823c"
+      ],
+      "summary": "새로운 공식 구글 블로그 소스들을 통해 Gemini 4 Live와 Live Translate의 출시, 개발자들의 Gemini 4 모델 활용 사례, 그리고 Ask Family Link를 통한 자녀 보호 기능 관리의 편리성 향상 등이 확인되었습니다."
     }
   ],
   "key_facts": [
-    "2026년 블랙 프라이데이 트렌드에 관한 기사가 발행되었습니다.",
-    "에이전트가 소프트웨어 엔지니어링을 어떻게 변화시키는지에 대한 기사에서 Google Antigravity 리더 Varun Mohan이 언급되었습니다."
+    "Gemini 4 Live 및 Gemini 4 Live Translate가 소개되었습니다.",
+    "14명의 빌더들이 Gemini 4 모델을 활용해 다양한 프로젝트를 제작한 사례가 공유되었습니다.",
+    "Ask Family Link를 통해 자녀 보호 기능 관리가 더욱 쉬워졌습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "source_ids": [
+        "gemini-8914fd3ef0b5b92c8744",
+        "gemini-d75d27e44fe63040f902",
+        "gemini-78c71abb22e8c65f823c"
+      ],
+      "summary": "Gemini 4 모델 활용 사례 공개"
+    },
+    {
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "source_ids": [
+        "gemini-8914fd3ef0b5b92c8744",
+        "gemini-d75d27e44fe63040f902",
+        "gemini-78c71abb22e8c65f823c"
+      ],
+      "summary": "Gemini 4 Live와 Gemini 4 Live Translate 기능 발표"
+    },
+    {
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "source_ids": [
+        "gemini-8914fd3ef0b5b92c8744",
+        "gemini-d75d27e44fe63040f902",
+        "gemini-78c71abb22e8c65f823c"
+      ],
+      "summary": "Ask Family Link 기반 자녀 보호 기능 개선"
+    },
     {
       "published_at": "2026-11-30T19:00:00+00:00",
       "source_ids": [
@@ -308,31 +345,6 @@
         "gemini-af6f245f558be2b21504"
       ],
       "summary": "2026년 11월 30일에 발행된 새로운 기사들이 있습니다."
-    },
-    {
-      "published_at": "2026-11-24T16:00:00+00:00",
-      "source_ids": [
-        "gemini-a7a0adf7d6c734e350c9",
-        "gemini-141c148d6874e34e1405"
-      ],
-      "summary": "Google Gemini가 Golden State 조직(Warriors, Valkyries, Chase Center 포함)과 팬들을 위해 팬 경험 및 비즈니스 운영을 지원하는 새로운 파트너십을 맺었습니다."
-    },
-    {
-      "published_at": "2026-11-24T16:00:00+00:00",
-      "source_ids": [
-        "gemini-a7a0adf7d6c734e350c9",
-        "gemini-141c148d6874e34e1405"
-      ],
-      "summary": "Gemini 4 Neon 모델을 활용한 빌더들의 새로운 창작물들이 공개되었습니다."
-    },
-    {
-      "published_at": "2026-11-23T18:00:00+00:00",
-      "source_ids": [
-        "gemini-17a4c12938fd3e486763",
-        "gemini-930259be17ccb09d7c21",
-        "gemini-4f5fe20de68e9dfdec37"
-      ],
-      "summary": "Google 검색에 \"Personal Intelligence\" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다."
     }
   ],
   "seen_hashes": [
@@ -352,6 +364,7 @@
     "205edede835e230f47bd9b48c99c2872a996df5ce983d0853dd693ad8122d2e1",
     "232ac1ecf683baf142febc1f331fb5ee1760f425f41e8c832357a01a5acbf6f2",
     "25a006db28eb2cb6b57ad593e2de393aff31ddddde30c531cd65191f0a3eb10c",
+    "262548d61629550daa97fd66c73dcecabbc60ee7fa5f57132376362a53af6240",
     "319df7fecd10f82839948a83de55440289ded38a0c05115f792220c51f439f74",
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
     "3d93dab456ecb9c85f4de042ff22008afa1af046501d9905276a95eec267c5cd",
@@ -373,6 +386,7 @@
     "7a5d5a2acef7650d6516ebbe7b25b33fb17e2f5484c2d94ebd5ac2db18cee0ac",
     "7d75fe3aad8d72a1bd08a31ea1892e11e1869a4344d00d0873d8a9084880a871",
     "7f2c424d8b571808acf3dc5c4755de93691fd2654b68f7163fdcdb987f46f332",
+    "83662ae8398c718f6c506cbda115d5cbaf59e42e7c5f26f59a1efeeb0759c205",
     "87640befa7b2b5323e0d649508df6e35869e587e9ac0961ca6ddabf6b1707f1d",
     "8db64e32da73abd6e8a11ec574f2c8b0870d3b54a1202b2aaec763612105a77e",
     "90428287e7330dda1013088381e0035cd878f0020ba20bc9f71cbb464e22c6e5",
@@ -390,6 +404,7 @@
     "ac03d4c94041ef09c8538dec5e1fb4044ab346480de643908343c7fb401eee5c",
     "ad88486afcb221923120c26f806fc05ecd66d7d6729a01ebb10639a9ed4306bb",
     "af6aa4ad3655e3844d5e397396360c6047b28e482bfc038c8f9a1a3ad74f8dad",
+    "ba6f26db19865b3a449b977db08cf8071c2d05dae3a721bfa08148089ff71882",
     "c9e7118463e0ff2f986200a7f648f354a2e9d5d6108b67d2d597f6406e9d8403",
     "ca7f7a21be8dbacfbb1a08b4866f40a3c13556b824073f2a2a88ead457549834",
     "d02b808db647b483bc4116f28e05fa3c286f047a06c8d055c7a41d76df13b185",
@@ -413,20 +428,21 @@
 
 ## 현재 상태
 
-제공된 정보에 따르면, 2026년 블랙 프라이데이 트렌드와 에이전트가 소프트웨어 엔지니어링을 재편하는 방식에 대한 기사가 존재합니다. 하지만 각 기사의 구체적인 내용은 매우 제한적입니다.
+Google은 Gemini 4 Live, Gemini 4 Live Translate, 그리고 다양한 개발자 프로젝트와 Family Link의 자녀 보호 기능 개선 등 관련 소식을 발표했습니다.
 
 ## 핵심 정보
 
-- 2026년 블랙 프라이데이 트렌드에 관한 기사가 발행되었습니다.
-- 에이전트가 소프트웨어 엔지니어링을 어떻게 변화시키는지에 대한 기사에서 Google Antigravity 리더 Varun Mohan이 언급되었습니다.
+- Gemini 4 Live 및 Gemini 4 Live Translate가 소개되었습니다.
+- 14명의 빌더들이 Gemini 4 모델을 활용해 다양한 프로젝트를 제작한 사례가 공유되었습니다.
+- Ask Family Link를 통해 자녀 보호 기능 관리가 더욱 쉬워졌습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 3일 02:00 — Gemini 4 모델 활용 사례 공개 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
+- 2026년 12월 3일 02:00 — Gemini 4 Live와 Gemini 4 Live Translate 기능 발표 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
+- 2026년 12월 3일 02:00 — Ask Family Link 기반 자녀 보호 기능 개선 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 - 2026년 12월 1일 04:00 — 이 기사들은 2026년 블랙 프라이데이 트렌드와 에이전트의 소프트웨어 엔지니어링 재편이라는 주제를 다룹니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
 - 2026년 12월 1일 04:00 — 2026년 11월 30일에 발행된 새로운 기사들이 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
-- 2026년 11월 25일 01:00 — Google Gemini가 Golden State 조직(Warriors, Valkyries, Chase Center 포함)과 팬들을 위해 팬 경험 및 비즈니스 운영을 지원하는 새로운 파트너십을 맺었습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
-- 2026년 11월 25일 01:00 — Gemini 4 Neon 모델을 활용한 빌더들의 새로운 창작물들이 공개되었습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
-- 2026년 11월 24일 03:00 — Google 검색에 "Personal Intelligence" 기능이 도입되어 사용자에게 더욱 개인화된 검색 경험을 제공합니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 
 ## 변경 이력
 
@@ -466,3 +482,4 @@
 - 2026년 11월 24일 03:00 — Google은 Gemini 모델의 지속적인 발전과 함께, 새로운 도구와 검색 기능의 통합을 통해 사용자에게 혁신적이고 개인화된 경험을 제공하기 위해 노력하고 있습니다. (출처: gemini-17a4c12938fd3e486763, gemini-930259be17ccb09d7c21, gemini-4f5fe20de68e9dfdec37)
 - 2026년 11월 25일 01:00 — Google Gemini는 Golden State와의 파트너십을 통해 스포츠 및 엔터테인먼트 분야에서 그 활용 범위를 확장하고 있으며, Gemini 4 Neon과 같은 모델은 개발자 커뮤니티에서 창의적인 프로젝트에 사용되고 있습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
 - 2026년 12월 1일 04:00 — 제공된 소스에는 역사적 맥락에 대한 상세한 정보가 없으며, 2026년 11월 30일에 게시된 두 개의 새로운 블로그 게시물에 대한 간략한 언급만 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
+- 2026년 12월 3일 02:00 — 새로운 공식 구글 블로그 소스들을 통해 Gemini 4 Live와 Live Translate의 출시, 개발자들의 Gemini 4 모델 활용 사례, 그리고 Ask Family Link를 통한 자녀 보호 기능 관리의 편리성 향상 등이 확인되었습니다. (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
