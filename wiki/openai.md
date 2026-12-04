@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 최첨단 추론 모델에 대한 기업의 수요 증가를 분석하고, 전 세계 ChatGPT Plus 사용자에게 Dots 기능을 확대 제공하며, re:Invent 행사에서 AWS와의 파트너십을 확장하여 기업의 사이버 보안 강화와 AI 도입을 지원하고 있습니다.",
+  "current_state": "Intuit과 OpenAI는 복잡한 워크플로를 보호하기 위해 NightFalcon을 구축했으며, OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정하는 방법을 설명하고 있습니다. 또한 Pillsbury는 법률 지식 접근 방식을 혁신하기 위해 AI를 도입하고 있으며, Leave a Nest는 슬랙(Slack)에서의 IT 요청 처리 및 업무에 dot을 활용하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -585,14 +585,55 @@
         "openai-0578a492dd719d534746"
       ],
       "summary": "OpenAI는 최첨단 추론 모델에 대한 비즈니스 수요 분석 보고서를 발표하는 한편, ChatGPT Plus에 Dots 기능을 글로벌 출시하고 AWS와의 파트너십 확장을 통해 기업용 AI 및 보안 역량을 강화하고 있습니다."
+    },
+    {
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source_ids": [
+        "openai-4cb875fa8c036c79f5f0",
+        "openai-945434b71ed25cba0649",
+        "openai-3e66faa090f5761e701a",
+        "openai-cb268dfcb2ffdabc133d"
+      ],
+      "summary": "Intuit과 OpenAI의 NightFalcon 협업, OpenAI의 정렬 측정 방법론 공개, 그리고 Pillsbury와 Leave a Nest의 AI 고객 활용 사례가 새롭게 발표되었습니다."
     }
   ],
   "key_facts": [
-    "OpenAI Economic Research는 비즈니스 환경에서 최첨단 추론 모델의 활용이 증가하는 양상과 역할별 사용 패턴을 조사함.",
-    "Dots 기능이 전 세계 ChatGPT Plus 사용자에게 제공되어 일상 업무, 앱 연동, 가정 및 직장 업무를 지원하는 능동형 어시스턴트로 기능함.",
-    "OpenAI와 AWS는 re:Invent에서 파트너십을 확대하여 기업의 사이버 방어 강화와 AI 프로덕션 도입을 돕기로 함."
+    "Intuit과 OpenAI는 복잡한 워크플로를 자동 조사하고 수정하는 NightFalcon을 구축했습니다.",
+    "OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정합니다.",
+    "Pillsbury의 최고 AI 책임자 Oz Benamram은 AI가 법률 전문가들의 과거 업무 활용을 도우면서 법적 판단력은 유지할 수 있다고 설명했습니다.",
+    "Leave a Nest의 CIO George Yoshida는 dot을 통해 세미나 전 오래된 슬라이드를 발견하고 슬랙(Slack)에서 IT 요청을 처리하고 있습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source_ids": [
+        "openai-4cb875fa8c036c79f5f0",
+        "openai-945434b71ed25cba0649",
+        "openai-3e66faa090f5761e701a",
+        "openai-cb268dfcb2ffdabc133d"
+      ],
+      "summary": "Pillsbury와 Leave a Nest의 AI 활용 고객 사례가 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source_ids": [
+        "openai-4cb875fa8c036c79f5f0",
+        "openai-945434b71ed25cba0649",
+        "openai-3e66faa090f5761e701a",
+        "openai-cb268dfcb2ffdabc133d"
+      ],
+      "summary": "OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다."
+    },
+    {
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source_ids": [
+        "openai-4cb875fa8c036c79f5f0",
+        "openai-945434b71ed25cba0649",
+        "openai-3e66faa090f5761e701a",
+        "openai-cb268dfcb2ffdabc133d"
+      ],
+      "summary": "NightFalcon 시스템이 Intuit의 비즈니스 맥락과 OpenAI의 사이버 기능을 결합하여 도입되었습니다."
+    },
     {
       "published_at": "2026-12-02T20:00:00+00:00",
       "source_ids": [
@@ -610,33 +651,6 @@
         "openai-0578a492dd719d534746"
       ],
       "summary": "ChatGPT Plus 전 세계 사용자 대상 Dots 기능 출시"
-    },
-    {
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source_ids": [
-        "openai-c342853d324ffd162b14",
-        "openai-ed36a6f663ddfbb00cf6",
-        "openai-a435f3dde9cf1dba2e55"
-      ],
-      "summary": "Smart Biz iT는 'dots'를 사용하여 소규모 비즈니스를 위한 사이버 코치를 구축하고 있습니다."
-    },
-    {
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source_ids": [
-        "openai-c342853d324ffd162b14",
-        "openai-ed36a6f663ddfbb00cf6",
-        "openai-a435f3dde9cf1dba2e55"
-      ],
-      "summary": "OpenAI는 AI가 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 돕는 공유 AI 안전 표준의 시작점을 제안했습니다."
-    },
-    {
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source_ids": [
-        "openai-c342853d324ffd162b14",
-        "openai-ed36a6f663ddfbb00cf6",
-        "openai-a435f3dde9cf1dba2e55"
-      ],
-      "summary": "Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업을 위한 Agentic Digital Experience Studio를 출시했습니다."
     }
   ],
   "seen_hashes": [
@@ -686,6 +700,7 @@
     "3c316bd8fe17537c69d2dea5517e6f24c8a49d170514b988d86b9745c8b4e8e1",
     "3eeb54801d70b48650e4be9113595f420fc51266139d503d82c32d4ab2ab0c68",
     "3ef898e58e738e8ff03c8130399b584472c5f779c6f1cddd939c6c5a3b61572e",
+    "3f5361340f7738466fc6fca1eeca9842e17d2760fc2cc1829f12bd9f693b5f96",
     "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78",
     "40fe4df18fa8f4b3f81b1b900ac4a2d82a97ca6ef8e3825eb319f1f279c4f421",
     "41c44dd9c9cbf81ec78ea14ca2e16291027db763a2753e8c902739f58ecfd872",
@@ -718,6 +733,7 @@
     "5de646b3ab370caa077a7cdc3e9b4bdea68367c77b722277fb1a8cd8815c67c5",
     "5ea94e4c4286a114581885473e04bf635cbaab0c1e61cf3ea7ccf8ff3f837ddb",
     "6088f4ea402783e64d6b87f81ec3f492eef9ec1ac39df0eefe939a28f93c5c4a",
+    "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb",
     "6429b089931a3307ad72dd771de49905ed9a74fc2e9e06927fc0537f5d18fd1e",
     "6435c17b701b1041cc77f5d0353c4bc8d38231335d631af44f00fc678a5c11a0",
     "65322153b065b705eb6e93782347927c97a5bd1bb3bf0c44d476a4ef9322e8af",
@@ -738,6 +754,7 @@
     "7e2cea82fc626b90fef309e59b73e5270efaa62f50d402768d1089b7be5d92df",
     "7e4e59a3655dae787f875eed162c45d1b8165d9edb25678cd917082c39da6242",
     "80bb9ce908f57e4ec0dbef6e830ab0f0aeaf05c75d3318d110fac549d2f0f8bc",
+    "8306c9c2cfa9add3e53930befd8da611ef03b26cb71dac33be449aa6be0dbc5a",
     "8539e273b47da9492f120888e827cf67641389605e550587344ee150a2e3b570",
     "85d953a63c4281f0caa98bc15c1774c8bec272cb7e6f1d5029feec8b11588d47",
     "86f350cd5c50e9bd4ea9e583815a562c53f7d12bd242dc7787a1b14f90c6ff2f",
@@ -774,6 +791,7 @@
     "aaeff6aff65867f4588251d5b604c28c96a333b2dcf6f27c3d0283eb5c8b1eb5",
     "ab7c4914332df1d16fac5827f6e61dc697a1c891f5ec6cafcfc8af95c63edec3",
     "ac08cc6d3755bd7519e29a514c269b7d2462c6d2b1a3a3de972a603f4bc03f8f",
+    "adc21f9ccd5edbb5a69056116ac3b9eae8a4ef01795c1bca2cb255511b82b33e",
     "aec25ffd9e3c32072bb6c9f19f12f158cbcf286c44bd2522df1b0a1fa55b3423",
     "af232761343ad3368fb104e6964ed0bf473ee97b3ec8e3a0d1a5b132a09ee7ca",
     "b0a77a64cbbe0ca1ce3d49be40429f75bc825a31adcf9dc0a856396e4fd84e44",
@@ -854,21 +872,22 @@
 
 ## 현재 상태
 
-OpenAI는 최첨단 추론 모델에 대한 기업의 수요 증가를 분석하고, 전 세계 ChatGPT Plus 사용자에게 Dots 기능을 확대 제공하며, re:Invent 행사에서 AWS와의 파트너십을 확장하여 기업의 사이버 보안 강화와 AI 도입을 지원하고 있습니다.
+Intuit과 OpenAI는 복잡한 워크플로를 보호하기 위해 NightFalcon을 구축했으며, OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정하는 방법을 설명하고 있습니다. 또한 Pillsbury는 법률 지식 접근 방식을 혁신하기 위해 AI를 도입하고 있으며, Leave a Nest는 슬랙(Slack)에서의 IT 요청 처리 및 업무에 dot을 활용하고 있습니다.
 
 ## 핵심 정보
 
-- OpenAI Economic Research는 비즈니스 환경에서 최첨단 추론 모델의 활용이 증가하는 양상과 역할별 사용 패턴을 조사함.
-- Dots 기능이 전 세계 ChatGPT Plus 사용자에게 제공되어 일상 업무, 앱 연동, 가정 및 직장 업무를 지원하는 능동형 어시스턴트로 기능함.
-- OpenAI와 AWS는 re:Invent에서 파트너십을 확대하여 기업의 사이버 방어 강화와 AI 프로덕션 도입을 돕기로 함.
+- Intuit과 OpenAI는 복잡한 워크플로를 자동 조사하고 수정하는 NightFalcon을 구축했습니다.
+- OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정합니다.
+- Pillsbury의 최고 AI 책임자 Oz Benamram은 AI가 법률 전문가들의 과거 업무 활용을 도우면서 법적 판단력은 유지할 수 있다고 설명했습니다.
+- Leave a Nest의 CIO George Yoshida는 dot을 통해 세미나 전 오래된 슬라이드를 발견하고 슬랙(Slack)에서 IT 요청을 처리하고 있습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 3일 23:00 — Pillsbury와 Leave a Nest의 AI 활용 고객 사례가 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
+- 2026년 12월 3일 23:00 — OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
+- 2026년 12월 3일 23:00 — NightFalcon 시스템이 Intuit의 비즈니스 맥락과 OpenAI의 사이버 기능을 결합하여 도입되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 - 2026년 12월 3일 05:00 — OpenAI와 AWS의 re:Invent 파트너십 확대 발표 (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
 - 2026년 12월 3일 05:00 — ChatGPT Plus 전 세계 사용자 대상 Dots 기능 출시 (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
-- 2026년 11월 30일 17:00 — Smart Biz iT는 'dots'를 사용하여 소규모 비즈니스를 위한 사이버 코치를 구축하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
-- 2026년 11월 30일 17:00 — OpenAI는 AI가 더욱 강력해짐에 따라 사람들이 통제권을 유지할 수 있도록 돕는 공유 AI 안전 표준의 시작점을 제안했습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
-- 2026년 11월 30일 17:00 — Netomi는 OpenAI의 최첨단 인텔리전스를 활용하여 기업을 위한 Agentic Digital Experience Studio를 출시했습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
 
 ## 변경 이력
 
@@ -935,3 +954,4 @@ OpenAI는 최첨단 추론 모델에 대한 기업의 수요 증가를 분석하
 - 2026년 11월 24일 22:00 — 최근 OpenAI는 GPT-6 모델의 단백질 설계 능력, Codex와 Astra를 활용한 외계 행성 탐색, 그리고 dot Aria 및 ChatGPT, Codex, GPT-6 모델을 통한 비즈니스 솔루션 제공 등 다양한 분야에서의 기술 발전과 활용 사례를 발표했습니다. (출처: openai-ac2f786b30f6d45772c4, openai-7758c04a629331bf9638, openai-7e14b56be67443085907, openai-a3c9028eefd69cfd15ff)
 - 2026년 11월 30일 17:00 — OpenAI는 기업의 디지털 경험 혁신을 지원하고, AI의 안전한 발전을 위한 표준을 제시하며, 소규모 비즈니스의 운영 효율성을 높이는 데 지속적으로 기여하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
 - 2026년 12월 3일 05:00 — OpenAI는 최첨단 추론 모델에 대한 비즈니스 수요 분석 보고서를 발표하는 한편, ChatGPT Plus에 Dots 기능을 글로벌 출시하고 AWS와의 파트너십 확장을 통해 기업용 AI 및 보안 역량을 강화하고 있습니다. (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
+- 2026년 12월 3일 23:00 — Intuit과 OpenAI의 NightFalcon 협업, OpenAI의 정렬 측정 방법론 공개, 그리고 Pillsbury와 Leave a Nest의 AI 고객 활용 사례가 새롭게 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)

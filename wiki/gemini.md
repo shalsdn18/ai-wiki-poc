@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google은 Gemini 4 Live, Gemini 4 Live Translate, 그리고 다양한 개발자 프로젝트와 Family Link의 자녀 보호 기능 개선 등 관련 소식을 발표했습니다.",
+  "current_state": "2026년 11월과 12월에 발표된 구글 AI 및 Gemini 관련 최신 업데이트와 연휴 시즌 트렌드, 프롬프트 팁이 공개되었습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -295,14 +295,37 @@
         "gemini-78c71abb22e8c65f823c"
       ],
       "summary": "새로운 공식 구글 블로그 소스들을 통해 Gemini 4 Live와 Live Translate의 출시, 개발자들의 Gemini 4 모델 활용 사례, 그리고 Ask Family Link를 통한 자녀 보호 기능 관리의 편리성 향상 등이 확인되었습니다."
+    },
+    {
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "source_ids": [
+        "gemini-b609acd62fea23332e1a",
+        "gemini-f72d1d40936600152823"
+      ],
+      "summary": "2026년 11월 및 12월 공식 구글 블로그를 통해 Gemini 관련 최신 AI 뉴스 업데이트와 연휴 시즌 활용 팁 및 트렌드가 발표되었습니다."
     }
   ],
   "key_facts": [
-    "Gemini 4 Live 및 Gemini 4 Live Translate가 소개되었습니다.",
-    "14명의 빌더들이 Gemini 4 모델을 활용해 다양한 프로젝트를 제작한 사례가 공유되었습니다.",
-    "Ask Family Link를 통해 자녀 보호 기능 관리가 더욱 쉬워졌습니다."
+    "구글은 2026년 11월 최신 AI 소식을 발표했습니다.",
+    "Gemini 앱과 관련하여 2026년 연휴 시즌의 3가지 트렌드와 시도해 볼 수 있는 프롬프트가 소개되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "source_ids": [
+        "gemini-b609acd62fea23332e1a",
+        "gemini-f72d1d40936600152823"
+      ],
+      "summary": "연휴 선물, 요리 재료 촬영, 비행기 창밖 도시 풍경 등 Gemini 앱을 활용한 3가지 연휴 트렌드와 프롬프트가 안내되었습니다."
+    },
+    {
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "source_ids": [
+        "gemini-b609acd62fea23332e1a",
+        "gemini-f72d1d40936600152823"
+      ],
+      "summary": "2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다."
+    },
     {
       "published_at": "2026-12-02T17:00:00+00:00",
       "source_ids": [
@@ -329,22 +352,6 @@
         "gemini-78c71abb22e8c65f823c"
       ],
       "summary": "Ask Family Link 기반 자녀 보호 기능 개선"
-    },
-    {
-      "published_at": "2026-11-30T19:00:00+00:00",
-      "source_ids": [
-        "gemini-c26bc6a4e09f03b2713c",
-        "gemini-af6f245f558be2b21504"
-      ],
-      "summary": "이 기사들은 2026년 블랙 프라이데이 트렌드와 에이전트의 소프트웨어 엔지니어링 재편이라는 주제를 다룹니다."
-    },
-    {
-      "published_at": "2026-11-30T19:00:00+00:00",
-      "source_ids": [
-        "gemini-c26bc6a4e09f03b2713c",
-        "gemini-af6f245f558be2b21504"
-      ],
-      "summary": "2026년 11월 30일에 발행된 새로운 기사들이 있습니다."
     }
   ],
   "seen_hashes": [
@@ -361,6 +368,7 @@
     "1521f48d60e8c05208662bef3d7170101df2b1071e78e834b90095cdcc310a3b",
     "1b78aea5c3a7de7a7f3d82fd60d26c390cbbd186e1964ed55ae0fa4abb6152c4",
     "1bdd9bdc4979df1e41056facfaf34c9b5848ac913b9aecabfec455343f1dde81",
+    "1c075f576c4c1a83a5f1160cf1e57ef62f20bb1a7da6fbc0e9a8d8681ddecddc",
     "205edede835e230f47bd9b48c99c2872a996df5ce983d0853dd693ad8122d2e1",
     "232ac1ecf683baf142febc1f331fb5ee1760f425f41e8c832357a01a5acbf6f2",
     "25a006db28eb2cb6b57ad593e2de393aff31ddddde30c531cd65191f0a3eb10c",
@@ -369,6 +377,7 @@
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
     "3d93dab456ecb9c85f4de042ff22008afa1af046501d9905276a95eec267c5cd",
     "43483c34fedc144e145b0b2ea70a2b945f84f388e7aadef8f15c226dcf7e9a75",
+    "4e0daf0a46f4f640b3ae5e2436148fef478d6f0aa1c7a9a67d665cf45e17e8f6",
     "4f860df200931a6dbf6b7c0616102ed714a7353aa41062c49df68b91c4a7c807",
     "51f6b669c3bafd1057984d5ee046d4a3c16dab581bf2416da390d014fa036d5f",
     "5401e34114e1aa83feafb30fcac5e682adbfa55e4d3235b7595b981399cf5693",
@@ -428,21 +437,20 @@
 
 ## 현재 상태
 
-Google은 Gemini 4 Live, Gemini 4 Live Translate, 그리고 다양한 개발자 프로젝트와 Family Link의 자녀 보호 기능 개선 등 관련 소식을 발표했습니다.
+2026년 11월과 12월에 발표된 구글 AI 및 Gemini 관련 최신 업데이트와 연휴 시즌 트렌드, 프롬프트 팁이 공개되었습니다.
 
 ## 핵심 정보
 
-- Gemini 4 Live 및 Gemini 4 Live Translate가 소개되었습니다.
-- 14명의 빌더들이 Gemini 4 모델을 활용해 다양한 프로젝트를 제작한 사례가 공유되었습니다.
-- Ask Family Link를 통해 자녀 보호 기능 관리가 더욱 쉬워졌습니다.
+- 구글은 2026년 11월 최신 AI 소식을 발표했습니다.
+- Gemini 앱과 관련하여 2026년 연휴 시즌의 3가지 트렌드와 시도해 볼 수 있는 프롬프트가 소개되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 4일 02:00 — 연휴 선물, 요리 재료 촬영, 비행기 창밖 도시 풍경 등 Gemini 앱을 활용한 3가지 연휴 트렌드와 프롬프트가 안내되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
+- 2026년 12월 4일 02:00 — 2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 - 2026년 12월 3일 02:00 — Gemini 4 모델 활용 사례 공개 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 - 2026년 12월 3일 02:00 — Gemini 4 Live와 Gemini 4 Live Translate 기능 발표 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 - 2026년 12월 3일 02:00 — Ask Family Link 기반 자녀 보호 기능 개선 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
-- 2026년 12월 1일 04:00 — 이 기사들은 2026년 블랙 프라이데이 트렌드와 에이전트의 소프트웨어 엔지니어링 재편이라는 주제를 다룹니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
-- 2026년 12월 1일 04:00 — 2026년 11월 30일에 발행된 새로운 기사들이 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
 
 ## 변경 이력
 
@@ -483,3 +491,4 @@ Google은 Gemini 4 Live, Gemini 4 Live Translate, 그리고 다양한 개발자 
 - 2026년 11월 25일 01:00 — Google Gemini는 Golden State와의 파트너십을 통해 스포츠 및 엔터테인먼트 분야에서 그 활용 범위를 확장하고 있으며, Gemini 4 Neon과 같은 모델은 개발자 커뮤니티에서 창의적인 프로젝트에 사용되고 있습니다. (출처: gemini-a7a0adf7d6c734e350c9, gemini-141c148d6874e34e1405)
 - 2026년 12월 1일 04:00 — 제공된 소스에는 역사적 맥락에 대한 상세한 정보가 없으며, 2026년 11월 30일에 게시된 두 개의 새로운 블로그 게시물에 대한 간략한 언급만 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
 - 2026년 12월 3일 02:00 — 새로운 공식 구글 블로그 소스들을 통해 Gemini 4 Live와 Live Translate의 출시, 개발자들의 Gemini 4 모델 활용 사례, 그리고 Ask Family Link를 통한 자녀 보호 기능 관리의 편리성 향상 등이 확인되었습니다. (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
+- 2026년 12월 4일 02:00 — 2026년 11월 및 12월 공식 구글 블로그를 통해 Gemini 관련 최신 AI 뉴스 업데이트와 연휴 시즌 활용 팁 및 트렌드가 발표되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
