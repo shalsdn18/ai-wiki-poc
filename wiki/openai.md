@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Intuit과 OpenAI는 복잡한 워크플로를 보호하기 위해 NightFalcon을 구축했으며, OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정하는 방법을 설명하고 있습니다. 또한 Pillsbury는 법률 지식 접근 방식을 혁신하기 위해 AI를 도입하고 있으며, Leave a Nest는 슬랙(Slack)에서의 IT 요청 처리 및 업무에 dot을 활용하고 있습니다.",
+  "current_state": "OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 지원 확대와 Sierra의 Codex 활용 사례를 공개했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -595,15 +595,37 @@
         "openai-cb268dfcb2ffdabc133d"
       ],
       "summary": "Intuit과 OpenAI의 NightFalcon 협업, OpenAI의 정렬 측정 방법론 공개, 그리고 Pillsbury와 Leave a Nest의 AI 고객 활용 사례가 새롭게 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source_ids": [
+        "openai-7dd96501f27b5a89d487",
+        "openai-d5586bff1aad9fb6a4c5"
+      ],
+      "summary": "OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 접근성 확대 조치를 발표했으며, 고객사인 Sierra가 Codex를 통해 내부 AI 플랫폼 구축 업무를 크게 단축한 사례를 공개했습니다."
     }
   ],
   "key_facts": [
-    "Intuit과 OpenAI는 복잡한 워크플로를 자동 조사하고 수정하는 NightFalcon을 구축했습니다.",
-    "OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정합니다.",
-    "Pillsbury의 최고 AI 책임자 Oz Benamram은 AI가 법률 전문가들의 과거 업무 활용을 도우면서 법적 판단력은 유지할 수 있다고 설명했습니다.",
-    "Leave a Nest의 CIO George Yoshida는 dot을 통해 세미나 전 오래된 슬라이드를 발견하고 슬랙(Slack)에서 IT 요청을 처리하고 있습니다."
+    "캘리포니아의 적격 주 및 지방 자치 단체는 월별 사용자 플랫폼 이용료 없이 ChatGPT Enterprise를 이용할 수 있으며 사용량의 50% 할인을 받을 수 있습니다.",
+    "Sierra는 Codex를 활용하여 내부 AI 플랫폼을 구축 및 확장함으로써 직원들이 답변을 찾고, 회의를 준비하고, 코드를 배포하는 등의 작업을 수행합니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source_ids": [
+        "openai-7dd96501f27b5a89d487",
+        "openai-d5586bff1aad9fb6a4c5"
+      ],
+      "summary": "캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공"
+    },
+    {
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source_ids": [
+        "openai-7dd96501f27b5a89d487",
+        "openai-d5586bff1aad9fb6a4c5"
+      ],
+      "summary": "Sierra의 Codex 활용 성공 사례 공개 (3개월 분량의 업무를 2일 만에 완료)"
+    },
     {
       "published_at": "2026-12-03T14:00:00+00:00",
       "source_ids": [
@@ -633,24 +655,6 @@
         "openai-cb268dfcb2ffdabc133d"
       ],
       "summary": "NightFalcon 시스템이 Intuit의 비즈니스 맥락과 OpenAI의 사이버 기능을 결합하여 도입되었습니다."
-    },
-    {
-      "published_at": "2026-12-02T20:00:00+00:00",
-      "source_ids": [
-        "openai-b29cd02dde08de0185eb",
-        "openai-02aec8b53abe4b2322f6",
-        "openai-0578a492dd719d534746"
-      ],
-      "summary": "OpenAI와 AWS의 re:Invent 파트너십 확대 발표"
-    },
-    {
-      "published_at": "2026-12-02T20:00:00+00:00",
-      "source_ids": [
-        "openai-b29cd02dde08de0185eb",
-        "openai-02aec8b53abe4b2322f6",
-        "openai-0578a492dd719d534746"
-      ],
-      "summary": "ChatGPT Plus 전 세계 사용자 대상 Dots 기능 출시"
     }
   ],
   "seen_hashes": [
@@ -683,6 +687,7 @@
     "259a2243152e8a5ec288be2ba0d58a0a22fca199f80b39aff6cdc83039edb4a5",
     "264fe298791a212010758fa180003ed4e9f798079c3039607494e90c3a12f9eb",
     "26847aaf596f24cd9ef4dbe3da5975c957687b0d4567ad856c1314aaaf6f7217",
+    "27890fe0d2926ff9d0a3e6c5ddf876fcabd5c713dc19910ca5e0a0d8cb8d3810",
     "28dfe1fc07b1686164cf6c6ecb2802cb3e0abde61e25422442e5a04d7e6f8537",
     "29b92c1f5c2e2ea91b9175563bd2047641efd938584acf0bc6a7c341fd3037ed",
     "2aac48a05cd79ccc46d75205d8e904d647e03e69ff89da11809cb3c556201abf",
@@ -712,6 +717,7 @@
     "4861198fb158097b67e623050039af877657077d2935f9b558c1fea0c036d5e2",
     "4a712299f42c3f2daec11a1b03bc28760666e53967a93d9ae18ea1befaccf913",
     "4b13441179035d64e85063fee39cc3cc3bb4797ed55c0cdcd5cd08e8cd4de986",
+    "4b3b4a7cd63c051449992eb79e545fa32f8028776ba00cf8fd2b33e4f8c3aaf3",
     "4b460fb8393151b71252b179d9855afd9c3effcb0a10dee0d79f3aa5e8f0d66a",
     "4b58459af7180df9bce090ffcc756d78ea1ce130bb5001623b56c5d70dd47fef",
     "4b70b6f7621f6aaad76dfb1e5ec6e1d956d0e3dbcae95cc99fe010f5d3d4a480",
@@ -872,22 +878,20 @@
 
 ## 현재 상태
 
-Intuit과 OpenAI는 복잡한 워크플로를 보호하기 위해 NightFalcon을 구축했으며, OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정하는 방법을 설명하고 있습니다. 또한 Pillsbury는 법률 지식 접근 방식을 혁신하기 위해 AI를 도입하고 있으며, Leave a Nest는 슬랙(Slack)에서의 IT 요청 처리 및 업무에 dot을 활용하고 있습니다.
+OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 지원 확대와 Sierra의 Codex 활용 사례를 공개했습니다.
 
 ## 핵심 정보
 
-- Intuit과 OpenAI는 복잡한 워크플로를 자동 조사하고 수정하는 NightFalcon을 구축했습니다.
-- OpenAI는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬(alignment)을 측정합니다.
-- Pillsbury의 최고 AI 책임자 Oz Benamram은 AI가 법률 전문가들의 과거 업무 활용을 도우면서 법적 판단력은 유지할 수 있다고 설명했습니다.
-- Leave a Nest의 CIO George Yoshida는 dot을 통해 세미나 전 오래된 슬라이드를 발견하고 슬랙(Slack)에서 IT 요청을 처리하고 있습니다.
+- 캘리포니아의 적격 주 및 지방 자치 단체는 월별 사용자 플랫폼 이용료 없이 ChatGPT Enterprise를 이용할 수 있으며 사용량의 50% 할인을 받을 수 있습니다.
+- Sierra는 Codex를 활용하여 내부 AI 플랫폼을 구축 및 확장함으로써 직원들이 답변을 찾고, 회의를 준비하고, 코드를 배포하는 등의 작업을 수행합니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 5일 01:00 — 캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공 (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
+- 2026년 12월 5일 01:00 — Sierra의 Codex 활용 성공 사례 공개 (3개월 분량의 업무를 2일 만에 완료) (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
 - 2026년 12월 3일 23:00 — Pillsbury와 Leave a Nest의 AI 활용 고객 사례가 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 - 2026년 12월 3일 23:00 — OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 - 2026년 12월 3일 23:00 — NightFalcon 시스템이 Intuit의 비즈니스 맥락과 OpenAI의 사이버 기능을 결합하여 도입되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
-- 2026년 12월 3일 05:00 — OpenAI와 AWS의 re:Invent 파트너십 확대 발표 (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
-- 2026년 12월 3일 05:00 — ChatGPT Plus 전 세계 사용자 대상 Dots 기능 출시 (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
 
 ## 변경 이력
 
@@ -955,3 +959,4 @@ Intuit과 OpenAI는 복잡한 워크플로를 보호하기 위해 NightFalcon을
 - 2026년 11월 30일 17:00 — OpenAI는 기업의 디지털 경험 혁신을 지원하고, AI의 안전한 발전을 위한 표준을 제시하며, 소규모 비즈니스의 운영 효율성을 높이는 데 지속적으로 기여하고 있습니다. (출처: openai-c342853d324ffd162b14, openai-ed36a6f663ddfbb00cf6, openai-a435f3dde9cf1dba2e55)
 - 2026년 12월 3일 05:00 — OpenAI는 최첨단 추론 모델에 대한 비즈니스 수요 분석 보고서를 발표하는 한편, ChatGPT Plus에 Dots 기능을 글로벌 출시하고 AWS와의 파트너십 확장을 통해 기업용 AI 및 보안 역량을 강화하고 있습니다. (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
 - 2026년 12월 3일 23:00 — Intuit과 OpenAI의 NightFalcon 협업, OpenAI의 정렬 측정 방법론 공개, 그리고 Pillsbury와 Leave a Nest의 AI 고객 활용 사례가 새롭게 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
+- 2026년 12월 5일 01:00 — OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 접근성 확대 조치를 발표했으며, 고객사인 Sierra가 Codex를 통해 내부 AI 플랫폼 구축 업무를 크게 단축한 사례를 공개했습니다. (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
