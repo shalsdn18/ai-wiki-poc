@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 지원 확대와 Sierra의 Codex 활용 사례를 공개했습니다.",
+  "current_state": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화 체계의 취약점을 보고하며, 영향을 받지 않는 NIST의 포스트 퀀텀 표준으로의 전환을 가속화할 것을 지지하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -603,13 +603,28 @@
         "openai-d5586bff1aad9fb6a4c5"
       ],
       "summary": "OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 접근성 확대 조치를 발표했으며, 고객사인 Sierra가 Codex를 통해 내부 AI 플랫폼 구축 업무를 크게 단축한 사례를 공개했습니다."
+    },
+    {
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source_ids": [
+        "openai-4f74d0be62886077cb1d"
+      ],
+      "summary": "OpenAI와 Anthropic이 온라인 암호화 취약점에 대응하여 NIST 포스트 퀀텀 표준의 신속한 도입을 지지하는 공동 성명을 발표했습니다."
     }
   ],
   "key_facts": [
-    "캘리포니아의 적격 주 및 지방 자치 단체는 월별 사용자 플랫폼 이용료 없이 ChatGPT Enterprise를 이용할 수 있으며 사용량의 50% 할인을 받을 수 있습니다.",
-    "Sierra는 Codex를 활용하여 내부 AI 플랫폼을 구축 및 확장함으로써 직원들이 답변을 찾고, 회의를 준비하고, 코드를 배포하는 등의 작업을 수행합니다."
+    "OpenAI와 Anthropic이 최근 암호화 기술 진전에 관한 공동 성명을 발표했습니다.",
+    "일부 온라인 암호화 방식에서 취약점이 발견되었습니다.",
+    "NIST의 포스트 퀀텀 표준은 이번 취약점의 영향을 받지 않으며 빠른 도입이 권장됩니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source_ids": [
+        "openai-4f74d0be62886077cb1d"
+      ],
+      "summary": "OpenAI와 Anthropic이 암호화 관련 취약점 대응을 위해 공동 성명을 발표했습니다."
+    },
     {
       "published_at": "2026-12-04T16:00:00+00:00",
       "source_ids": [
@@ -645,16 +660,6 @@
         "openai-cb268dfcb2ffdabc133d"
       ],
       "summary": "OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "source_ids": [
-        "openai-4cb875fa8c036c79f5f0",
-        "openai-945434b71ed25cba0649",
-        "openai-3e66faa090f5761e701a",
-        "openai-cb268dfcb2ffdabc133d"
-      ],
-      "summary": "NightFalcon 시스템이 Intuit의 비즈니스 맥락과 OpenAI의 사이버 기능을 결합하여 도입되었습니다."
     }
   ],
   "seen_hashes": [
@@ -809,6 +814,7 @@
     "b7de8fc9f5ae8be37ca27760f04748e34ecbe05e240b0b896b85059bbbf19c9b",
     "b8289508936a791b1b78531367ff5d1edb96caa472d7c20ed1c791a6e8e2dc15",
     "b930a50cd24995813279fdc9e45c5c625fb2cf579ef3e09338f3ec19ca3a2609",
+    "ba6a979b165b9c1605c1d7b14b5532c9e5aeafb8a1a17cb6df65c4539e91d142",
     "ba704cb5a556833ff3dec6b688ae417391083d43ae5c4ecdb64bd99a927854b9",
     "bb43e23de316c9140fad90bbf40ec57f1d4460f6a719ff1a2348b29514f83272",
     "bc06389219fd2549b37626c6e43340c0a719b49b7c8a23f1f65a623f26243bd7",
@@ -878,20 +884,21 @@
 
 ## 현재 상태
 
-OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 지원 확대와 Sierra의 Codex 활용 사례를 공개했습니다.
+OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화 체계의 취약점을 보고하며, 영향을 받지 않는 NIST의 포스트 퀀텀 표준으로의 전환을 가속화할 것을 지지하고 있습니다.
 
 ## 핵심 정보
 
-- 캘리포니아의 적격 주 및 지방 자치 단체는 월별 사용자 플랫폼 이용료 없이 ChatGPT Enterprise를 이용할 수 있으며 사용량의 50% 할인을 받을 수 있습니다.
-- Sierra는 Codex를 활용하여 내부 AI 플랫폼을 구축 및 확장함으로써 직원들이 답변을 찾고, 회의를 준비하고, 코드를 배포하는 등의 작업을 수행합니다.
+- OpenAI와 Anthropic이 최근 암호화 기술 진전에 관한 공동 성명을 발표했습니다.
+- 일부 온라인 암호화 방식에서 취약점이 발견되었습니다.
+- NIST의 포스트 퀀텀 표준은 이번 취약점의 영향을 받지 않으며 빠른 도입이 권장됩니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 암호화 관련 취약점 대응을 위해 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
 - 2026년 12월 5일 01:00 — 캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공 (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
 - 2026년 12월 5일 01:00 — Sierra의 Codex 활용 성공 사례 공개 (3개월 분량의 업무를 2일 만에 완료) (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
 - 2026년 12월 3일 23:00 — Pillsbury와 Leave a Nest의 AI 활용 고객 사례가 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 - 2026년 12월 3일 23:00 — OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
-- 2026년 12월 3일 23:00 — NightFalcon 시스템이 Intuit의 비즈니스 맥락과 OpenAI의 사이버 기능을 결합하여 도입되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 
 ## 변경 이력
 
@@ -960,3 +967,4 @@ OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 지원 확�
 - 2026년 12월 3일 05:00 — OpenAI는 최첨단 추론 모델에 대한 비즈니스 수요 분석 보고서를 발표하는 한편, ChatGPT Plus에 Dots 기능을 글로벌 출시하고 AWS와의 파트너십 확장을 통해 기업용 AI 및 보안 역량을 강화하고 있습니다. (출처: openai-b29cd02dde08de0185eb, openai-02aec8b53abe4b2322f6, openai-0578a492dd719d534746)
 - 2026년 12월 3일 23:00 — Intuit과 OpenAI의 NightFalcon 협업, OpenAI의 정렬 측정 방법론 공개, 그리고 Pillsbury와 Leave a Nest의 AI 고객 활용 사례가 새롭게 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 - 2026년 12월 5일 01:00 — OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 접근성 확대 조치를 발표했으며, 고객사인 Sierra가 Codex를 통해 내부 AI 플랫폼 구축 업무를 크게 단축한 사례를 공개했습니다. (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
+- 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 온라인 암호화 취약점에 대응하여 NIST 포스트 퀀텀 표준의 신속한 도입을 지지하는 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
