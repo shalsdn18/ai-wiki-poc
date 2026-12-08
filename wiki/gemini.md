@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "2026년 11월과 12월에 발표된 구글 AI 및 Gemini 관련 최신 업데이트와 연휴 시즌 트렌드, 프롬프트 팁이 공개되었습니다.",
+  "current_state": "Google과 Kaggle은 2027년 1월에 새로운 AI Evaluation Intensive 과정을 개최할 예정이다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -303,13 +303,27 @@
         "gemini-f72d1d40936600152823"
       ],
       "summary": "2026년 11월 및 12월 공식 구글 블로그를 통해 Gemini 관련 최신 AI 뉴스 업데이트와 연휴 시즌 활용 팁 및 트렌드가 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "source_ids": [
+        "gemini-cc0676b033594f75df68"
+      ],
+      "summary": "Google과 Kaggle이 공동으로 주관하는 새로운 AI Evaluation Intensive 과정이 2027년 1월에 개최될 예정임을 발표했다."
     }
   ],
   "key_facts": [
-    "구글은 2026년 11월 최신 AI 소식을 발표했습니다.",
-    "Gemini 앱과 관련하여 2026년 연휴 시즌의 3가지 트렌드와 시도해 볼 수 있는 프롬프트가 소개되었습니다."
+    "Google과 Kaggle에서 새로운 AI Evaluation Intensive 과정을 출시한다.",
+    "해당 과정은 2027년 1월에 진행될 예정이다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "source_ids": [
+        "gemini-cc0676b033594f75df68"
+      ],
+      "summary": "Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다."
+    },
     {
       "published_at": "2026-12-03T17:00:00+00:00",
       "source_ids": [
@@ -343,15 +357,6 @@
         "gemini-78c71abb22e8c65f823c"
       ],
       "summary": "Gemini 4 Live와 Gemini 4 Live Translate 기능 발표"
-    },
-    {
-      "published_at": "2026-12-02T17:00:00+00:00",
-      "source_ids": [
-        "gemini-8914fd3ef0b5b92c8744",
-        "gemini-d75d27e44fe63040f902",
-        "gemini-78c71abb22e8c65f823c"
-      ],
-      "summary": "Ask Family Link 기반 자녀 보호 기능 개선"
     }
   ],
   "seen_hashes": [
@@ -391,6 +396,7 @@
     "71dcf779c2201e303f5b6cfb2f582085d6a65e03a5ca0b9a85658599dc4ea51b",
     "770a94f1c51cff98767321e4e2bca289def95eeb50f46948d4b9b1b1a0b678eb",
     "79ae93cd4800f6d7809d07bd99b1f1194d71db6d2da39c3bb607fdd4190cf18d",
+    "79c905cea98af87de5f5a09db9e02e0f1a5b05951ab2d3423554004e66cd0c67",
     "79eeed36296fbc9a422ad5aaf7d249edf910ef54e00fba0bb8dee0d95b129be0",
     "7a5d5a2acef7650d6516ebbe7b25b33fb17e2f5484c2d94ebd5ac2db18cee0ac",
     "7d75fe3aad8d72a1bd08a31ea1892e11e1869a4344d00d0873d8a9084880a871",
@@ -437,20 +443,20 @@
 
 ## 현재 상태
 
-2026년 11월과 12월에 발표된 구글 AI 및 Gemini 관련 최신 업데이트와 연휴 시즌 트렌드, 프롬프트 팁이 공개되었습니다.
+Google과 Kaggle은 2027년 1월에 새로운 AI Evaluation Intensive 과정을 개최할 예정이다.
 
 ## 핵심 정보
 
-- 구글은 2026년 11월 최신 AI 소식을 발표했습니다.
-- Gemini 앱과 관련하여 2026년 연휴 시즌의 3가지 트렌드와 시도해 볼 수 있는 프롬프트가 소개되었습니다.
+- Google과 Kaggle에서 새로운 AI Evaluation Intensive 과정을 출시한다.
+- 해당 과정은 2027년 1월에 진행될 예정이다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 8일 03:00 — Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다. (출처: gemini-cc0676b033594f75df68)
 - 2026년 12월 4일 02:00 — 연휴 선물, 요리 재료 촬영, 비행기 창밖 도시 풍경 등 Gemini 앱을 활용한 3가지 연휴 트렌드와 프롬프트가 안내되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 - 2026년 12월 4일 02:00 — 2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 - 2026년 12월 3일 02:00 — Gemini 4 모델 활용 사례 공개 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 - 2026년 12월 3일 02:00 — Gemini 4 Live와 Gemini 4 Live Translate 기능 발표 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
-- 2026년 12월 3일 02:00 — Ask Family Link 기반 자녀 보호 기능 개선 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 
 ## 변경 이력
 
@@ -492,3 +498,4 @@
 - 2026년 12월 1일 04:00 — 제공된 소스에는 역사적 맥락에 대한 상세한 정보가 없으며, 2026년 11월 30일에 게시된 두 개의 새로운 블로그 게시물에 대한 간략한 언급만 있습니다. (출처: gemini-c26bc6a4e09f03b2713c, gemini-af6f245f558be2b21504)
 - 2026년 12월 3일 02:00 — 새로운 공식 구글 블로그 소스들을 통해 Gemini 4 Live와 Live Translate의 출시, 개발자들의 Gemini 4 모델 활용 사례, 그리고 Ask Family Link를 통한 자녀 보호 기능 관리의 편리성 향상 등이 확인되었습니다. (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 - 2026년 12월 4일 02:00 — 2026년 11월 및 12월 공식 구글 블로그를 통해 Gemini 관련 최신 AI 뉴스 업데이트와 연휴 시즌 활용 팁 및 트렌드가 발표되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
+- 2026년 12월 8일 03:00 — Google과 Kaggle이 공동으로 주관하는 새로운 AI Evaluation Intensive 과정이 2027년 1월에 개최될 예정임을 발표했다. (출처: gemini-cc0676b033594f75df68)
