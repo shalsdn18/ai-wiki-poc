@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google과 Kaggle은 2027년 1월에 새로운 AI Evaluation Intensive 과정을 개최할 예정이다.",
+  "current_state": "구글은 Nano Banana 3를 Google Flow와 Gemini 앱에 도입하였으며, 이를 통해 정밀한 크리에이티브 이미지 제어 기능과 새로운 이미지 경험을 제공하기 시작했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -310,13 +310,41 @@
         "gemini-cc0676b033594f75df68"
       ],
       "summary": "Google과 Kaggle이 공동으로 주관하는 새로운 AI Evaluation Intensive 과정이 2027년 1월에 개최될 예정임을 발표했다."
+    },
+    {
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "source_ids": [
+        "gemini-78a590fe7d646955f279",
+        "gemini-6d1c9701f922fad143d0",
+        "gemini-7bf182a7c57873d14327"
+      ],
+      "summary": "구글은 Nano Banana 3 모델을 발표하며 Google Flow와 Gemini 앱에 적용하여 사용자가 정밀하게 이미지를 제어하고 새로운 이미지 경험을 할 수 있도록 지원하기 시작했습니다."
     }
   ],
   "key_facts": [
-    "Google과 Kaggle에서 새로운 AI Evaluation Intensive 과정을 출시한다.",
-    "해당 과정은 2027년 1월에 진행될 예정이다."
+    "구글은 Google Flow에 Nano Banana 3를 도입하는 프로모션 영상을 공개했습니다.",
+    "Gemini 앱에 Nano Banana 3와 새로운 이미지 경험이 도입되었습니다.",
+    "Nano Banana 3는 이미지 제작 시 정밀한 크리에이티브 제어 기능을 제공합니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "source_ids": [
+        "gemini-78a590fe7d646955f279",
+        "gemini-6d1c9701f922fad143d0",
+        "gemini-7bf182a7c57873d14327"
+      ],
+      "summary": "Google Flow에 Nano Banana 3가 도입되었습니다."
+    },
+    {
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "source_ids": [
+        "gemini-78a590fe7d646955f279",
+        "gemini-6d1c9701f922fad143d0",
+        "gemini-7bf182a7c57873d14327"
+      ],
+      "summary": "Gemini 앱에 Nano Banana 3 기반의 새로운 이미지 경험이 추가되었습니다."
+    },
     {
       "published_at": "2026-12-07T18:00:00+00:00",
       "source_ids": [
@@ -339,24 +367,6 @@
         "gemini-f72d1d40936600152823"
       ],
       "summary": "2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-02T17:00:00+00:00",
-      "source_ids": [
-        "gemini-8914fd3ef0b5b92c8744",
-        "gemini-d75d27e44fe63040f902",
-        "gemini-78c71abb22e8c65f823c"
-      ],
-      "summary": "Gemini 4 모델 활용 사례 공개"
-    },
-    {
-      "published_at": "2026-12-02T17:00:00+00:00",
-      "source_ids": [
-        "gemini-8914fd3ef0b5b92c8744",
-        "gemini-d75d27e44fe63040f902",
-        "gemini-78c71abb22e8c65f823c"
-      ],
-      "summary": "Gemini 4 Live와 Gemini 4 Live Translate 기능 발표"
     }
   ],
   "seen_hashes": [
@@ -380,6 +390,7 @@
     "262548d61629550daa97fd66c73dcecabbc60ee7fa5f57132376362a53af6240",
     "319df7fecd10f82839948a83de55440289ded38a0c05115f792220c51f439f74",
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
+    "3ca64d30500d27df451e972bc2daaa9b2b3d56866fba16b33082c8f171585c6b",
     "3d93dab456ecb9c85f4de042ff22008afa1af046501d9905276a95eec267c5cd",
     "43483c34fedc144e145b0b2ea70a2b945f84f388e7aadef8f15c226dcf7e9a75",
     "4e0daf0a46f4f640b3ae5e2436148fef478d6f0aa1c7a9a67d665cf45e17e8f6",
@@ -412,6 +423,7 @@
     "a0a65f60417ae57b92c0f97917dff28b8f2b51d10d439fc9a8b8bf0db1e4981b",
     "a1255b7b44600d73644a0b001abedc95960647afb2ca45e0631112b70f660e62",
     "a42d24491fba02dfcfaab4ee7ccafb092f1089720fa31b4c8c9e8f0e7e86122b",
+    "a459c950986ffdb2f927f62828b73524446da54b969b7af769bc825d81902d44",
     "a4ae59de1aa6058b3218dca01912a66f8562477f0c1685e35da525d1610b06a2",
     "ab35c6c99ff4c7ff2451b64f4d658516d56224d88f7d7b4269bbf7738830d387",
     "ab5cf89a39fd6f0c46224a6c910638bcc1b45ac2c85c2b2994785db91fe414fe",
@@ -424,6 +436,7 @@
     "ca7f7a21be8dbacfbb1a08b4866f40a3c13556b824073f2a2a88ead457549834",
     "d02b808db647b483bc4116f28e05fa3c286f047a06c8d055c7a41d76df13b185",
     "d0661df8d48a2cd1946155efcefb44417681c65ad43e71dd4c305b4b53f23152",
+    "d0a3b8d4a862475ba4d8b840b21bf2c11b67a60c40965c535fb9f1fd8201e000",
     "d149410c20ac0c3373c340018eb404e9a0d4def7d5b2446e545b861975aa4ee5",
     "d827130651ef7ee8d2e0f48c29c8d7080eeabe79f690167b6eb4f2c2cb350008",
     "d84ef94432f2e1767f874cc1648f1406aecac3deccef21a66bb841f74f98dbc2",
@@ -443,20 +456,21 @@
 
 ## 현재 상태
 
-Google과 Kaggle은 2027년 1월에 새로운 AI Evaluation Intensive 과정을 개최할 예정이다.
+구글은 Nano Banana 3를 Google Flow와 Gemini 앱에 도입하였으며, 이를 통해 정밀한 크리에이티브 이미지 제어 기능과 새로운 이미지 경험을 제공하기 시작했습니다.
 
 ## 핵심 정보
 
-- Google과 Kaggle에서 새로운 AI Evaluation Intensive 과정을 출시한다.
-- 해당 과정은 2027년 1월에 진행될 예정이다.
+- 구글은 Google Flow에 Nano Banana 3를 도입하는 프로모션 영상을 공개했습니다.
+- Gemini 앱에 Nano Banana 3와 새로운 이미지 경험이 도입되었습니다.
+- Nano Banana 3는 이미지 제작 시 정밀한 크리에이티브 제어 기능을 제공합니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 9일 02:00 — Google Flow에 Nano Banana 3가 도입되었습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
+- 2026년 12월 9일 02:00 — Gemini 앱에 Nano Banana 3 기반의 새로운 이미지 경험이 추가되었습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
 - 2026년 12월 8일 03:00 — Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다. (출처: gemini-cc0676b033594f75df68)
 - 2026년 12월 4일 02:00 — 연휴 선물, 요리 재료 촬영, 비행기 창밖 도시 풍경 등 Gemini 앱을 활용한 3가지 연휴 트렌드와 프롬프트가 안내되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 - 2026년 12월 4일 02:00 — 2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
-- 2026년 12월 3일 02:00 — Gemini 4 모델 활용 사례 공개 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
-- 2026년 12월 3일 02:00 — Gemini 4 Live와 Gemini 4 Live Translate 기능 발표 (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 
 ## 변경 이력
 
@@ -499,3 +513,4 @@ Google과 Kaggle은 2027년 1월에 새로운 AI Evaluation Intensive 과정을 
 - 2026년 12월 3일 02:00 — 새로운 공식 구글 블로그 소스들을 통해 Gemini 4 Live와 Live Translate의 출시, 개발자들의 Gemini 4 모델 활용 사례, 그리고 Ask Family Link를 통한 자녀 보호 기능 관리의 편리성 향상 등이 확인되었습니다. (출처: gemini-8914fd3ef0b5b92c8744, gemini-d75d27e44fe63040f902, gemini-78c71abb22e8c65f823c)
 - 2026년 12월 4일 02:00 — 2026년 11월 및 12월 공식 구글 블로그를 통해 Gemini 관련 최신 AI 뉴스 업데이트와 연휴 시즌 활용 팁 및 트렌드가 발표되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 - 2026년 12월 8일 03:00 — Google과 Kaggle이 공동으로 주관하는 새로운 AI Evaluation Intensive 과정이 2027년 1월에 개최될 예정임을 발표했다. (출처: gemini-cc0676b033594f75df68)
+- 2026년 12월 9일 02:00 — 구글은 Nano Banana 3 모델을 발표하며 Google Flow와 Gemini 앱에 적용하여 사용자가 정밀하게 이미지를 제어하고 새로운 이미지 경험을 할 수 있도록 지원하기 시작했습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)

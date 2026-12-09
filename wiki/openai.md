@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화 체계의 취약점을 보고하며, 영향을 받지 않는 NIST의 포스트 퀀텀 표준으로의 전환을 가속화할 것을 지지하고 있습니다.",
+  "current_state": "OpenAI의 공식 발표를 통해 다양한 기업들이 Codex 및 관련 AI 모델과 기술을 활용하여 보안, 소프트웨어 개발, 업무 효율성을 강화하고 있는 상태입니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -610,14 +610,50 @@
         "openai-4f74d0be62886077cb1d"
       ],
       "summary": "OpenAI와 Anthropic이 온라인 암호화 취약점에 대응하여 NIST 포스트 퀀텀 표준의 신속한 도입을 지지하는 공동 성명을 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "source_ids": [
+        "openai-ed1489c8631c87b39cf4",
+        "openai-6e720a665ec56d087e1e",
+        "openai-9d9823e93f22dcd61429"
+      ],
+      "summary": "OpenAI의 공식 뉴스 소스를 기반으로 Codex, Daybreak, GPT-6 Astra, GPT-6 Sol 등의 도구 및 모델이 Perplexity, Millennium 등 주요 기업에서 어떻게 활용되고 보안 및 협업에 기여하고 있는지에 대한 내용이 업데이트되었습니다."
     }
   ],
   "key_facts": [
-    "OpenAI와 Anthropic이 최근 암호화 기술 진전에 관한 공동 성명을 발표했습니다.",
-    "일부 온라인 암호화 방식에서 취약점이 발견되었습니다.",
-    "NIST의 포스트 퀀텀 표준은 이번 취약점의 영향을 받지 않으며 빠른 도입이 권장됩니다."
+    "OpenAI는 Codex를 활용하여 취약점 대응을 조율하고, 소프트웨어 제품 전반의 위험을 평가하며, 패치 배포 전에 방어력을 테스트합니다.",
+    "Perplexity는 엔지니어들이 소프트웨어 개발을 위해 Codex와 Daybreak를 사용하며, 사용자는 GPT-6 Astra 및 GPT-6 Sol을 통해 복잡한 작업을 수행합니다.",
+    "Millennium은 다년 계약을 통해 ChatGPT와 Codex에 대한 접근을 확대하고, OpenAI 엔지니어들과 계속 협력할 예정입니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "source_ids": [
+        "openai-ed1489c8631c87b39cf4",
+        "openai-6e720a665ec56d087e1e",
+        "openai-9d9823e93f22dcd61429"
+      ],
+      "summary": "Perplexity의 Codex 및 Daybreak 활용과 GPT-6 Astra, GPT-6 Sol 도입 사례가 소개되었습니다."
+    },
+    {
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "source_ids": [
+        "openai-ed1489c8631c87b39cf4",
+        "openai-6e720a665ec56d087e1e",
+        "openai-9d9823e93f22dcd61429"
+      ],
+      "summary": "OpenAI가 Codex를 통한 취약점 대응 및 위험 평가 프로세스를 공개했습니다."
+    },
+    {
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "source_ids": [
+        "openai-ed1489c8631c87b39cf4",
+        "openai-6e720a665ec56d087e1e",
+        "openai-9d9823e93f22dcd61429"
+      ],
+      "summary": "Millennium과 OpenAI 간의 다년 계약을 통한 ChatGPT 및 Codex 접근 확대 소식이 발표되었습니다."
+    },
     {
       "published_at": "2026-12-05T09:00:00+00:00",
       "source_ids": [
@@ -632,34 +668,6 @@
         "openai-d5586bff1aad9fb6a4c5"
       ],
       "summary": "캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공"
-    },
-    {
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "source_ids": [
-        "openai-7dd96501f27b5a89d487",
-        "openai-d5586bff1aad9fb6a4c5"
-      ],
-      "summary": "Sierra의 Codex 활용 성공 사례 공개 (3개월 분량의 업무를 2일 만에 완료)"
-    },
-    {
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "source_ids": [
-        "openai-4cb875fa8c036c79f5f0",
-        "openai-945434b71ed25cba0649",
-        "openai-3e66faa090f5761e701a",
-        "openai-cb268dfcb2ffdabc133d"
-      ],
-      "summary": "Pillsbury와 Leave a Nest의 AI 활용 고객 사례가 발표되었습니다."
-    },
-    {
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "source_ids": [
-        "openai-4cb875fa8c036c79f5f0",
-        "openai-945434b71ed25cba0649",
-        "openai-3e66faa090f5761e701a",
-        "openai-cb268dfcb2ffdabc133d"
-      ],
-      "summary": "OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -719,6 +727,7 @@
     "439ed7efcb86b685d35383cc69408f36ecbf0409b3e4f15703aeda1d1cfb3d7a",
     "4485911e5bff8a142bffb59dfefccf91f768ed7ba6e2531413530eb424fbe24b",
     "455cbcb394534fa38d4bea630050a7f1289256404172220b7f8e3d6c8ac9f21a",
+    "484281d2d32887c1eaa7939b9b78a17b8be280df188eb959cdb0694e06760018",
     "4861198fb158097b67e623050039af877657077d2935f9b558c1fea0c036d5e2",
     "4a712299f42c3f2daec11a1b03bc28760666e53967a93d9ae18ea1befaccf913",
     "4b13441179035d64e85063fee39cc3cc3bb4797ed55c0cdcd5cd08e8cd4de986",
@@ -738,6 +747,7 @@
     "56307478c67c59a03f8534f5c9c2306837c19ec3436b5e7f7dbaa806119f1879",
     "574b4d4c1ce3829da7135435072e7376d7a23d00e77d793f9b7262d1434ee105",
     "5b6a0f3717d1769b9436e904219159c186da97629dbaa51015181ddb1e15dbf7",
+    "5cd6d5103503d22c90384f078148aea149fa3f97d4c0f58b4f7052042810a2e3",
     "5cf1939b69a9e8ac8fad4ac5a865b879c2ad772f1da2b42240d1df12f72c9718",
     "5d8c179f4be0e2066d5cd0cea0ca7c77af707e1b85bedc225adda1b08cf9e398",
     "5dcfbcaafa7dd597ba2b0c966f4c162ed89dde3a872ac3861c62f1451830b336",
@@ -840,6 +850,7 @@
     "d3ffbfaa015f733a0ad06036a11a20c42ff0d4b249ba1a9e7e98f6fc91f6886f",
     "d4da3fb595c5df829b6bc5b747a87dc7eaca4bc02dbab9abee80dd8be38b0b98",
     "d4e053651431703f8108110f9eb4a3b41411c1c7c37d95da0ba56441c133c1f9",
+    "d51275c2378dfc0d15f1149aca83bdec017aefecf56d61c6edd2d80d2b01fe5f",
     "d638c41069a1799dcc0821de46cf79b3cb9b24bb3409a0a81e08dcb6acc14a28",
     "d756c85c743d57a36f01fba2eeff040c17ecdc657c5f3b4a5e25073b54ef5d3a",
     "d7f8032b38e26b89c89a0233416b59860aa6c83f5a6dbb7897fd191fbb5d4386",
@@ -884,21 +895,21 @@
 
 ## 현재 상태
 
-OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화 체계의 취약점을 보고하며, 영향을 받지 않는 NIST의 포스트 퀀텀 표준으로의 전환을 가속화할 것을 지지하고 있습니다.
+OpenAI의 공식 발표를 통해 다양한 기업들이 Codex 및 관련 AI 모델과 기술을 활용하여 보안, 소프트웨어 개발, 업무 효율성을 강화하고 있는 상태입니다.
 
 ## 핵심 정보
 
-- OpenAI와 Anthropic이 최근 암호화 기술 진전에 관한 공동 성명을 발표했습니다.
-- 일부 온라인 암호화 방식에서 취약점이 발견되었습니다.
-- NIST의 포스트 퀀텀 표준은 이번 취약점의 영향을 받지 않으며 빠른 도입이 권장됩니다.
+- OpenAI는 Codex를 활용하여 취약점 대응을 조율하고, 소프트웨어 제품 전반의 위험을 평가하며, 패치 배포 전에 방어력을 테스트합니다.
+- Perplexity는 엔지니어들이 소프트웨어 개발을 위해 Codex와 Daybreak를 사용하며, 사용자는 GPT-6 Astra 및 GPT-6 Sol을 통해 복잡한 작업을 수행합니다.
+- Millennium은 다년 계약을 통해 ChatGPT와 Codex에 대한 접근을 확대하고, OpenAI 엔지니어들과 계속 협력할 예정입니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 9일 03:00 — Perplexity의 Codex 및 Daybreak 활용과 GPT-6 Astra, GPT-6 Sol 도입 사례가 소개되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
+- 2026년 12월 9일 03:00 — OpenAI가 Codex를 통한 취약점 대응 및 위험 평가 프로세스를 공개했습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
+- 2026년 12월 9일 03:00 — Millennium과 OpenAI 간의 다년 계약을 통한 ChatGPT 및 Codex 접근 확대 소식이 발표되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
 - 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 암호화 관련 취약점 대응을 위해 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
 - 2026년 12월 5일 01:00 — 캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공 (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
-- 2026년 12월 5일 01:00 — Sierra의 Codex 활용 성공 사례 공개 (3개월 분량의 업무를 2일 만에 완료) (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
-- 2026년 12월 3일 23:00 — Pillsbury와 Leave a Nest의 AI 활용 고객 사례가 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
-- 2026년 12월 3일 23:00 — OpenAI의 정렬 측정 방식(정적 평가, 모니터링, 적대적 감사)에 대한 설명이 공개되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 
 ## 변경 이력
 
@@ -968,3 +979,4 @@ OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화 체계의 �
 - 2026년 12월 3일 23:00 — Intuit과 OpenAI의 NightFalcon 협업, OpenAI의 정렬 측정 방법론 공개, 그리고 Pillsbury와 Leave a Nest의 AI 고객 활용 사례가 새롭게 발표되었습니다. (출처: openai-4cb875fa8c036c79f5f0, openai-945434b71ed25cba0649, openai-3e66faa090f5761e701a, openai-cb268dfcb2ffdabc133d)
 - 2026년 12월 5일 01:00 — OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 접근성 확대 조치를 발표했으며, 고객사인 Sierra가 Codex를 통해 내부 AI 플랫폼 구축 업무를 크게 단축한 사례를 공개했습니다. (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
 - 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 온라인 암호화 취약점에 대응하여 NIST 포스트 퀀텀 표준의 신속한 도입을 지지하는 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
+- 2026년 12월 9일 03:00 — OpenAI의 공식 뉴스 소스를 기반으로 Codex, Daybreak, GPT-6 Astra, GPT-6 Sol 등의 도구 및 모델이 Perplexity, Millennium 등 주요 기업에서 어떻게 활용되고 보안 및 협업에 기여하고 있는지에 대한 내용이 업데이트되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
