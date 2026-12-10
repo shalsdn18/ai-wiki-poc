@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI의 공식 발표를 통해 다양한 기업들이 Codex 및 관련 AI 모델과 기술을 활용하여 보안, 소프트웨어 개발, 업무 효율성을 강화하고 있는 상태입니다.",
+  "current_state": "OpenAI는 인권의 날을 맞아 인권 활동가들을 위한 보안 및 데이터 관리 리소스를 공유하고, 폭력 관련 피해 예방을 위한 Moonshot과의 협력 강화, 마쓰다(Mazda)와의 Astra 기반 자동차 디자인 협업, AI 쿼리당 에너지 및 물 사용량 연구 결과를 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -619,14 +619,65 @@
         "openai-9d9823e93f22dcd61429"
       ],
       "summary": "OpenAI의 공식 뉴스 소스를 기반으로 Codex, Daybreak, GPT-6 Astra, GPT-6 Sol 등의 도구 및 모델이 Perplexity, Millennium 등 주요 기업에서 어떻게 활용되고 보안 및 협업에 기여하고 있는지에 대한 내용이 업데이트되었습니다."
+    },
+    {
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source_ids": [
+        "openai-cf030aa2cfc262793e89",
+        "openai-9aaa3714ce73d7126d38",
+        "openai-8e6b1c07d0ac437b5810",
+        "openai-d07834eb3d561c9210d3"
+      ],
+      "summary": "OpenAI는 인권 옹호 지원, 폭력 예방을 위한 안전장치 강화, 자동차 산업과의 인공지능 협업, 그리고 AI 모델 사용에 따른 자원(물, 전력) 소모량 측정 연구 등 다양한 분야의 최신 소식을 발표했습니다."
     }
   ],
   "key_facts": [
-    "OpenAI는 Codex를 활용하여 취약점 대응을 조율하고, 소프트웨어 제품 전반의 위험을 평가하며, 패치 배포 전에 방어력을 테스트합니다.",
-    "Perplexity는 엔지니어들이 소프트웨어 개발을 위해 Codex와 Daybreak를 사용하며, 사용자는 GPT-6 Astra 및 GPT-6 Sol을 통해 복잡한 작업을 수행합니다.",
-    "Millennium은 다년 계약을 통해 ChatGPT와 Codex에 대한 접근을 확대하고, OpenAI 엔지니어들과 계속 협력할 예정입니다."
+    "세계 인권의 날에 OpenAI는 인권 활동가들이 AI를 사용할 때 계정을 보호하고 데이터를 관리하며 우려 사항을 신고하는 리소스를 공유했습니다.",
+    "OpenAI와 Moonshot은 ChatGPT 안전장치를 강화하기 위해 채팅 내 경고와 임시 계정 일시 중지 기능을 도입하여 폭력 관련 피해 예방에 나섭니다.",
+    "Mazda와 OpenAI는 Astra를 활용해 충돌 부품 시뮬레이션, 공기역학 개선 등 자동차 디자인 연구를 재고하고 있습니다.",
+    "새로운 연구를 통해 ChatGPT와 Codex 쿼리에 사용되는 에너지, 물, 배출량 추정치와 그 방법론 및 한계가 공개되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source_ids": [
+        "openai-cf030aa2cfc262793e89",
+        "openai-9aaa3714ce73d7126d38",
+        "openai-8e6b1c07d0ac437b5810",
+        "openai-d07834eb3d561c9210d3"
+      ],
+      "summary": "폭력 관련 피해 방지를 위한 채팅 내 경고 및 임시 계정 일시 중지(temporary account pauses) 도입"
+    },
+    {
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source_ids": [
+        "openai-cf030aa2cfc262793e89",
+        "openai-9aaa3714ce73d7126d38",
+        "openai-8e6b1c07d0ac437b5810",
+        "openai-d07834eb3d561c9210d3"
+      ],
+      "summary": "인권 활동가를 위한 계정 보안, 데이터 관리, 우려 사항 신고 가이드 제공"
+    },
+    {
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source_ids": [
+        "openai-cf030aa2cfc262793e89",
+        "openai-9aaa3714ce73d7126d38",
+        "openai-8e6b1c07d0ac437b5810",
+        "openai-d07834eb3d561c9210d3"
+      ],
+      "summary": "Mazda와 OpenAI의 Astra를 이용한 자동차 디자인 및 시뮬레이션 협업 발표"
+    },
+    {
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source_ids": [
+        "openai-cf030aa2cfc262793e89",
+        "openai-9aaa3714ce73d7126d38",
+        "openai-8e6b1c07d0ac437b5810",
+        "openai-d07834eb3d561c9210d3"
+      ],
+      "summary": "ChatGPT 및 Codex 쿼리의 물, 전력, 배출량 사용량에 대한 연구 결과 및 방법론 공개"
+    },
     {
       "published_at": "2026-12-08T18:00:00+00:00",
       "source_ids": [
@@ -635,39 +686,6 @@
         "openai-9d9823e93f22dcd61429"
       ],
       "summary": "Perplexity의 Codex 및 Daybreak 활용과 GPT-6 Astra, GPT-6 Sol 도입 사례가 소개되었습니다."
-    },
-    {
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "source_ids": [
-        "openai-ed1489c8631c87b39cf4",
-        "openai-6e720a665ec56d087e1e",
-        "openai-9d9823e93f22dcd61429"
-      ],
-      "summary": "OpenAI가 Codex를 통한 취약점 대응 및 위험 평가 프로세스를 공개했습니다."
-    },
-    {
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "source_ids": [
-        "openai-ed1489c8631c87b39cf4",
-        "openai-6e720a665ec56d087e1e",
-        "openai-9d9823e93f22dcd61429"
-      ],
-      "summary": "Millennium과 OpenAI 간의 다년 계약을 통한 ChatGPT 및 Codex 접근 확대 소식이 발표되었습니다."
-    },
-    {
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "source_ids": [
-        "openai-4f74d0be62886077cb1d"
-      ],
-      "summary": "OpenAI와 Anthropic이 암호화 관련 취약점 대응을 위해 공동 성명을 발표했습니다."
-    },
-    {
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "source_ids": [
-        "openai-7dd96501f27b5a89d487",
-        "openai-d5586bff1aad9fb6a4c5"
-      ],
-      "summary": "캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공"
     }
   ],
   "seen_hashes": [
@@ -690,8 +708,10 @@
     "1477e2be2f982234bdfc7f85f8caa7dc8e4220ad8cb53ea0e023b48a05224d2f",
     "14a52eb3aae43d3bfacdfa43fe628b24e133cda3cc58b440125912a4994cf4b7",
     "1668110c8b0aacf22e2d0040e5b9744cce649a3e3274053be89ca56e12daa295",
+    "1826e14b37d9f4684b7f54fc912855a4d2ffc4f92945353ee17e7216c8f601fa",
     "1b1b58abf7577a7bf2cfa177b34e329113b75b44bffec8db705fb276bf830e6e",
     "1b77faba4c30b58e82f2da3754c58acd99626bfc62578ea8c8406cc352932945",
+    "1eae5514da3bc0fe047ebd1d3d0e5bcfd13fb190d65ed358c197e0131ed1caa9",
     "1eb5799e1e866ba8be335b55be17af2a83c3d39f1b4179181014d4bcc592f94a",
     "20a9daea4b7650549abf6ac58a480652fb0e7dfe1dc24bbb0d1a3850ed9ad3c5",
     "227a520911d7cfe662bee6979159fb0c6b6b72ea48eb485669f6e92fce158e77",
@@ -754,11 +774,13 @@
     "5de646b3ab370caa077a7cdc3e9b4bdea68367c77b722277fb1a8cd8815c67c5",
     "5ea94e4c4286a114581885473e04bf635cbaab0c1e61cf3ea7ccf8ff3f837ddb",
     "6088f4ea402783e64d6b87f81ec3f492eef9ec1ac39df0eefe939a28f93c5c4a",
+    "62c7221dcc1c4de2cbc55751251b81d4275416056e1260a3a8270346823e7360",
     "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb",
     "6429b089931a3307ad72dd771de49905ed9a74fc2e9e06927fc0537f5d18fd1e",
     "6435c17b701b1041cc77f5d0353c4bc8d38231335d631af44f00fc678a5c11a0",
     "65322153b065b705eb6e93782347927c97a5bd1bb3bf0c44d476a4ef9322e8af",
     "65ed9d04b019bc46a3c647a079a2a7f28ced222acf1d2123ddd84a6fee0380e1",
+    "686f503ae2d2fbef5ed4cb8cb799958c644923260e51b4f2f45f94d75fa22faf",
     "68c690783cb6c4a253cedadebed57c7021fbd07c74f77bd66cc902d36beb71d5",
     "6d4b5435963ed5834446c905ecffdc9f523c8b8630467cbe5d445531e4d54bcb",
     "6d9fb8113e3730b8a6bf95ce8d67d4f73348fbaf8a8de73f6270714658c0fd2e",
@@ -895,21 +917,22 @@
 
 ## 현재 상태
 
-OpenAI의 공식 발표를 통해 다양한 기업들이 Codex 및 관련 AI 모델과 기술을 활용하여 보안, 소프트웨어 개발, 업무 효율성을 강화하고 있는 상태입니다.
+OpenAI는 인권의 날을 맞아 인권 활동가들을 위한 보안 및 데이터 관리 리소스를 공유하고, 폭력 관련 피해 예방을 위한 Moonshot과의 협력 강화, 마쓰다(Mazda)와의 Astra 기반 자동차 디자인 협업, AI 쿼리당 에너지 및 물 사용량 연구 결과를 발표했습니다.
 
 ## 핵심 정보
 
-- OpenAI는 Codex를 활용하여 취약점 대응을 조율하고, 소프트웨어 제품 전반의 위험을 평가하며, 패치 배포 전에 방어력을 테스트합니다.
-- Perplexity는 엔지니어들이 소프트웨어 개발을 위해 Codex와 Daybreak를 사용하며, 사용자는 GPT-6 Astra 및 GPT-6 Sol을 통해 복잡한 작업을 수행합니다.
-- Millennium은 다년 계약을 통해 ChatGPT와 Codex에 대한 접근을 확대하고, OpenAI 엔지니어들과 계속 협력할 예정입니다.
+- 세계 인권의 날에 OpenAI는 인권 활동가들이 AI를 사용할 때 계정을 보호하고 데이터를 관리하며 우려 사항을 신고하는 리소스를 공유했습니다.
+- OpenAI와 Moonshot은 ChatGPT 안전장치를 강화하기 위해 채팅 내 경고와 임시 계정 일시 중지 기능을 도입하여 폭력 관련 피해 예방에 나섭니다.
+- Mazda와 OpenAI는 Astra를 활용해 충돌 부품 시뮬레이션, 공기역학 개선 등 자동차 디자인 연구를 재고하고 있습니다.
+- 새로운 연구를 통해 ChatGPT와 Codex 쿼리에 사용되는 에너지, 물, 배출량 추정치와 그 방법론 및 한계가 공개되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 10일 23:00 — 폭력 관련 피해 방지를 위한 채팅 내 경고 및 임시 계정 일시 중지(temporary account pauses) 도입 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
+- 2026년 12월 10일 23:00 — 인권 활동가를 위한 계정 보안, 데이터 관리, 우려 사항 신고 가이드 제공 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
+- 2026년 12월 10일 23:00 — Mazda와 OpenAI의 Astra를 이용한 자동차 디자인 및 시뮬레이션 협업 발표 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
+- 2026년 12월 10일 23:00 — ChatGPT 및 Codex 쿼리의 물, 전력, 배출량 사용량에 대한 연구 결과 및 방법론 공개 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
 - 2026년 12월 9일 03:00 — Perplexity의 Codex 및 Daybreak 활용과 GPT-6 Astra, GPT-6 Sol 도입 사례가 소개되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
-- 2026년 12월 9일 03:00 — OpenAI가 Codex를 통한 취약점 대응 및 위험 평가 프로세스를 공개했습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
-- 2026년 12월 9일 03:00 — Millennium과 OpenAI 간의 다년 계약을 통한 ChatGPT 및 Codex 접근 확대 소식이 발표되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
-- 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 암호화 관련 취약점 대응을 위해 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
-- 2026년 12월 5일 01:00 — 캘리포니아 공공기관 대상 ChatGPT Enterprise 월별 플랫폼 이용료 면제 및 사용량 50% 할인 혜택 제공 (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
 
 ## 변경 이력
 
@@ -980,3 +1003,4 @@ OpenAI의 공식 발표를 통해 다양한 기업들이 Codex 및 관련 AI 모
 - 2026년 12월 5일 01:00 — OpenAI는 캘리포니아 공공기관을 위한 ChatGPT Enterprise 접근성 확대 조치를 발표했으며, 고객사인 Sierra가 Codex를 통해 내부 AI 플랫폼 구축 업무를 크게 단축한 사례를 공개했습니다. (출처: openai-7dd96501f27b5a89d487, openai-d5586bff1aad9fb6a4c5)
 - 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 온라인 암호화 취약점에 대응하여 NIST 포스트 퀀텀 표준의 신속한 도입을 지지하는 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
 - 2026년 12월 9일 03:00 — OpenAI의 공식 뉴스 소스를 기반으로 Codex, Daybreak, GPT-6 Astra, GPT-6 Sol 등의 도구 및 모델이 Perplexity, Millennium 등 주요 기업에서 어떻게 활용되고 보안 및 협업에 기여하고 있는지에 대한 내용이 업데이트되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
+- 2026년 12월 10일 23:00 — OpenAI는 인권 옹호 지원, 폭력 예방을 위한 안전장치 강화, 자동차 산업과의 인공지능 협업, 그리고 AI 모델 사용에 따른 자원(물, 전력) 소모량 측정 연구 등 다양한 분야의 최신 소식을 발표했습니다. (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)

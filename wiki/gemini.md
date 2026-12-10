@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "구글은 Nano Banana 3를 Google Flow와 Gemini 앱에 도입하였으며, 이를 통해 정밀한 크리에이티브 이미지 제어 기능과 새로운 이미지 경험을 제공하기 시작했습니다.",
+  "current_state": "Google은 개발자 도구 및 코딩 에이전트에서 Google AI Ultra 플랜을 사용할 수 있도록 지원하며, 웨딩 플래닝 과정에서 Gemini를 활용하여 스트레스를 줄이는 7가지 방법을 소개하는 블로그 게시물을 발행했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -319,14 +319,37 @@
         "gemini-7bf182a7c57873d14327"
       ],
       "summary": "구글은 Nano Banana 3 모델을 발표하며 Google Flow와 Gemini 앱에 적용하여 사용자가 정밀하게 이미지를 제어하고 새로운 이미지 경험을 할 수 있도록 지원하기 시작했습니다."
+    },
+    {
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "source_ids": [
+        "gemini-e472e806ce2378d49626",
+        "gemini-e0742ed766802478c950"
+      ],
+      "summary": "새로운 소스에 따르면 Google AI Ultra 플랜을 코딩 에이전트에서 사용하는 기능과 Gemini를 통한 웨딩 플래닝 활용법이 발표되었습니다."
     }
   ],
   "key_facts": [
-    "구글은 Google Flow에 Nano Banana 3를 도입하는 프로모션 영상을 공개했습니다.",
-    "Gemini 앱에 Nano Banana 3와 새로운 이미지 경험이 도입되었습니다.",
-    "Nano Banana 3는 이미지 제작 시 정밀한 크리에이티브 제어 기능을 제공합니다."
+    "Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi 등의 참여 코딩 에이전트에서 Gemini 4를 직접 사용할 수 있습니다.",
+    "Gemini를 활용하여 첨부된 평면도와 하객 명단을 바탕으로 대화형 자리 배치도를 작성하는 등의 웨딩 플래닝 팁이 소개되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "source_ids": [
+        "gemini-e472e806ce2378d49626",
+        "gemini-e0742ed766802478c950"
+      ],
+      "summary": "Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다."
+    },
+    {
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "source_ids": [
+        "gemini-e472e806ce2378d49626",
+        "gemini-e0742ed766802478c950"
+      ],
+      "summary": "Gemini를 활용한 웨딩 플래닝 가이드 및 프롬프트 예시가 공개되었습니다."
+    },
     {
       "published_at": "2026-12-08T17:00:00+00:00",
       "source_ids": [
@@ -351,33 +374,19 @@
         "gemini-cc0676b033594f75df68"
       ],
       "summary": "Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다."
-    },
-    {
-      "published_at": "2026-12-03T17:00:00+00:00",
-      "source_ids": [
-        "gemini-b609acd62fea23332e1a",
-        "gemini-f72d1d40936600152823"
-      ],
-      "summary": "연휴 선물, 요리 재료 촬영, 비행기 창밖 도시 풍경 등 Gemini 앱을 활용한 3가지 연휴 트렌드와 프롬프트가 안내되었습니다."
-    },
-    {
-      "published_at": "2026-12-03T17:00:00+00:00",
-      "source_ids": [
-        "gemini-b609acd62fea23332e1a",
-        "gemini-f72d1d40936600152823"
-      ],
-      "summary": "2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다."
     }
   ],
   "seen_hashes": [
     "03626549a59abf648ee59163b3b8acbf66c36513cb1e76d6e277bc044c926e30",
     "0615b82fc1c8ac95c6af73bca62266ffba278fc90b657f8d2f77e51f848c4319",
     "0717f46c5acd4ba389433fd6b8fbae54bd24065bccc098cb1dcf184dcbf948e2",
+    "09252a79cf08e0ef50c45e2511b14a98be72e169cc40bd7ef648e2081aa411b5",
     "0ced5e19af7545a78ec2bbec4acb9e9679eb9448205cdacbfe4bfaa2eb93b322",
     "0e429b97e6110b86214d4b116a195b2e5e255efdb31e8b27a10d1c3fc92cd559",
     "0fad144de30839477cadd31e4f34e7e5c52b27c5a2a27564abe50dafe17ae2e1",
     "0fad29ea3ad78fa0535e03e17553c2f6f057483f2b8e6fedf08292cf6a9ad37d",
     "1271c9e586091565823bd00c10965cb0e6f897e428aafcc8f132a0fe8d8025ea",
+    "12f837c35169e4449a8d860a9c8ab1d9514cae33f056f433fb03ff497829530a",
     "132301249d811076bce85255753d9a5eb8e4f435965538f8d63e40fe65782e4d",
     "1451c09ac5173dc5eb85b66123983aaf4801e6fe4f36b85cd2fd202fc17d2bb8",
     "1521f48d60e8c05208662bef3d7170101df2b1071e78e834b90095cdcc310a3b",
@@ -456,21 +465,20 @@
 
 ## 현재 상태
 
-구글은 Nano Banana 3를 Google Flow와 Gemini 앱에 도입하였으며, 이를 통해 정밀한 크리에이티브 이미지 제어 기능과 새로운 이미지 경험을 제공하기 시작했습니다.
+Google은 개발자 도구 및 코딩 에이전트에서 Google AI Ultra 플랜을 사용할 수 있도록 지원하며, 웨딩 플래닝 과정에서 Gemini를 활용하여 스트레스를 줄이는 7가지 방법을 소개하는 블로그 게시물을 발행했습니다.
 
 ## 핵심 정보
 
-- 구글은 Google Flow에 Nano Banana 3를 도입하는 프로모션 영상을 공개했습니다.
-- Gemini 앱에 Nano Banana 3와 새로운 이미지 경험이 도입되었습니다.
-- Nano Banana 3는 이미지 제작 시 정밀한 크리에이티브 제어 기능을 제공합니다.
+- Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi 등의 참여 코딩 에이전트에서 Gemini 4를 직접 사용할 수 있습니다.
+- Gemini를 활용하여 첨부된 평면도와 하객 명단을 바탕으로 대화형 자리 배치도를 작성하는 등의 웨딩 플래닝 팁이 소개되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 10일 07:30 — Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
+- 2026년 12월 10일 07:30 — Gemini를 활용한 웨딩 플래닝 가이드 및 프롬프트 예시가 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
 - 2026년 12월 9일 02:00 — Google Flow에 Nano Banana 3가 도입되었습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
 - 2026년 12월 9일 02:00 — Gemini 앱에 Nano Banana 3 기반의 새로운 이미지 경험이 추가되었습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
 - 2026년 12월 8일 03:00 — Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다. (출처: gemini-cc0676b033594f75df68)
-- 2026년 12월 4일 02:00 — 연휴 선물, 요리 재료 촬영, 비행기 창밖 도시 풍경 등 Gemini 앱을 활용한 3가지 연휴 트렌드와 프롬프트가 안내되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
-- 2026년 12월 4일 02:00 — 2026년 11월 AI 관련 최신 업데이트 내용이 공개되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 
 ## 변경 이력
 
@@ -514,3 +522,4 @@
 - 2026년 12월 4일 02:00 — 2026년 11월 및 12월 공식 구글 블로그를 통해 Gemini 관련 최신 AI 뉴스 업데이트와 연휴 시즌 활용 팁 및 트렌드가 발표되었습니다. (출처: gemini-b609acd62fea23332e1a, gemini-f72d1d40936600152823)
 - 2026년 12월 8일 03:00 — Google과 Kaggle이 공동으로 주관하는 새로운 AI Evaluation Intensive 과정이 2027년 1월에 개최될 예정임을 발표했다. (출처: gemini-cc0676b033594f75df68)
 - 2026년 12월 9일 02:00 — 구글은 Nano Banana 3 모델을 발표하며 Google Flow와 Gemini 앱에 적용하여 사용자가 정밀하게 이미지를 제어하고 새로운 이미지 경험을 할 수 있도록 지원하기 시작했습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
+- 2026년 12월 10일 07:30 — 새로운 소스에 따르면 Google AI Ultra 플랜을 코딩 에이전트에서 사용하는 기능과 Gemini를 통한 웨딩 플래닝 활용법이 발표되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
