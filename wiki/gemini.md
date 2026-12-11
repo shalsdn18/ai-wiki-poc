@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google은 개발자 도구 및 코딩 에이전트에서 Google AI Ultra 플랜을 사용할 수 있도록 지원하며, 웨딩 플래닝 과정에서 Gemini를 활용하여 스트레스를 줄이는 7가지 방법을 소개하는 블로그 게시물을 발행했습니다.",
+  "current_state": "Google이 Chrome 및 Gemini 앱과 관련된 새로운 업데이트를 발표했습니다. 여기에는 Chrome의 스킬(skills) 기능에 대한 3가지 업데이트, 70개가 넘는 Gemini 연결 앱(connected apps) 출시, 그리고 새로운 음성 인식 모델인 Gemini Transcribe Live 1 및 Gemini Transcribe 1 공개가 포함됩니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -327,13 +327,50 @@
         "gemini-e0742ed766802478c950"
       ],
       "summary": "새로운 소스에 따르면 Google AI Ultra 플랜을 코딩 에이전트에서 사용하는 기능과 Gemini를 통한 웨딩 플래닝 활용법이 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "source_ids": [
+        "gemini-cdb1d2b9de8d9be153c4",
+        "gemini-c003f20a5c0256ef1f9d",
+        "gemini-3ac70b86c0c6f1084b9f"
+      ],
+      "summary": "Chrome의 Gemini 스킬 업데이트, 70개 이상의 Gemini 연결 앱 출시, 그리고 Gemini Transcribe 1 시리즈의 도입 소식을 다루고 있습니다."
     }
   ],
   "key_facts": [
-    "Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi 등의 참여 코딩 에이전트에서 Gemini 4를 직접 사용할 수 있습니다.",
-    "Gemini를 활용하여 첨부된 평면도와 하객 명단을 바탕으로 대화형 자리 배치도를 작성하는 등의 웨딩 플래닝 팁이 소개되었습니다."
+    "Chrome에서 Gemini 스킬을 사용하여 브랜드 가이드에 맞게 초안을 검토하거나 Gmail에서 초안을 수정하는 작업이 가능해졌습니다.",
+    "Gemini에 70개가 넘는 연결 앱(connected apps)이 출시되어 앱 간 전환 없이 반복 업무를 처리할 수 있게 되었습니다.",
+    "실제 환경의 오디오를 위해 정확하고 견고한 전사를 제공하는 Gemini Transcribe Live 1 및 Gemini Transcribe 1이 소개되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "source_ids": [
+        "gemini-cdb1d2b9de8d9be153c4",
+        "gemini-c003f20a5c0256ef1f9d",
+        "gemini-3ac70b86c0c6f1084b9f"
+      ],
+      "summary": "Gemini에 70개 이상의 연결 앱 추가"
+    },
+    {
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "source_ids": [
+        "gemini-cdb1d2b9de8d9be153c4",
+        "gemini-c003f20a5c0256ef1f9d",
+        "gemini-3ac70b86c0c6f1084b9f"
+      ],
+      "summary": "Gemini Transcribe Live 1 및 Gemini Transcribe 1 모델 발표"
+    },
+    {
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "source_ids": [
+        "gemini-cdb1d2b9de8d9be153c4",
+        "gemini-c003f20a5c0256ef1f9d",
+        "gemini-3ac70b86c0c6f1084b9f"
+      ],
+      "summary": "Chrome의 스킬 기능에 대한 3가지 업데이트 도입"
+    },
     {
       "published_at": "2026-12-09T22:30:00+00:00",
       "source_ids": [
@@ -349,31 +386,6 @@
         "gemini-e0742ed766802478c950"
       ],
       "summary": "Gemini를 활용한 웨딩 플래닝 가이드 및 프롬프트 예시가 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source_ids": [
-        "gemini-78a590fe7d646955f279",
-        "gemini-6d1c9701f922fad143d0",
-        "gemini-7bf182a7c57873d14327"
-      ],
-      "summary": "Google Flow에 Nano Banana 3가 도입되었습니다."
-    },
-    {
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source_ids": [
-        "gemini-78a590fe7d646955f279",
-        "gemini-6d1c9701f922fad143d0",
-        "gemini-7bf182a7c57873d14327"
-      ],
-      "summary": "Gemini 앱에 Nano Banana 3 기반의 새로운 이미지 경험이 추가되었습니다."
-    },
-    {
-      "published_at": "2026-12-07T18:00:00+00:00",
-      "source_ids": [
-        "gemini-cc0676b033594f75df68"
-      ],
-      "summary": "Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다."
     }
   ],
   "seen_hashes": [
@@ -401,6 +413,7 @@
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
     "3ca64d30500d27df451e972bc2daaa9b2b3d56866fba16b33082c8f171585c6b",
     "3d93dab456ecb9c85f4de042ff22008afa1af046501d9905276a95eec267c5cd",
+    "422c63f034135c8a107c513429e180eb7f7c37df4e688a4ad7576ba862d1b166",
     "43483c34fedc144e145b0b2ea70a2b945f84f388e7aadef8f15c226dcf7e9a75",
     "4e0daf0a46f4f640b3ae5e2436148fef478d6f0aa1c7a9a67d665cf45e17e8f6",
     "4f860df200931a6dbf6b7c0616102ed714a7353aa41062c49df68b91c4a7c807",
@@ -413,6 +426,7 @@
     "6290f120c907c4ef3cd0dbdb3232b3832a61542b88fea6550f907016673aab35",
     "6ca33a117966ec71b773cbf35ff7d9a35f52c8e28a7e30d58d0f9e7082430dea",
     "6d3297c446abf4055cffdfd7da5f6b360c6fec29aea24f1d57930637d104c4d3",
+    "6ded721b9a9f48c598d5d5e5db13b781b80bdb335d573e63d7afc21ddc9b2434",
     "71dcf779c2201e303f5b6cfb2f582085d6a65e03a5ca0b9a85658599dc4ea51b",
     "770a94f1c51cff98767321e4e2bca289def95eeb50f46948d4b9b1b1a0b678eb",
     "79ae93cd4800f6d7809d07bd99b1f1194d71db6d2da39c3bb607fdd4190cf18d",
@@ -440,6 +454,7 @@
     "ac03d4c94041ef09c8538dec5e1fb4044ab346480de643908343c7fb401eee5c",
     "ad88486afcb221923120c26f806fc05ecd66d7d6729a01ebb10639a9ed4306bb",
     "af6aa4ad3655e3844d5e397396360c6047b28e482bfc038c8f9a1a3ad74f8dad",
+    "affb0925a6e2194db1129c0b6bbf064599b32895b1cce6714d6c63bdb91f90ad",
     "ba6f26db19865b3a449b977db08cf8071c2d05dae3a721bfa08148089ff71882",
     "c9e7118463e0ff2f986200a7f648f354a2e9d5d6108b67d2d597f6406e9d8403",
     "ca7f7a21be8dbacfbb1a08b4866f40a3c13556b824073f2a2a88ead457549834",
@@ -465,20 +480,21 @@
 
 ## 현재 상태
 
-Google은 개발자 도구 및 코딩 에이전트에서 Google AI Ultra 플랜을 사용할 수 있도록 지원하며, 웨딩 플래닝 과정에서 Gemini를 활용하여 스트레스를 줄이는 7가지 방법을 소개하는 블로그 게시물을 발행했습니다.
+Google이 Chrome 및 Gemini 앱과 관련된 새로운 업데이트를 발표했습니다. 여기에는 Chrome의 스킬(skills) 기능에 대한 3가지 업데이트, 70개가 넘는 Gemini 연결 앱(connected apps) 출시, 그리고 새로운 음성 인식 모델인 Gemini Transcribe Live 1 및 Gemini Transcribe 1 공개가 포함됩니다.
 
 ## 핵심 정보
 
-- Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi 등의 참여 코딩 에이전트에서 Gemini 4를 직접 사용할 수 있습니다.
-- Gemini를 활용하여 첨부된 평면도와 하객 명단을 바탕으로 대화형 자리 배치도를 작성하는 등의 웨딩 플래닝 팁이 소개되었습니다.
+- Chrome에서 Gemini 스킬을 사용하여 브랜드 가이드에 맞게 초안을 검토하거나 Gmail에서 초안을 수정하는 작업이 가능해졌습니다.
+- Gemini에 70개가 넘는 연결 앱(connected apps)이 출시되어 앱 간 전환 없이 반복 업무를 처리할 수 있게 되었습니다.
+- 실제 환경의 오디오를 위해 정확하고 견고한 전사를 제공하는 Gemini Transcribe Live 1 및 Gemini Transcribe 1이 소개되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 11일 03:00 — Gemini에 70개 이상의 연결 앱 추가 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
+- 2026년 12월 11일 03:00 — Gemini Transcribe Live 1 및 Gemini Transcribe 1 모델 발표 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
+- 2026년 12월 11일 03:00 — Chrome의 스킬 기능에 대한 3가지 업데이트 도입 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
 - 2026년 12월 10일 07:30 — Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
 - 2026년 12월 10일 07:30 — Gemini를 활용한 웨딩 플래닝 가이드 및 프롬프트 예시가 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
-- 2026년 12월 9일 02:00 — Google Flow에 Nano Banana 3가 도입되었습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
-- 2026년 12월 9일 02:00 — Gemini 앱에 Nano Banana 3 기반의 새로운 이미지 경험이 추가되었습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
-- 2026년 12월 8일 03:00 — Google과 Kaggle의 AI Evaluation Intensive 과정 참가 안내가 공개되었다. (출처: gemini-cc0676b033594f75df68)
 
 ## 변경 이력
 
@@ -523,3 +539,4 @@ Google은 개발자 도구 및 코딩 에이전트에서 Google AI Ultra 플랜�
 - 2026년 12월 8일 03:00 — Google과 Kaggle이 공동으로 주관하는 새로운 AI Evaluation Intensive 과정이 2027년 1월에 개최될 예정임을 발표했다. (출처: gemini-cc0676b033594f75df68)
 - 2026년 12월 9일 02:00 — 구글은 Nano Banana 3 모델을 발표하며 Google Flow와 Gemini 앱에 적용하여 사용자가 정밀하게 이미지를 제어하고 새로운 이미지 경험을 할 수 있도록 지원하기 시작했습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
 - 2026년 12월 10일 07:30 — 새로운 소스에 따르면 Google AI Ultra 플랜을 코딩 에이전트에서 사용하는 기능과 Gemini를 통한 웨딩 플래닝 활용법이 발표되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
+- 2026년 12월 11일 03:00 — Chrome의 Gemini 스킬 업데이트, 70개 이상의 Gemini 연결 앱 출시, 그리고 Gemini Transcribe 1 시리즈의 도입 소식을 다루고 있습니다. (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)

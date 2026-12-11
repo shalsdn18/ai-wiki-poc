@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 인권의 날을 맞아 인권 활동가들을 위한 보안 및 데이터 관리 리소스를 공유하고, 폭력 관련 피해 예방을 위한 Moonshot과의 협력 강화, 마쓰다(Mazda)와의 Astra 기반 자동차 디자인 협업, AI 쿼리당 에너지 및 물 사용량 연구 결과를 발표했습니다.",
+  "current_state": "OpenAI는 샌프란시스코 주택 프로젝트 지원을 위해 최대 1억 달러의 대출을 약속하고, 호주 사용자용 추가 개인정보 처리방침을 안내했으며, Ligo Biosciences와 협력하여 단백질 및 분자 구조 재구성을 위한 CryoAnalysisBench를 구축했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -629,15 +629,50 @@
         "openai-d07834eb3d561c9210d3"
       ],
       "summary": "OpenAI는 인권 옹호 지원, 폭력 예방을 위한 안전장치 강화, 자동차 산업과의 인공지능 협업, 그리고 AI 모델 사용에 따른 자원(물, 전력) 소모량 측정 연구 등 다양한 분야의 최신 소식을 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source_ids": [
+        "openai-41662e5aecd5b067d63c",
+        "openai-262bf506e3e1dae9622e",
+        "openai-4009cd96dd7293702503"
+      ],
+      "summary": "OpenAI는 샌프란시스코 주택 건설 지원을 위한 기부 및 대출 투자를 발표하였고, 호주 사용자 개인정보 보호 관련 안내를 업데이트했으며, Ligo Biosciences와 함께 AI 기반 분자 구조 재구성 벤치마크인 CryoAnalysisBench를 공개했습니다."
     }
   ],
   "key_facts": [
-    "세계 인권의 날에 OpenAI는 인권 활동가들이 AI를 사용할 때 계정을 보호하고 데이터를 관리하며 우려 사항을 신고하는 리소스를 공유했습니다.",
-    "OpenAI와 Moonshot은 ChatGPT 안전장치를 강화하기 위해 채팅 내 경고와 임시 계정 일시 중지 기능을 도입하여 폭력 관련 피해 예방에 나섭니다.",
-    "Mazda와 OpenAI는 Astra를 활용해 충돌 부품 시뮬레이션, 공기역학 개선 등 자동차 디자인 연구를 재고하고 있습니다.",
-    "새로운 연구를 통해 ChatGPT와 Codex 쿼리에 사용되는 에너지, 물, 배출량 추정치와 그 방법론 및 한계가 공개되었습니다."
+    "OpenAI는 Housing Accelerator Fund에 최대 1억 달러의 대출을 약속하여 샌프란시스코의 정체된 주택 프로젝트 착공을 지원합니다.",
+    "OpenAI는 호주 사용자의 계정 관리 및 개인화 서비스를 위해 컴퓨터 프로그램이 사용할 수 있는 개인정보에 대한 추가 정보를 공개했습니다.",
+    "OpenAI와 Ligo Biosciences는 100개의 cryo-EM 작업을 테스트하기 위해 CryoAnalysisBench를 구축했으며, GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 기록했습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source_ids": [
+        "openai-41662e5aecd5b067d63c",
+        "openai-262bf506e3e1dae9622e",
+        "openai-4009cd96dd7293702503"
+      ],
+      "summary": "호주 사용자 개인정보 처리방침 추가 정보 제공"
+    },
+    {
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source_ids": [
+        "openai-41662e5aecd5b067d63c",
+        "openai-262bf506e3e1dae9622e",
+        "openai-4009cd96dd7293702503"
+      ],
+      "summary": "샌프란시스코 주택 가속기 기금(Housing Accelerator Fund)에 최대 1억 달러 대출 지원 발표"
+    },
+    {
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source_ids": [
+        "openai-41662e5aecd5b067d63c",
+        "openai-262bf506e3e1dae9622e",
+        "openai-4009cd96dd7293702503"
+      ],
+      "summary": "Ligo Biosciences와 함께 CryoAnalysisBench를 통한 분자 구조 AI 테스트 결과(GPT-6.2 Astra) 공개"
+    },
     {
       "published_at": "2026-12-10T14:00:00+00:00",
       "source_ids": [
@@ -657,35 +692,6 @@
         "openai-d07834eb3d561c9210d3"
       ],
       "summary": "인권 활동가를 위한 계정 보안, 데이터 관리, 우려 사항 신고 가이드 제공"
-    },
-    {
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "source_ids": [
-        "openai-cf030aa2cfc262793e89",
-        "openai-9aaa3714ce73d7126d38",
-        "openai-8e6b1c07d0ac437b5810",
-        "openai-d07834eb3d561c9210d3"
-      ],
-      "summary": "Mazda와 OpenAI의 Astra를 이용한 자동차 디자인 및 시뮬레이션 협업 발표"
-    },
-    {
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "source_ids": [
-        "openai-cf030aa2cfc262793e89",
-        "openai-9aaa3714ce73d7126d38",
-        "openai-8e6b1c07d0ac437b5810",
-        "openai-d07834eb3d561c9210d3"
-      ],
-      "summary": "ChatGPT 및 Codex 쿼리의 물, 전력, 배출량 사용량에 대한 연구 결과 및 방법론 공개"
-    },
-    {
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "source_ids": [
-        "openai-ed1489c8631c87b39cf4",
-        "openai-6e720a665ec56d087e1e",
-        "openai-9d9823e93f22dcd61429"
-      ],
-      "summary": "Perplexity의 Codex 및 Daybreak 활용과 GPT-6 Astra, GPT-6 Sol 도입 사례가 소개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -693,6 +699,7 @@
     "0080141cd7a746c84321da03fc42438aa7b6cb4d0499617f10adc1479b509f6b",
     "008f092f322a1bb9593f99110c1b5af504512febb1e6e9909bb67c4cfb45e760",
     "01d8753aabe4c1d1d45c0e7471bfba9aa56365d78bb13953798a9ecd11f434a9",
+    "02389f761d324d4b2815d7b12341ab06a6f459c53175cb6ea443872412ab9c72",
     "023e267cd63982c5f8626aed53279f81c1ae452a6e8b7261dd8787704424892d",
     "035c9ef70692b5cc7049e1d3b5144ddf89b5b9a4c3c40197f3ce2f3f0401615b",
     "04ecea2d0f5a1f2d26e9a1a15cc669c9efdaa9f5894e9d429f9d9c49a7558fce",
@@ -818,6 +825,7 @@
     "98763c378d4e8903722ba43e18bf8db6e9faf7666ca9bdbe8f153d7c717019fd",
     "98ff53fe555208d62d111c37eb75ef4144bae6492b6709dd99501ad89e1079d1",
     "9b12f5bcdc9230c49a50baae037dbb81e606ae036219b6db7cfeeb6c6c4dff82",
+    "9b9c10b249cd7f896921abc00e77f00e5d9cdfc8535e451d660e1441da2d1e5e",
     "9d6f28fd9c87f4f5cd300854a097c97475907365139d5d0d2b5a9c0cc31448d5",
     "9df5b494bfb05b19513a2ffeee554d3023bf8ee974570091efa8f9693a013eb2",
     "9e4b2c83a815aa182fe45c8a44cbb1859260f2fa6ae0e170f57bfacd62f0df4f",
@@ -859,6 +867,7 @@
     "c1d7114bbfc38d3b425085fc94225bb06c09977e14f6054efca349182b339596",
     "c2173aac4050b98deb200ce550d4b6e6f7df3d1324808ef18be2f837e3be172f",
     "c597f9098b7c0c0a6f51a3f3baa6bbe46a9766ebbfe2882e5281f0e9869dd7b3",
+    "c62866b6ca33ad1f50f672b6efc0266594322d18b959e57385dcb4e6927e07b2",
     "c82f03807c9825282eec9b6c374a1cf718613b3364c36cc8110737a60288e598",
     "ca132ab622250535a56242db73f75e73d7d3d571b59942c802d2c061b82f18f0",
     "cdb1f58bcbc6981aa685f3d301e1500d122a21b9f439ace0b50d7a3379094efe",
@@ -917,22 +926,21 @@
 
 ## 현재 상태
 
-OpenAI는 인권의 날을 맞아 인권 활동가들을 위한 보안 및 데이터 관리 리소스를 공유하고, 폭력 관련 피해 예방을 위한 Moonshot과의 협력 강화, 마쓰다(Mazda)와의 Astra 기반 자동차 디자인 협업, AI 쿼리당 에너지 및 물 사용량 연구 결과를 발표했습니다.
+OpenAI는 샌프란시스코 주택 프로젝트 지원을 위해 최대 1억 달러의 대출을 약속하고, 호주 사용자용 추가 개인정보 처리방침을 안내했으며, Ligo Biosciences와 협력하여 단백질 및 분자 구조 재구성을 위한 CryoAnalysisBench를 구축했습니다.
 
 ## 핵심 정보
 
-- 세계 인권의 날에 OpenAI는 인권 활동가들이 AI를 사용할 때 계정을 보호하고 데이터를 관리하며 우려 사항을 신고하는 리소스를 공유했습니다.
-- OpenAI와 Moonshot은 ChatGPT 안전장치를 강화하기 위해 채팅 내 경고와 임시 계정 일시 중지 기능을 도입하여 폭력 관련 피해 예방에 나섭니다.
-- Mazda와 OpenAI는 Astra를 활용해 충돌 부품 시뮬레이션, 공기역학 개선 등 자동차 디자인 연구를 재고하고 있습니다.
-- 새로운 연구를 통해 ChatGPT와 Codex 쿼리에 사용되는 에너지, 물, 배출량 추정치와 그 방법론 및 한계가 공개되었습니다.
+- OpenAI는 Housing Accelerator Fund에 최대 1억 달러의 대출을 약속하여 샌프란시스코의 정체된 주택 프로젝트 착공을 지원합니다.
+- OpenAI는 호주 사용자의 계정 관리 및 개인화 서비스를 위해 컴퓨터 프로그램이 사용할 수 있는 개인정보에 대한 추가 정보를 공개했습니다.
+- OpenAI와 Ligo Biosciences는 100개의 cryo-EM 작업을 테스트하기 위해 CryoAnalysisBench를 구축했으며, GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 기록했습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 11일 00:00 — 호주 사용자 개인정보 처리방침 추가 정보 제공 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
+- 2026년 12월 11일 00:00 — 샌프란시스코 주택 가속기 기금(Housing Accelerator Fund)에 최대 1억 달러 대출 지원 발표 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
+- 2026년 12월 11일 00:00 — Ligo Biosciences와 함께 CryoAnalysisBench를 통한 분자 구조 AI 테스트 결과(GPT-6.2 Astra) 공개 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
 - 2026년 12월 10일 23:00 — 폭력 관련 피해 방지를 위한 채팅 내 경고 및 임시 계정 일시 중지(temporary account pauses) 도입 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
 - 2026년 12월 10일 23:00 — 인권 활동가를 위한 계정 보안, 데이터 관리, 우려 사항 신고 가이드 제공 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
-- 2026년 12월 10일 23:00 — Mazda와 OpenAI의 Astra를 이용한 자동차 디자인 및 시뮬레이션 협업 발표 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
-- 2026년 12월 10일 23:00 — ChatGPT 및 Codex 쿼리의 물, 전력, 배출량 사용량에 대한 연구 결과 및 방법론 공개 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
-- 2026년 12월 9일 03:00 — Perplexity의 Codex 및 Daybreak 활용과 GPT-6 Astra, GPT-6 Sol 도입 사례가 소개되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
 
 ## 변경 이력
 
@@ -1004,3 +1012,4 @@ OpenAI는 인권의 날을 맞아 인권 활동가들을 위한 보안 및 데�
 - 2026년 12월 5일 18:00 — OpenAI와 Anthropic이 온라인 암호화 취약점에 대응하여 NIST 포스트 퀀텀 표준의 신속한 도입을 지지하는 공동 성명을 발표했습니다. (출처: openai-4f74d0be62886077cb1d)
 - 2026년 12월 9일 03:00 — OpenAI의 공식 뉴스 소스를 기반으로 Codex, Daybreak, GPT-6 Astra, GPT-6 Sol 등의 도구 및 모델이 Perplexity, Millennium 등 주요 기업에서 어떻게 활용되고 보안 및 협업에 기여하고 있는지에 대한 내용이 업데이트되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
 - 2026년 12월 10일 23:00 — OpenAI는 인권 옹호 지원, 폭력 예방을 위한 안전장치 강화, 자동차 산업과의 인공지능 협업, 그리고 AI 모델 사용에 따른 자원(물, 전력) 소모량 측정 연구 등 다양한 분야의 최신 소식을 발표했습니다. (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
+- 2026년 12월 11일 00:00 — OpenAI는 샌프란시스코 주택 건설 지원을 위한 기부 및 대출 투자를 발표하였고, 호주 사용자 개인정보 보호 관련 안내를 업데이트했으며, Ligo Biosciences와 함께 AI 기반 분자 구조 재구성 벤치마크인 CryoAnalysisBench를 공개했습니다. (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
