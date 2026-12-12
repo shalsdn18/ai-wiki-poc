@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google이 Chrome 및 Gemini 앱과 관련된 새로운 업데이트를 발표했습니다. 여기에는 Chrome의 스킬(skills) 기능에 대한 3가지 업데이트, 70개가 넘는 Gemini 연결 앱(connected apps) 출시, 그리고 새로운 음성 인식 모델인 Gemini Transcribe Live 1 및 Gemini Transcribe 1 공개가 포함됩니다.",
+  "current_state": "2026년형 Nano Banana 트렌드와 관련하여 스테인드글라스, 자수, 초콜릿 등 다양한 스타일로 렌더링된 세 개의 바나나 묶음 사례가 소개되었습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -336,14 +336,27 @@
         "gemini-3ac70b86c0c6f1084b9f"
       ],
       "summary": "Chrome의 Gemini 스킬 업데이트, 70개 이상의 Gemini 연결 앱 출시, 그리고 Gemini Transcribe 1 시리즈의 도입 소식을 다루고 있습니다."
+    },
+    {
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "source_ids": [
+        "gemini-81712396f7219f4ef0e2"
+      ],
+      "summary": "Nano Banana의 2026년 주요 트렌드 및 다양한 예술적 스타일 렌더링 사례가 새롭게 확인되었습니다."
     }
   ],
   "key_facts": [
-    "Chrome에서 Gemini 스킬을 사용하여 브랜드 가이드에 맞게 초안을 검토하거나 Gmail에서 초안을 수정하는 작업이 가능해졌습니다.",
-    "Gemini에 70개가 넘는 연결 앱(connected apps)이 출시되어 앱 간 전환 없이 반복 업무를 처리할 수 있게 되었습니다.",
-    "실제 환경의 오디오를 위해 정확하고 견고한 전사를 제공하는 Gemini Transcribe Live 1 및 Gemini Transcribe 1이 소개되었습니다."
+    "스테인드글라스, 자수, 초콜릿 등 여러 스타일로 렌더링된 세 개의 바나나 묶음이 포함됨",
+    "2026년 상위 Nano Banana 트렌드 14가지 중 하나로 소개됨"
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "source_ids": [
+        "gemini-81712396f7219f4ef0e2"
+      ],
+      "summary": "Nano Banana 2026년 트렌드 관련 다양한 렌더링 스타일 사례 추가"
+    },
     {
       "published_at": "2026-12-10T18:00:00+00:00",
       "source_ids": [
@@ -378,14 +391,6 @@
         "gemini-e0742ed766802478c950"
       ],
       "summary": "Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "source_ids": [
-        "gemini-e472e806ce2378d49626",
-        "gemini-e0742ed766802478c950"
-      ],
-      "summary": "Gemini를 활용한 웨딩 플래닝 가이드 및 프롬프트 예시가 공개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -469,6 +474,7 @@
     "e2885b8a993bc904afd97781e9e23a8f980fecfe83857a76d60570e3732563d8",
     "e70c4edc61206ec270998a84ecddb7db0eae932d5c8b20901f6e118bf3cdd172",
     "e73e9f12bfe22a4cb06a5ba8177ee4e55a51d7e572241d4e07c36448c3259aed",
+    "e818521d1f56cb5af5080f61925c2a25aaa18a293d2ae2a0f644c734e7b54912",
     "eed20851a650de03d0e4db00a8529d09da1ccb22f55738ac2a8214a3020e5619",
     "fb296aa4f93995688c98311b004e45b979e3ae71598a46d6aedc4173091a32db",
     "fc1da21d313c01663c99f490192fb014a1cc764e462fd08dc30978a8660ab741"
@@ -480,21 +486,20 @@
 
 ## 현재 상태
 
-Google이 Chrome 및 Gemini 앱과 관련된 새로운 업데이트를 발표했습니다. 여기에는 Chrome의 스킬(skills) 기능에 대한 3가지 업데이트, 70개가 넘는 Gemini 연결 앱(connected apps) 출시, 그리고 새로운 음성 인식 모델인 Gemini Transcribe Live 1 및 Gemini Transcribe 1 공개가 포함됩니다.
+2026년형 Nano Banana 트렌드와 관련하여 스테인드글라스, 자수, 초콜릿 등 다양한 스타일로 렌더링된 세 개의 바나나 묶음 사례가 소개되었습니다.
 
 ## 핵심 정보
 
-- Chrome에서 Gemini 스킬을 사용하여 브랜드 가이드에 맞게 초안을 검토하거나 Gmail에서 초안을 수정하는 작업이 가능해졌습니다.
-- Gemini에 70개가 넘는 연결 앱(connected apps)이 출시되어 앱 간 전환 없이 반복 업무를 처리할 수 있게 되었습니다.
-- 실제 환경의 오디오를 위해 정확하고 견고한 전사를 제공하는 Gemini Transcribe Live 1 및 Gemini Transcribe 1이 소개되었습니다.
+- 스테인드글라스, 자수, 초콜릿 등 여러 스타일로 렌더링된 세 개의 바나나 묶음이 포함됨
+- 2026년 상위 Nano Banana 트렌드 14가지 중 하나로 소개됨
 
 ## 최근 변경 사항
 
+- 2026년 12월 12일 02:00 — Nano Banana 2026년 트렌드 관련 다양한 렌더링 스타일 사례 추가 (출처: gemini-81712396f7219f4ef0e2)
 - 2026년 12월 11일 03:00 — Gemini에 70개 이상의 연결 앱 추가 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
 - 2026년 12월 11일 03:00 — Gemini Transcribe Live 1 및 Gemini Transcribe 1 모델 발표 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
 - 2026년 12월 11일 03:00 — Chrome의 스킬 기능에 대한 3가지 업데이트 도입 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
 - 2026년 12월 10일 07:30 — Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
-- 2026년 12월 10일 07:30 — Gemini를 활용한 웨딩 플래닝 가이드 및 프롬프트 예시가 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
 
 ## 변경 이력
 
@@ -540,3 +545,4 @@ Google이 Chrome 및 Gemini 앱과 관련된 새로운 업데이트를 발표했
 - 2026년 12월 9일 02:00 — 구글은 Nano Banana 3 모델을 발표하며 Google Flow와 Gemini 앱에 적용하여 사용자가 정밀하게 이미지를 제어하고 새로운 이미지 경험을 할 수 있도록 지원하기 시작했습니다. (출처: gemini-78a590fe7d646955f279, gemini-6d1c9701f922fad143d0, gemini-7bf182a7c57873d14327)
 - 2026년 12월 10일 07:30 — 새로운 소스에 따르면 Google AI Ultra 플랜을 코딩 에이전트에서 사용하는 기능과 Gemini를 통한 웨딩 플래닝 활용법이 발표되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
 - 2026년 12월 11일 03:00 — Chrome의 Gemini 스킬 업데이트, 70개 이상의 Gemini 연결 앱 출시, 그리고 Gemini Transcribe 1 시리즈의 도입 소식을 다루고 있습니다. (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
+- 2026년 12월 12일 02:00 — Nano Banana의 2026년 주요 트렌드 및 다양한 예술적 스타일 렌더링 사례가 새롭게 확인되었습니다. (출처: gemini-81712396f7219f4ef0e2)

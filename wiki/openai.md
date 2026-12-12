@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 샌프란시스코 주택 프로젝트 지원을 위해 최대 1억 달러의 대출을 약속하고, 호주 사용자용 추가 개인정보 처리방침을 안내했으며, Ligo Biosciences와 협력하여 단백질 및 분자 구조 재구성을 위한 CryoAnalysisBench를 구축했습니다.",
+  "current_state": "OpenAI는 새로운 플래그십 모델인 GPT-6.3 Astra와 보안 테스트용 모델 GPT-6.3 Cyber를 발표 및 소개했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -638,14 +638,38 @@
         "openai-4009cd96dd7293702503"
       ],
       "summary": "OpenAI는 샌프란시스코 주택 건설 지원을 위한 기부 및 대출 투자를 발표하였고, 호주 사용자 개인정보 보호 관련 안내를 업데이트했으며, Ligo Biosciences와 함께 AI 기반 분자 구조 재구성 벤치마크인 CryoAnalysisBench를 공개했습니다."
+    },
+    {
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "source_ids": [
+        "openai-c530ccf1893932c2fbed",
+        "openai-e81222d1930030d56abf"
+      ],
+      "summary": "OpenAI는 고난도 작업을 위한 플래그십 모델인 GPT-6.3 Astra를 공개하였으며, Mozilla가 GPT-6 Cyber를 이용해 Firefox 브라우저의 보안 버그 146개를 발견한 고객 사례를 발표했습니다."
     }
   ],
   "key_facts": [
-    "OpenAI는 Housing Accelerator Fund에 최대 1억 달러의 대출을 약속하여 샌프란시스코의 정체된 주택 프로젝트 착공을 지원합니다.",
-    "OpenAI는 호주 사용자의 계정 관리 및 개인화 서비스를 위해 컴퓨터 프로그램이 사용할 수 있는 개인정보에 대한 추가 정보를 공개했습니다.",
-    "OpenAI와 Ligo Biosciences는 100개의 cryo-EM 작업을 테스트하기 위해 CryoAnalysisBench를 구축했으며, GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 기록했습니다."
+    "OpenAI는 고난도 업무를 위한 새로운 플래그십 모델로 GPT-6.3 Astra를 발표했습니다.",
+    "Mozilla는 GPT-6 Cyber를 사용하여 약 3주간의 테스트 기간 동안 146개의 Firefox 버그를 발견했습니다.",
+    "Mozilla의 브라우저 엔지니어들은 GPT-6 Cyber가 찾은 결과물을 평가하고 사용자에게 전달되기 전에 수정 사항을 검토합니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "source_ids": [
+        "openai-c530ccf1893932c2fbed",
+        "openai-e81222d1930030d56abf"
+      ],
+      "summary": "최고난도 업무를 처리하기 위한 새로운 플래그십 모델 GPT-6.3 Astra가 도입되었습니다."
+    },
+    {
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "source_ids": [
+        "openai-c530ccf1893932c2fbed",
+        "openai-e81222d1930030d56abf"
+      ],
+      "summary": "Mozilla가 GPT-6 Cyber를 활용해 3주 만에 146개의 Firefox 버그를 발견한 사례가 공개되었습니다."
+    },
     {
       "published_at": "2026-12-10T15:00:00+00:00",
       "source_ids": [
@@ -672,26 +696,6 @@
         "openai-4009cd96dd7293702503"
       ],
       "summary": "Ligo Biosciences와 함께 CryoAnalysisBench를 통한 분자 구조 AI 테스트 결과(GPT-6.2 Astra) 공개"
-    },
-    {
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "source_ids": [
-        "openai-cf030aa2cfc262793e89",
-        "openai-9aaa3714ce73d7126d38",
-        "openai-8e6b1c07d0ac437b5810",
-        "openai-d07834eb3d561c9210d3"
-      ],
-      "summary": "폭력 관련 피해 방지를 위한 채팅 내 경고 및 임시 계정 일시 중지(temporary account pauses) 도입"
-    },
-    {
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "source_ids": [
-        "openai-cf030aa2cfc262793e89",
-        "openai-9aaa3714ce73d7126d38",
-        "openai-8e6b1c07d0ac437b5810",
-        "openai-d07834eb3d561c9210d3"
-      ],
-      "summary": "인권 활동가를 위한 계정 보안, 데이터 관리, 우려 사항 신고 가이드 제공"
     }
   ],
   "seen_hashes": [
@@ -734,6 +738,7 @@
     "2b3e12cb9d7455307ac91c9cf4693b41b8e4bd861a9c045711a6184d48259f50",
     "2b9c9d3e5c26e06da1cd132d3a69c40bd28215ccca0db48b8006c6faa7ce12e1",
     "3006e2562ed6d9b0ab928737199eb7df315b3d61251113325a29287808cac940",
+    "30d5ccfbc3a76f8d5de1db763d91937890746f7d4903cc2b83d2d9f39fa05312",
     "32d86dedafd17a52ba2336b0b3194fc9e8c6ff4698637666ddbfa8984b19d441",
     "32e75dfd7173585cca708dfb323e63df860f91fe82a2ba9f80f7431b00c20bac",
     "33297446ed46b3f83fd1bba9a83c0d75e5d1089bdff3ec66273c1ddf339188a1",
@@ -915,6 +920,7 @@
     "fc2fed5c6a1e07a24f916ab4fa8d1f4d60fb73d96e3dad3fa3012f743c058b3e",
     "fc636488a74fcc4504635f848a1f8cfa0dea8c841c79458eb4960c8858b1ed72",
     "fd3ce3b219ecf211d5642293751cd950477c01f6c2cb0b4cb439ae7d19abf421",
+    "fe860cf9365bbe36f8c62a3f261987e50620d3a4220f405c45f46e143c285ba3",
     "fe8712c2ea192d01d281d51fd4199dd7e471b29cebf20da8e031aa426cb47d7c",
     "fe9619587b6d2d37b0d86bf470b158848edbfd8fab9a7f0eddc0a754e6503828",
     "ff85c6fe4a80bd6f2c527ec50d36d9c7cd721a8fa1f4b99a171b6303336f2aac"
@@ -926,21 +932,21 @@
 
 ## 현재 상태
 
-OpenAI는 샌프란시스코 주택 프로젝트 지원을 위해 최대 1억 달러의 대출을 약속하고, 호주 사용자용 추가 개인정보 처리방침을 안내했으며, Ligo Biosciences와 협력하여 단백질 및 분자 구조 재구성을 위한 CryoAnalysisBench를 구축했습니다.
+OpenAI는 새로운 플래그십 모델인 GPT-6.3 Astra와 보안 테스트용 모델 GPT-6.3 Cyber를 발표 및 소개했습니다.
 
 ## 핵심 정보
 
-- OpenAI는 Housing Accelerator Fund에 최대 1억 달러의 대출을 약속하여 샌프란시스코의 정체된 주택 프로젝트 착공을 지원합니다.
-- OpenAI는 호주 사용자의 계정 관리 및 개인화 서비스를 위해 컴퓨터 프로그램이 사용할 수 있는 개인정보에 대한 추가 정보를 공개했습니다.
-- OpenAI와 Ligo Biosciences는 100개의 cryo-EM 작업을 테스트하기 위해 CryoAnalysisBench를 구축했으며, GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 기록했습니다.
+- OpenAI는 고난도 업무를 위한 새로운 플래그십 모델로 GPT-6.3 Astra를 발표했습니다.
+- Mozilla는 GPT-6 Cyber를 사용하여 약 3주간의 테스트 기간 동안 146개의 Firefox 버그를 발견했습니다.
+- Mozilla의 브라우저 엔지니어들은 GPT-6 Cyber가 찾은 결과물을 평가하고 사용자에게 전달되기 전에 수정 사항을 검토합니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 12일 04:00 — 최고난도 업무를 처리하기 위한 새로운 플래그십 모델 GPT-6.3 Astra가 도입되었습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
+- 2026년 12월 12일 04:00 — Mozilla가 GPT-6 Cyber를 활용해 3주 만에 146개의 Firefox 버그를 발견한 사례가 공개되었습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
 - 2026년 12월 11일 00:00 — 호주 사용자 개인정보 처리방침 추가 정보 제공 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
 - 2026년 12월 11일 00:00 — 샌프란시스코 주택 가속기 기금(Housing Accelerator Fund)에 최대 1억 달러 대출 지원 발표 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
 - 2026년 12월 11일 00:00 — Ligo Biosciences와 함께 CryoAnalysisBench를 통한 분자 구조 AI 테스트 결과(GPT-6.2 Astra) 공개 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
-- 2026년 12월 10일 23:00 — 폭력 관련 피해 방지를 위한 채팅 내 경고 및 임시 계정 일시 중지(temporary account pauses) 도입 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
-- 2026년 12월 10일 23:00 — 인권 활동가를 위한 계정 보안, 데이터 관리, 우려 사항 신고 가이드 제공 (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
 
 ## 변경 이력
 
@@ -1013,3 +1019,4 @@ OpenAI는 샌프란시스코 주택 프로젝트 지원을 위해 최대 1억 �
 - 2026년 12월 9일 03:00 — OpenAI의 공식 뉴스 소스를 기반으로 Codex, Daybreak, GPT-6 Astra, GPT-6 Sol 등의 도구 및 모델이 Perplexity, Millennium 등 주요 기업에서 어떻게 활용되고 보안 및 협업에 기여하고 있는지에 대한 내용이 업데이트되었습니다. (출처: openai-ed1489c8631c87b39cf4, openai-6e720a665ec56d087e1e, openai-9d9823e93f22dcd61429)
 - 2026년 12월 10일 23:00 — OpenAI는 인권 옹호 지원, 폭력 예방을 위한 안전장치 강화, 자동차 산업과의 인공지능 협업, 그리고 AI 모델 사용에 따른 자원(물, 전력) 소모량 측정 연구 등 다양한 분야의 최신 소식을 발표했습니다. (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
 - 2026년 12월 11일 00:00 — OpenAI는 샌프란시스코 주택 건설 지원을 위한 기부 및 대출 투자를 발표하였고, 호주 사용자 개인정보 보호 관련 안내를 업데이트했으며, Ligo Biosciences와 함께 AI 기반 분자 구조 재구성 벤치마크인 CryoAnalysisBench를 공개했습니다. (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
+- 2026년 12월 12일 04:00 — OpenAI는 고난도 작업을 위한 플래그십 모델인 GPT-6.3 Astra를 공개하였으며, Mozilla가 GPT-6 Cyber를 이용해 Firefox 브라우저의 보안 버그 146개를 발견한 고객 사례를 발표했습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
