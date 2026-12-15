@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "2026년형 Nano Banana 트렌드와 관련하여 스테인드글라스, 자수, 초콜릿 등 다양한 스타일로 렌더링된 세 개의 바나나 묶음 사례가 소개되었습니다.",
+  "current_state": "Google은 Google Flow 및 Gemini 앱을 위한 새로운 에이전트 기능, Gemini 4를 활용한 과학 연구 가속화, 그리고 Gemini Live의 대규모 업그레이드 등 인공지능 제품 및 모델 연구와 관련된 최신 업데이트를 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -343,54 +343,77 @@
         "gemini-81712396f7219f4ef0e2"
       ],
       "summary": "Nano Banana의 2026년 주요 트렌드 및 다양한 예술적 스타일 렌더링 사례가 새롭게 확인되었습니다."
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "gemini-a1bd67d3452098ef5127",
+        "gemini-a97f5886210b87424268",
+        "gemini-8ab900543df3dcc01ff4",
+        "gemini-016b890a6914cff8a663",
+        "gemini-85466cb5fb9f1a028b48"
+      ],
+      "summary": "제공된 소스에 따르면 Google은 Google Flow 크리에이티브 에이전트, Gemini 4 과학 연구 활용, AI in Science 데이터, 새로운 Gemini 에이전트, Gemini Live 대규모 업그레이드에 관한 공식 블로그 소식을 발표했습니다."
     }
   ],
   "key_facts": [
-    "스테인드글라스, 자수, 초콜릿 등 여러 스타일로 렌더링된 세 개의 바나나 묶음이 포함됨",
-    "2026년 상위 Nano Banana 트렌드 14가지 중 하나로 소개됨"
+    "Google Flow에서 더 유용한 크리에이티브 에이전트가 공개되었습니다.",
+    "Gemini 4가 과학자들이 연구를 가속화하는 데 도움을 주고 있습니다.",
+    "과학자들이 실제로 AI를 어떻게 사용하는지에 대한 새로운 데이터와 인사이트가 공개되었습니다.",
+    "한 발 앞서 나가도록 설계된 새로운 Gemini 에이전트가 발표되었습니다.",
+    "Gemini Live에 역대 최대 규모의 업그레이드가 적용되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "gemini-a1bd67d3452098ef5127",
+        "gemini-a97f5886210b87424268",
+        "gemini-8ab900543df3dcc01ff4",
+        "gemini-016b890a6914cff8a663",
+        "gemini-85466cb5fb9f1a028b48"
+      ],
+      "summary": "새로운 Gemini 에이전트 및 Gemini Live의 주요 업그레이드 내용이 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "gemini-a1bd67d3452098ef5127",
+        "gemini-a97f5886210b87424268",
+        "gemini-8ab900543df3dcc01ff4",
+        "gemini-016b890a6914cff8a663",
+        "gemini-85466cb5fb9f1a028b48"
+      ],
+      "summary": "Google Flow의 크리에이티브 에이전트 관련 출시 영상 및 프리뷰가 공개되었습니다."
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "gemini-a1bd67d3452098ef5127",
+        "gemini-a97f5886210b87424268",
+        "gemini-8ab900543df3dcc01ff4",
+        "gemini-016b890a6914cff8a663",
+        "gemini-85466cb5fb9f1a028b48"
+      ],
+      "summary": "Gemini 4를 활용한 과학 연구 가속화 사례가 소개되었습니다."
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "gemini-a1bd67d3452098ef5127",
+        "gemini-a97f5886210b87424268",
+        "gemini-8ab900543df3dcc01ff4",
+        "gemini-016b890a6914cff8a663",
+        "gemini-85466cb5fb9f1a028b48"
+      ],
+      "summary": "AI in Science 관련 초기 인사이트 데이터가 공개되었습니다."
+    },
     {
       "published_at": "2026-12-11T17:00:00+00:00",
       "source_ids": [
         "gemini-81712396f7219f4ef0e2"
       ],
       "summary": "Nano Banana 2026년 트렌드 관련 다양한 렌더링 스타일 사례 추가"
-    },
-    {
-      "published_at": "2026-12-10T18:00:00+00:00",
-      "source_ids": [
-        "gemini-cdb1d2b9de8d9be153c4",
-        "gemini-c003f20a5c0256ef1f9d",
-        "gemini-3ac70b86c0c6f1084b9f"
-      ],
-      "summary": "Gemini에 70개 이상의 연결 앱 추가"
-    },
-    {
-      "published_at": "2026-12-10T18:00:00+00:00",
-      "source_ids": [
-        "gemini-cdb1d2b9de8d9be153c4",
-        "gemini-c003f20a5c0256ef1f9d",
-        "gemini-3ac70b86c0c6f1084b9f"
-      ],
-      "summary": "Gemini Transcribe Live 1 및 Gemini Transcribe 1 모델 발표"
-    },
-    {
-      "published_at": "2026-12-10T18:00:00+00:00",
-      "source_ids": [
-        "gemini-cdb1d2b9de8d9be153c4",
-        "gemini-c003f20a5c0256ef1f9d",
-        "gemini-3ac70b86c0c6f1084b9f"
-      ],
-      "summary": "Chrome의 스킬 기능에 대한 3가지 업데이트 도입"
-    },
-    {
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "source_ids": [
-        "gemini-e472e806ce2378d49626",
-        "gemini-e0742ed766802478c950"
-      ],
-      "summary": "Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -407,6 +430,7 @@
     "132301249d811076bce85255753d9a5eb8e4f435965538f8d63e40fe65782e4d",
     "1451c09ac5173dc5eb85b66123983aaf4801e6fe4f36b85cd2fd202fc17d2bb8",
     "1521f48d60e8c05208662bef3d7170101df2b1071e78e834b90095cdcc310a3b",
+    "1b10cab4ea4a5be29e0f90b87e4505fc572d9828163ffb32ef01872cb5c4f8e4",
     "1b78aea5c3a7de7a7f3d82fd60d26c390cbbd186e1964ed55ae0fa4abb6152c4",
     "1bdd9bdc4979df1e41056facfaf34c9b5848ac913b9aecabfec455343f1dde81",
     "1c075f576c4c1a83a5f1160cf1e57ef62f20bb1a7da6fbc0e9a8d8681ddecddc",
@@ -415,6 +439,7 @@
     "25a006db28eb2cb6b57ad593e2de393aff31ddddde30c531cd65191f0a3eb10c",
     "262548d61629550daa97fd66c73dcecabbc60ee7fa5f57132376362a53af6240",
     "319df7fecd10f82839948a83de55440289ded38a0c05115f792220c51f439f74",
+    "3231323776aecfbc84f3adff30bec78c75b9e9d2bea4081773b2f1355434c382",
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
     "3ca64d30500d27df451e972bc2daaa9b2b3d56866fba16b33082c8f171585c6b",
     "3d93dab456ecb9c85f4de042ff22008afa1af046501d9905276a95eec267c5cd",
@@ -443,8 +468,10 @@
     "83662ae8398c718f6c506cbda115d5cbaf59e42e7c5f26f59a1efeeb0759c205",
     "87640befa7b2b5323e0d649508df6e35869e587e9ac0961ca6ddabf6b1707f1d",
     "8db64e32da73abd6e8a11ec574f2c8b0870d3b54a1202b2aaec763612105a77e",
+    "8dbac734ad35f4c9240e34814ae7ae1acc37fb2e41df1016b1f628aca16fcd14",
     "90428287e7330dda1013088381e0035cd878f0020ba20bc9f71cbb464e22c6e5",
     "91b56b078f203bca809dfbced405ced142c3f13c463331bd2d561b0d3ecdbc53",
+    "93fe4b94a5819462b25aee1dd65426aea1e3139f24d0c4ddbf262f60ccea99ac",
     "9aaac088c7bb06422fc5e9dd70d5cea81a42c1a3e4c925aacaee0b20c74adb43",
     "9c4cb20f07b4f41261caa5354a0df199b53a536fc5284243f36041924282386c",
     "9f824760b9154289f1664ddf9907bbec54c501949a6bef878284dbd17de09cd0",
@@ -475,6 +502,7 @@
     "e70c4edc61206ec270998a84ecddb7db0eae932d5c8b20901f6e118bf3cdd172",
     "e73e9f12bfe22a4cb06a5ba8177ee4e55a51d7e572241d4e07c36448c3259aed",
     "e818521d1f56cb5af5080f61925c2a25aaa18a293d2ae2a0f644c734e7b54912",
+    "ea9e209513ed1903904a7131f6b2f92cf1054c3677697c78b47661ca1974ba2c",
     "eed20851a650de03d0e4db00a8529d09da1ccb22f55738ac2a8214a3020e5619",
     "fb296aa4f93995688c98311b004e45b979e3ae71598a46d6aedc4173091a32db",
     "fc1da21d313c01663c99f490192fb014a1cc764e462fd08dc30978a8660ab741"
@@ -486,20 +514,23 @@
 
 ## 현재 상태
 
-2026년형 Nano Banana 트렌드와 관련하여 스테인드글라스, 자수, 초콜릿 등 다양한 스타일로 렌더링된 세 개의 바나나 묶음 사례가 소개되었습니다.
+Google은 Google Flow 및 Gemini 앱을 위한 새로운 에이전트 기능, Gemini 4를 활용한 과학 연구 가속화, 그리고 Gemini Live의 대규모 업그레이드 등 인공지능 제품 및 모델 연구와 관련된 최신 업데이트를 발표했습니다.
 
 ## 핵심 정보
 
-- 스테인드글라스, 자수, 초콜릿 등 여러 스타일로 렌더링된 세 개의 바나나 묶음이 포함됨
-- 2026년 상위 Nano Banana 트렌드 14가지 중 하나로 소개됨
+- Google Flow에서 더 유용한 크리에이티브 에이전트가 공개되었습니다.
+- Gemini 4가 과학자들이 연구를 가속화하는 데 도움을 주고 있습니다.
+- 과학자들이 실제로 AI를 어떻게 사용하는지에 대한 새로운 데이터와 인사이트가 공개되었습니다.
+- 한 발 앞서 나가도록 설계된 새로운 Gemini 에이전트가 발표되었습니다.
+- Gemini Live에 역대 최대 규모의 업그레이드가 적용되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 16일 03:00 — 새로운 Gemini 에이전트 및 Gemini Live의 주요 업그레이드 내용이 발표되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
+- 2026년 12월 16일 03:00 — Google Flow의 크리에이티브 에이전트 관련 출시 영상 및 프리뷰가 공개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
+- 2026년 12월 16일 03:00 — Gemini 4를 활용한 과학 연구 가속화 사례가 소개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
+- 2026년 12월 16일 03:00 — AI in Science 관련 초기 인사이트 데이터가 공개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 - 2026년 12월 12일 02:00 — Nano Banana 2026년 트렌드 관련 다양한 렌더링 스타일 사례 추가 (출처: gemini-81712396f7219f4ef0e2)
-- 2026년 12월 11일 03:00 — Gemini에 70개 이상의 연결 앱 추가 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
-- 2026년 12월 11일 03:00 — Gemini Transcribe Live 1 및 Gemini Transcribe 1 모델 발표 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
-- 2026년 12월 11일 03:00 — Chrome의 스킬 기능에 대한 3가지 업데이트 도입 (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
-- 2026년 12월 10일 07:30 — Google AI Ultra 플랜을 지원하는 코딩 에이전트 라인업(Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi)이 공개되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
 
 ## 변경 이력
 
@@ -546,3 +577,4 @@
 - 2026년 12월 10일 07:30 — 새로운 소스에 따르면 Google AI Ultra 플랜을 코딩 에이전트에서 사용하는 기능과 Gemini를 통한 웨딩 플래닝 활용법이 발표되었습니다. (출처: gemini-e472e806ce2378d49626, gemini-e0742ed766802478c950)
 - 2026년 12월 11일 03:00 — Chrome의 Gemini 스킬 업데이트, 70개 이상의 Gemini 연결 앱 출시, 그리고 Gemini Transcribe 1 시리즈의 도입 소식을 다루고 있습니다. (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
 - 2026년 12월 12일 02:00 — Nano Banana의 2026년 주요 트렌드 및 다양한 예술적 스타일 렌더링 사례가 새롭게 확인되었습니다. (출처: gemini-81712396f7219f4ef0e2)
+- 2026년 12월 16일 03:00 — 제공된 소스에 따르면 Google은 Google Flow 크리에이티브 에이전트, Gemini 4 과학 연구 활용, AI in Science 데이터, 새로운 Gemini 에이전트, Gemini Live 대규모 업그레이드에 관한 공식 블로그 소식을 발표했습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)

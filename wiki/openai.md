@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 새로운 플래그십 모델인 GPT-6.3 Astra와 보안 테스트용 모델 GPT-6.3 Cyber를 발표 및 소개했습니다.",
+  "current_state": "OpenAI는 초지능 AI 시대의 인간 판단력의 역할, GPT-6 Cyber를 활용한 NGINX 취약점 분석, GPT-6.1 Sol과 Codex SDK 기반 Meesho의 코드 리뷰 자동화, 2026년 기업용 AI 사용량 급증 및 에이전트 확산, NORAD와의 홀리데이 워크샵 협업 등 다양한 분야에서 새로운 소식을 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -646,14 +646,71 @@
         "openai-e81222d1930030d56abf"
       ],
       "summary": "OpenAI는 고난도 작업을 위한 플래그십 모델인 GPT-6.3 Astra를 공개하였으며, Mozilla가 GPT-6 Cyber를 이용해 Firefox 브라우저의 보안 버그 146개를 발견한 고객 사례를 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "openai-4e15380ee7ce05b52ce0",
+        "openai-e86aae62215a24bc76a7",
+        "openai-4e8d7ac29fe69b03c9dc",
+        "openai-297804c941d40c1c012f",
+        "openai-974ad9b2839a5e5f6e74"
+      ],
+      "summary": "OpenAI의 최신 뉴스 및 기술 적용 사례로, 초지능 AI 시대의 판단력 분석, GPT-6 Cyber를 이용한 보안 취약점 진단, GPT-6.1 Sol 및 Codex SDK 기반의 기업 코드 리뷰 자동화, 2027년 기업용 에이전트 도입 전망, NORAD와의 홀리데이 이벤트 협업 내용이 새롭게 보도되었습니다."
     }
   ],
   "key_facts": [
-    "OpenAI는 고난도 업무를 위한 새로운 플래그십 모델로 GPT-6.3 Astra를 발표했습니다.",
-    "Mozilla는 GPT-6 Cyber를 사용하여 약 3주간의 테스트 기간 동안 146개의 Firefox 버그를 발견했습니다.",
-    "Mozilla의 브라우저 엔지니어들은 GPT-6 Cyber가 찾은 결과물을 평가하고 사용자에게 전달되기 전에 수정 사항을 검토합니다."
+    "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI 시대에도 조언 비용 문제로 인해 인간의 판단력이 개입할 여지가 남는다고 분석함",
+    "OpenAI는 GPT-6 Cyber와 동적 위이드 머신 프로그래밍을 사용하여 NGINX HTTP/2 취약점을 평가함",
+    "Meesho는 GPT-6.1 Sol과 Codex SDK를 활용하여 저위험 풀 리퀘스트를 자동으로 처리하는 코드 리뷰 시스템을 구축함",
+    "2026년 기업용 AI 사용량은 두 배 이상 증가했으며, 2027년 에이전트 기업 시대를 대비하기 위한 동향이 강조됨",
+    "OpenAI와 NORAD는 'NORAD Tracks Santa'의 홀리데이 워크샵을 통해 엘프 꾸미기, 장난감 디자인, 홀리데이 스토리 재구성 등 세 가지 활동을 공개함"
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "openai-4e15380ee7ce05b52ce0",
+        "openai-e86aae62215a24bc76a7",
+        "openai-4e8d7ac29fe69b03c9dc",
+        "openai-297804c941d40c1c012f",
+        "openai-974ad9b2839a5e5f6e74"
+      ],
+      "summary": "NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개"
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "openai-4e15380ee7ce05b52ce0",
+        "openai-e86aae62215a24bc76a7",
+        "openai-4e8d7ac29fe69b03c9dc",
+        "openai-297804c941d40c1c012f",
+        "openai-974ad9b2839a5e5f6e74"
+      ],
+      "summary": "GPT-6.1 Sol 및 Codex SDK를 도입한 Meesho의 코드 리뷰 자동화 시스템 소개"
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "openai-4e15380ee7ce05b52ce0",
+        "openai-e86aae62215a24bc76a7",
+        "openai-4e8d7ac29fe69b03c9dc",
+        "openai-297804c941d40c1c012f",
+        "openai-974ad9b2839a5e5f6e74"
+      ],
+      "summary": "GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개"
+    },
+    {
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_ids": [
+        "openai-4e15380ee7ce05b52ce0",
+        "openai-e86aae62215a24bc76a7",
+        "openai-4e8d7ac29fe69b03c9dc",
+        "openai-297804c941d40c1c012f",
+        "openai-974ad9b2839a5e5f6e74"
+      ],
+      "summary": "2027년 에이전트 기업 전환을 위한 2026년 기업용 AI 사용량 급증 트렌드 발표"
+    },
     {
       "published_at": "2026-12-11T19:00:00+00:00",
       "source_ids": [
@@ -661,41 +718,6 @@
         "openai-e81222d1930030d56abf"
       ],
       "summary": "최고난도 업무를 처리하기 위한 새로운 플래그십 모델 GPT-6.3 Astra가 도입되었습니다."
-    },
-    {
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "source_ids": [
-        "openai-c530ccf1893932c2fbed",
-        "openai-e81222d1930030d56abf"
-      ],
-      "summary": "Mozilla가 GPT-6 Cyber를 활용해 3주 만에 146개의 Firefox 버그를 발견한 사례가 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "source_ids": [
-        "openai-41662e5aecd5b067d63c",
-        "openai-262bf506e3e1dae9622e",
-        "openai-4009cd96dd7293702503"
-      ],
-      "summary": "호주 사용자 개인정보 처리방침 추가 정보 제공"
-    },
-    {
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "source_ids": [
-        "openai-41662e5aecd5b067d63c",
-        "openai-262bf506e3e1dae9622e",
-        "openai-4009cd96dd7293702503"
-      ],
-      "summary": "샌프란시스코 주택 가속기 기금(Housing Accelerator Fund)에 최대 1억 달러 대출 지원 발표"
-    },
-    {
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "source_ids": [
-        "openai-41662e5aecd5b067d63c",
-        "openai-262bf506e3e1dae9622e",
-        "openai-4009cd96dd7293702503"
-      ],
-      "summary": "Ligo Biosciences와 함께 CryoAnalysisBench를 통한 분자 구조 AI 테스트 결과(GPT-6.2 Astra) 공개"
     }
   ],
   "seen_hashes": [
@@ -706,6 +728,7 @@
     "02389f761d324d4b2815d7b12341ab06a6f459c53175cb6ea443872412ab9c72",
     "023e267cd63982c5f8626aed53279f81c1ae452a6e8b7261dd8787704424892d",
     "035c9ef70692b5cc7049e1d3b5144ddf89b5b9a4c3c40197f3ce2f3f0401615b",
+    "044749fc3d6d96c330090bdfaa229dc3f00fad2edb7078d6fc1a4e91003f40b2",
     "04ecea2d0f5a1f2d26e9a1a15cc669c9efdaa9f5894e9d429f9d9c49a7558fce",
     "04f80490a730ea3245d1767bbe6cb5bcb56a4e1735c54cc07d56a5ec3e34dea4",
     "07dc3fe0cf4cc3969dfbe8e4d0e460b1e2f2d334751c8881a2b8b21a8376b55d",
@@ -774,6 +797,7 @@
     "4de0242c59f4534b6ee8d39450f01490324a7a7177a1a49d534a3ecc40b63781",
     "4df24210d915f07b3f95e97cc2fd8eeec4e364d6b04f4d2cdf0fa32640b66bd7",
     "4f1623e93f581265bed56aedf2086f73e32ee9937113f17390443eea8a921994",
+    "4f7b0e945a1e3c6fbc4037c81e05666f6a061aec3165e6570cbfd4fd93514dea",
     "55aec7ef55bea20edbf665e9b0dcccfd62d29036214e0416686e3072c661866f",
     "5628a918bade6a5b1d611ba386b7c82d0bcf66ed66a0e9af119fb3cc01d684c9",
     "56307478c67c59a03f8534f5c9c2306837c19ec3436b5e7f7dbaa806119f1879",
@@ -794,6 +818,7 @@
     "65ed9d04b019bc46a3c647a079a2a7f28ced222acf1d2123ddd84a6fee0380e1",
     "686f503ae2d2fbef5ed4cb8cb799958c644923260e51b4f2f45f94d75fa22faf",
     "68c690783cb6c4a253cedadebed57c7021fbd07c74f77bd66cc902d36beb71d5",
+    "6cf7c15a46a18d16b975a9be5b03ce3e1b51e6955d0cc1235d7d8f426331c507",
     "6d4b5435963ed5834446c905ecffdc9f523c8b8630467cbe5d445531e4d54bcb",
     "6d9fb8113e3730b8a6bf95ce8d67d4f73348fbaf8a8de73f6270714658c0fd2e",
     "6fe7d823014da5dcee2c89f28077228be748e10441d59b2c8d4c035086ce7fbc",
@@ -835,6 +860,7 @@
     "9df5b494bfb05b19513a2ffeee554d3023bf8ee974570091efa8f9693a013eb2",
     "9e4b2c83a815aa182fe45c8a44cbb1859260f2fa6ae0e170f57bfacd62f0df4f",
     "9f042a6d96995689b4797dda17aa565178df4690a2c1c497aa52f10bb82cb139",
+    "a08916a35db268addd6ccdf3c8ea0c17ff53eaa0893982246effb0962ce2e04d",
     "a1d1a396127d4523a345183cbf147abe0eab5a71d9b73984d8e5005a08cbcd98",
     "a25b8961522e5a113e822d8feffe947d2d0f0a7461fa6851343ce2bb799cb2c3",
     "a3223b2d19169b056464d4db53b94180079da20688d718dde610d63e92a84a72",
@@ -884,6 +910,7 @@
     "d1e0b89e34a843e87343fdd783ed56a84c48cbb9cbce13c10458d28ad212f780",
     "d3f7ab77248681b650d815a56097fc612373afe2111693f88ab14b8e52f0ced0",
     "d3ffbfaa015f733a0ad06036a11a20c42ff0d4b249ba1a9e7e98f6fc91f6886f",
+    "d4a14899f66cf2eed7347ee563781a2964b7ec74f7bf04543740776039f0ddfd",
     "d4da3fb595c5df829b6bc5b747a87dc7eaca4bc02dbab9abee80dd8be38b0b98",
     "d4e053651431703f8108110f9eb4a3b41411c1c7c37d95da0ba56441c133c1f9",
     "d51275c2378dfc0d15f1149aca83bdec017aefecf56d61c6edd2d80d2b01fe5f",
@@ -932,21 +959,23 @@
 
 ## 현재 상태
 
-OpenAI는 새로운 플래그십 모델인 GPT-6.3 Astra와 보안 테스트용 모델 GPT-6.3 Cyber를 발표 및 소개했습니다.
+OpenAI는 초지능 AI 시대의 인간 판단력의 역할, GPT-6 Cyber를 활용한 NGINX 취약점 분석, GPT-6.1 Sol과 Codex SDK 기반 Meesho의 코드 리뷰 자동화, 2026년 기업용 AI 사용량 급증 및 에이전트 확산, NORAD와의 홀리데이 워크샵 협업 등 다양한 분야에서 새로운 소식을 발표했습니다.
 
 ## 핵심 정보
 
-- OpenAI는 고난도 업무를 위한 새로운 플래그십 모델로 GPT-6.3 Astra를 발표했습니다.
-- Mozilla는 GPT-6 Cyber를 사용하여 약 3주간의 테스트 기간 동안 146개의 Firefox 버그를 발견했습니다.
-- Mozilla의 브라우저 엔지니어들은 GPT-6 Cyber가 찾은 결과물을 평가하고 사용자에게 전달되기 전에 수정 사항을 검토합니다.
+- Hemanth Asirvatham과 Elliott Mokski는 초지능 AI 시대에도 조언 비용 문제로 인해 인간의 판단력이 개입할 여지가 남는다고 분석함
+- OpenAI는 GPT-6 Cyber와 동적 위이드 머신 프로그래밍을 사용하여 NGINX HTTP/2 취약점을 평가함
+- Meesho는 GPT-6.1 Sol과 Codex SDK를 활용하여 저위험 풀 리퀘스트를 자동으로 처리하는 코드 리뷰 시스템을 구축함
+- 2026년 기업용 AI 사용량은 두 배 이상 증가했으며, 2027년 에이전트 기업 시대를 대비하기 위한 동향이 강조됨
+- OpenAI와 NORAD는 'NORAD Tracks Santa'의 홀리데이 워크샵을 통해 엘프 꾸미기, 장난감 디자인, 홀리데이 스토리 재구성 등 세 가지 활동을 공개함
 
 ## 최근 변경 사항
 
+- 2026년 12월 16일 03:00 — NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
+- 2026년 12월 16일 03:00 — GPT-6.1 Sol 및 Codex SDK를 도입한 Meesho의 코드 리뷰 자동화 시스템 소개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
+- 2026년 12월 16일 03:00 — GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
+- 2026년 12월 16일 03:00 — 2027년 에이전트 기업 전환을 위한 2026년 기업용 AI 사용량 급증 트렌드 발표 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 12일 04:00 — 최고난도 업무를 처리하기 위한 새로운 플래그십 모델 GPT-6.3 Astra가 도입되었습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
-- 2026년 12월 12일 04:00 — Mozilla가 GPT-6 Cyber를 활용해 3주 만에 146개의 Firefox 버그를 발견한 사례가 공개되었습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
-- 2026년 12월 11일 00:00 — 호주 사용자 개인정보 처리방침 추가 정보 제공 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
-- 2026년 12월 11일 00:00 — 샌프란시스코 주택 가속기 기금(Housing Accelerator Fund)에 최대 1억 달러 대출 지원 발표 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
-- 2026년 12월 11일 00:00 — Ligo Biosciences와 함께 CryoAnalysisBench를 통한 분자 구조 AI 테스트 결과(GPT-6.2 Astra) 공개 (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
 
 ## 변경 이력
 
@@ -1020,3 +1049,4 @@ OpenAI는 새로운 플래그십 모델인 GPT-6.3 Astra와 보안 테스트용 
 - 2026년 12월 10일 23:00 — OpenAI는 인권 옹호 지원, 폭력 예방을 위한 안전장치 강화, 자동차 산업과의 인공지능 협업, 그리고 AI 모델 사용에 따른 자원(물, 전력) 소모량 측정 연구 등 다양한 분야의 최신 소식을 발표했습니다. (출처: openai-cf030aa2cfc262793e89, openai-9aaa3714ce73d7126d38, openai-8e6b1c07d0ac437b5810, openai-d07834eb3d561c9210d3)
 - 2026년 12월 11일 00:00 — OpenAI는 샌프란시스코 주택 건설 지원을 위한 기부 및 대출 투자를 발표하였고, 호주 사용자 개인정보 보호 관련 안내를 업데이트했으며, Ligo Biosciences와 함께 AI 기반 분자 구조 재구성 벤치마크인 CryoAnalysisBench를 공개했습니다. (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
 - 2026년 12월 12일 04:00 — OpenAI는 고난도 작업을 위한 플래그십 모델인 GPT-6.3 Astra를 공개하였으며, Mozilla가 GPT-6 Cyber를 이용해 Firefox 브라우저의 보안 버그 146개를 발견한 고객 사례를 발표했습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
+- 2026년 12월 16일 03:00 — OpenAI의 최신 뉴스 및 기술 적용 사례로, 초지능 AI 시대의 판단력 분석, GPT-6 Cyber를 이용한 보안 취약점 진단, GPT-6.1 Sol 및 Codex SDK 기반의 기업 코드 리뷰 자동화, 2027년 기업용 에이전트 도입 전망, NORAD와의 홀리데이 이벤트 협업 내용이 새롭게 보도되었습니다. (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
