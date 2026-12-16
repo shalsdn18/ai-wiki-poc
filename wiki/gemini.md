@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google은 Google Flow 및 Gemini 앱을 위한 새로운 에이전트 기능, Gemini 4를 활용한 과학 연구 가속화, 그리고 Gemini Live의 대규모 업그레이드 등 인공지능 제품 및 모델 연구와 관련된 최신 업데이트를 발표했습니다.",
+  "current_state": "구글은 프론티어 결정 모델인 Gemini Decision 2를 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -354,16 +354,26 @@
         "gemini-85466cb5fb9f1a028b48"
       ],
       "summary": "제공된 소스에 따르면 Google은 Google Flow 크리에이티브 에이전트, Gemini 4 과학 연구 활용, AI in Science 데이터, 새로운 Gemini 에이전트, Gemini Live 대규모 업그레이드에 관한 공식 블로그 소식을 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-15T21:00:00+00:00",
+      "source_ids": [
+        "gemini-c876e3b0ceac1fe4b518"
+      ],
+      "summary": "구글은 Gemini Decision 2라는 새로운 프론티어 결정 모델을 발표했습니다."
     }
   ],
   "key_facts": [
-    "Google Flow에서 더 유용한 크리에이티브 에이전트가 공개되었습니다.",
-    "Gemini 4가 과학자들이 연구를 가속화하는 데 도움을 주고 있습니다.",
-    "과학자들이 실제로 AI를 어떻게 사용하는지에 대한 새로운 데이터와 인사이트가 공개되었습니다.",
-    "한 발 앞서 나가도록 설계된 새로운 Gemini 에이전트가 발표되었습니다.",
-    "Gemini Live에 역대 최대 규모의 업그레이드가 적용되었습니다."
+    "새로운 프론티어 결정 모델인 Gemini Decision 2가 공개되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-15T21:00:00+00:00",
+      "source_ids": [
+        "gemini-c876e3b0ceac1fe4b518"
+      ],
+      "summary": "Gemini Decision 2 모델 관련 정보가 공식 블로그에 게시되었습니다."
+    },
     {
       "published_at": "2026-12-15T18:00:00+00:00",
       "source_ids": [
@@ -407,13 +417,6 @@
         "gemini-85466cb5fb9f1a028b48"
       ],
       "summary": "AI in Science 관련 초기 인사이트 데이터가 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-11T17:00:00+00:00",
-      "source_ids": [
-        "gemini-81712396f7219f4ef0e2"
-      ],
-      "summary": "Nano Banana 2026년 트렌드 관련 다양한 렌더링 스타일 사례 추가"
     }
   ],
   "seen_hashes": [
@@ -438,6 +441,7 @@
     "232ac1ecf683baf142febc1f331fb5ee1760f425f41e8c832357a01a5acbf6f2",
     "25a006db28eb2cb6b57ad593e2de393aff31ddddde30c531cd65191f0a3eb10c",
     "262548d61629550daa97fd66c73dcecabbc60ee7fa5f57132376362a53af6240",
+    "29492e345aec0e851b6b0dd6d8726acdae915b252096ef74c7dc2748c0bc6d5c",
     "319df7fecd10f82839948a83de55440289ded38a0c05115f792220c51f439f74",
     "3231323776aecfbc84f3adff30bec78c75b9e9d2bea4081773b2f1355434c382",
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
@@ -514,23 +518,19 @@
 
 ## 현재 상태
 
-Google은 Google Flow 및 Gemini 앱을 위한 새로운 에이전트 기능, Gemini 4를 활용한 과학 연구 가속화, 그리고 Gemini Live의 대규모 업그레이드 등 인공지능 제품 및 모델 연구와 관련된 최신 업데이트를 발표했습니다.
+구글은 프론티어 결정 모델인 Gemini Decision 2를 발표했습니다.
 
 ## 핵심 정보
 
-- Google Flow에서 더 유용한 크리에이티브 에이전트가 공개되었습니다.
-- Gemini 4가 과학자들이 연구를 가속화하는 데 도움을 주고 있습니다.
-- 과학자들이 실제로 AI를 어떻게 사용하는지에 대한 새로운 데이터와 인사이트가 공개되었습니다.
-- 한 발 앞서 나가도록 설계된 새로운 Gemini 에이전트가 발표되었습니다.
-- Gemini Live에 역대 최대 규모의 업그레이드가 적용되었습니다.
+- 새로운 프론티어 결정 모델인 Gemini Decision 2가 공개되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 16일 06:00 — Gemini Decision 2 모델 관련 정보가 공식 블로그에 게시되었습니다. (출처: gemini-c876e3b0ceac1fe4b518)
 - 2026년 12월 16일 03:00 — 새로운 Gemini 에이전트 및 Gemini Live의 주요 업그레이드 내용이 발표되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 - 2026년 12월 16일 03:00 — Google Flow의 크리에이티브 에이전트 관련 출시 영상 및 프리뷰가 공개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 - 2026년 12월 16일 03:00 — Gemini 4를 활용한 과학 연구 가속화 사례가 소개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 - 2026년 12월 16일 03:00 — AI in Science 관련 초기 인사이트 데이터가 공개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
-- 2026년 12월 12일 02:00 — Nano Banana 2026년 트렌드 관련 다양한 렌더링 스타일 사례 추가 (출처: gemini-81712396f7219f4ef0e2)
 
 ## 변경 이력
 
@@ -578,3 +578,4 @@ Google은 Google Flow 및 Gemini 앱을 위한 새로운 에이전트 기능, Ge
 - 2026년 12월 11일 03:00 — Chrome의 Gemini 스킬 업데이트, 70개 이상의 Gemini 연결 앱 출시, 그리고 Gemini Transcribe 1 시리즈의 도입 소식을 다루고 있습니다. (출처: gemini-cdb1d2b9de8d9be153c4, gemini-c003f20a5c0256ef1f9d, gemini-3ac70b86c0c6f1084b9f)
 - 2026년 12월 12일 02:00 — Nano Banana의 2026년 주요 트렌드 및 다양한 예술적 스타일 렌더링 사례가 새롭게 확인되었습니다. (출처: gemini-81712396f7219f4ef0e2)
 - 2026년 12월 16일 03:00 — 제공된 소스에 따르면 Google은 Google Flow 크리에이티브 에이전트, Gemini 4 과학 연구 활용, AI in Science 데이터, 새로운 Gemini 에이전트, Gemini Live 대규모 업그레이드에 관한 공식 블로그 소식을 발표했습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
+- 2026년 12월 16일 06:00 — 구글은 Gemini Decision 2라는 새로운 프론티어 결정 모델을 발표했습니다. (출처: gemini-c876e3b0ceac1fe4b518)

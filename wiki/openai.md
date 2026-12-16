@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 초지능 AI 시대의 인간 판단력의 역할, GPT-6 Cyber를 활용한 NGINX 취약점 분석, GPT-6.1 Sol과 Codex SDK 기반 Meesho의 코드 리뷰 자동화, 2026년 기업용 AI 사용량 급증 및 에이전트 확산, NORAD와의 홀리데이 워크샵 협업 등 다양한 분야에서 새로운 소식을 발표했습니다.",
+  "current_state": "도이치 텔레콤(Deutsche Telekom)은 OpenAI 모델과 Codex를 활용하여 전화 통화 중 실시간 AI 번역 기능을 구축하고 있으며, 이를 통해 언어 장벽을 허물고 혁신을 가속화하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -657,16 +657,27 @@
         "openai-974ad9b2839a5e5f6e74"
       ],
       "summary": "OpenAI의 최신 뉴스 및 기술 적용 사례로, 초지능 AI 시대의 판단력 분석, GPT-6 Cyber를 이용한 보안 취약점 진단, GPT-6.1 Sol 및 Codex SDK 기반의 기업 코드 리뷰 자동화, 2027년 기업용 에이전트 도입 전망, NORAD와의 홀리데이 이벤트 협업 내용이 새롭게 보도되었습니다."
+    },
+    {
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source_ids": [
+        "openai-b9e09e746230010f2793"
+      ],
+      "summary": "도이치 텔레콤이 OpenAI 모델과 Codex를 도입하여 전화 통화용 실시간 AI 번역 시스템을 구축한 초기 사례가 확인되었습니다."
     }
   ],
   "key_facts": [
-    "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI 시대에도 조언 비용 문제로 인해 인간의 판단력이 개입할 여지가 남는다고 분석함",
-    "OpenAI는 GPT-6 Cyber와 동적 위이드 머신 프로그래밍을 사용하여 NGINX HTTP/2 취약점을 평가함",
-    "Meesho는 GPT-6.1 Sol과 Codex SDK를 활용하여 저위험 풀 리퀘스트를 자동으로 처리하는 코드 리뷰 시스템을 구축함",
-    "2026년 기업용 AI 사용량은 두 배 이상 증가했으며, 2027년 에이전트 기업 시대를 대비하기 위한 동향이 강조됨",
-    "OpenAI와 NORAD는 'NORAD Tracks Santa'의 홀리데이 워크샵을 통해 엘프 꾸미기, 장난감 디자인, 홀리데이 스토리 재구성 등 세 가지 활동을 공개함"
+    "도이치 텔레콤은 OpenAI 모델과 Codex를 사용합니다.",
+    "전화 통화에 실시간 AI 번역 기능을 통합하여 언어 장벽을 해소합니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source_ids": [
+        "openai-b9e09e746230010f2793"
+      ],
+      "summary": "도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다."
+    },
     {
       "published_at": "2026-12-15T18:00:00+00:00",
       "source_ids": [
@@ -710,14 +721,6 @@
         "openai-974ad9b2839a5e5f6e74"
       ],
       "summary": "2027년 에이전트 기업 전환을 위한 2026년 기업용 AI 사용량 급증 트렌드 발표"
-    },
-    {
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "source_ids": [
-        "openai-c530ccf1893932c2fbed",
-        "openai-e81222d1930030d56abf"
-      ],
-      "summary": "최고난도 업무를 처리하기 위한 새로운 플래그십 모델 GPT-6.3 Astra가 도입되었습니다."
     }
   ],
   "seen_hashes": [
@@ -867,6 +870,7 @@
     "a3dbe93d4c009e4fd4cecf323a430748eda26451f411473d6074a4877bf26dba",
     "a42228caaad189441381fde895f360b0c95de403d0b41a47a65dec38ef4a855c",
     "a463b53d11803f081d3a0e26f8e308cafac8fe27d6160726c8c4f778ffbf7ab0",
+    "a6bb58cfba32ac945c469bc8e782ea2c6f526ea54bf714a5f12e91ebef204f60",
     "a714a8c6db9ff916dc060b2d218b6e1e3ca55479c6a675cc47a521d88acf9511",
     "a83d932617d56710902509a0160e38dfe7e74c1baf3b295a61a05da82b45d9ae",
     "a97cca53921476f73e640640ab87553ab40ee9ce86605d72180d35abadd44838",
@@ -959,23 +963,20 @@
 
 ## 현재 상태
 
-OpenAI는 초지능 AI 시대의 인간 판단력의 역할, GPT-6 Cyber를 활용한 NGINX 취약점 분석, GPT-6.1 Sol과 Codex SDK 기반 Meesho의 코드 리뷰 자동화, 2026년 기업용 AI 사용량 급증 및 에이전트 확산, NORAD와의 홀리데이 워크샵 협업 등 다양한 분야에서 새로운 소식을 발표했습니다.
+도이치 텔레콤(Deutsche Telekom)은 OpenAI 모델과 Codex를 활용하여 전화 통화 중 실시간 AI 번역 기능을 구축하고 있으며, 이를 통해 언어 장벽을 허물고 혁신을 가속화하고 있습니다.
 
 ## 핵심 정보
 
-- Hemanth Asirvatham과 Elliott Mokski는 초지능 AI 시대에도 조언 비용 문제로 인해 인간의 판단력이 개입할 여지가 남는다고 분석함
-- OpenAI는 GPT-6 Cyber와 동적 위이드 머신 프로그래밍을 사용하여 NGINX HTTP/2 취약점을 평가함
-- Meesho는 GPT-6.1 Sol과 Codex SDK를 활용하여 저위험 풀 리퀘스트를 자동으로 처리하는 코드 리뷰 시스템을 구축함
-- 2026년 기업용 AI 사용량은 두 배 이상 증가했으며, 2027년 에이전트 기업 시대를 대비하기 위한 동향이 강조됨
-- OpenAI와 NORAD는 'NORAD Tracks Santa'의 홀리데이 워크샵을 통해 엘프 꾸미기, 장난감 디자인, 홀리데이 스토리 재구성 등 세 가지 활동을 공개함
+- 도이치 텔레콤은 OpenAI 모델과 Codex를 사용합니다.
+- 전화 통화에 실시간 AI 번역 기능을 통합하여 언어 장벽을 해소합니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 16일 09:00 — 도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다. (출처: openai-b9e09e746230010f2793)
 - 2026년 12월 16일 03:00 — NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 03:00 — GPT-6.1 Sol 및 Codex SDK를 도입한 Meesho의 코드 리뷰 자동화 시스템 소개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 03:00 — GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 03:00 — 2027년 에이전트 기업 전환을 위한 2026년 기업용 AI 사용량 급증 트렌드 발표 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
-- 2026년 12월 12일 04:00 — 최고난도 업무를 처리하기 위한 새로운 플래그십 모델 GPT-6.3 Astra가 도입되었습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
 
 ## 변경 이력
 
@@ -1050,3 +1051,4 @@ OpenAI는 초지능 AI 시대의 인간 판단력의 역할, GPT-6 Cyber를 활�
 - 2026년 12월 11일 00:00 — OpenAI는 샌프란시스코 주택 건설 지원을 위한 기부 및 대출 투자를 발표하였고, 호주 사용자 개인정보 보호 관련 안내를 업데이트했으며, Ligo Biosciences와 함께 AI 기반 분자 구조 재구성 벤치마크인 CryoAnalysisBench를 공개했습니다. (출처: openai-41662e5aecd5b067d63c, openai-262bf506e3e1dae9622e, openai-4009cd96dd7293702503)
 - 2026년 12월 12일 04:00 — OpenAI는 고난도 작업을 위한 플래그십 모델인 GPT-6.3 Astra를 공개하였으며, Mozilla가 GPT-6 Cyber를 이용해 Firefox 브라우저의 보안 버그 146개를 발견한 고객 사례를 발표했습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
 - 2026년 12월 16일 03:00 — OpenAI의 최신 뉴스 및 기술 적용 사례로, 초지능 AI 시대의 판단력 분석, GPT-6 Cyber를 이용한 보안 취약점 진단, GPT-6.1 Sol 및 Codex SDK 기반의 기업 코드 리뷰 자동화, 2027년 기업용 에이전트 도입 전망, NORAD와의 홀리데이 이벤트 협업 내용이 새롭게 보도되었습니다. (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
+- 2026년 12월 16일 09:00 — 도이치 텔레콤이 OpenAI 모델과 Codex를 도입하여 전화 통화용 실시간 AI 번역 시스템을 구축한 초기 사례가 확인되었습니다. (출처: openai-b9e09e746230010f2793)
