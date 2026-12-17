@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "구글은 프론티어 결정 모델인 Gemini Decision 2를 발표했습니다.",
+  "current_state": "구글은 Gemini Live 1, Gemini Live Duplex 1, 그리고 Gemini Titanium을 발표하며 자연스러운 대화와 사이버 방어 분야의 프런티어를 확장하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -361,12 +361,37 @@
         "gemini-c876e3b0ceac1fe4b518"
       ],
       "summary": "구글은 Gemini Decision 2라는 새로운 프론티어 결정 모델을 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-16T20:00:00+00:00",
+      "source_ids": [
+        "gemini-aca19848d698d837b3fd",
+        "gemini-624afa75f327c5f9ad8d"
+      ],
+      "summary": "새로운 출처를 통해 Gemini Live 1, Gemini Live Duplex 1, Gemini Titanium의 발표 사실이 확인되었습니다."
     }
   ],
   "key_facts": [
-    "새로운 프론티어 결정 모델인 Gemini Decision 2가 공개되었습니다."
+    "Gemini Live 1 및 Gemini Live Duplex 1은 자연스러운 대화 기능을 확장하기 위해 공개되었습니다.",
+    "Gemini Titanium은 프런티어 사이버 방어를 발전시키기 위해 발표되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-16T20:00:00+00:00",
+      "source_ids": [
+        "gemini-aca19848d698d837b3fd",
+        "gemini-624afa75f327c5f9ad8d"
+      ],
+      "summary": "Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다."
+    },
+    {
+      "published_at": "2026-12-16T20:00:00+00:00",
+      "source_ids": [
+        "gemini-aca19848d698d837b3fd",
+        "gemini-624afa75f327c5f9ad8d"
+      ],
+      "summary": "Gemini Live 1 및 Gemini Live Duplex 1 모델 관련 발표 내용이 추가되었습니다."
+    },
     {
       "published_at": "2026-12-15T21:00:00+00:00",
       "source_ids": [
@@ -395,28 +420,6 @@
         "gemini-85466cb5fb9f1a028b48"
       ],
       "summary": "Google Flow의 크리에이티브 에이전트 관련 출시 영상 및 프리뷰가 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source_ids": [
-        "gemini-a1bd67d3452098ef5127",
-        "gemini-a97f5886210b87424268",
-        "gemini-8ab900543df3dcc01ff4",
-        "gemini-016b890a6914cff8a663",
-        "gemini-85466cb5fb9f1a028b48"
-      ],
-      "summary": "Gemini 4를 활용한 과학 연구 가속화 사례가 소개되었습니다."
-    },
-    {
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source_ids": [
-        "gemini-a1bd67d3452098ef5127",
-        "gemini-a97f5886210b87424268",
-        "gemini-8ab900543df3dcc01ff4",
-        "gemini-016b890a6914cff8a663",
-        "gemini-85466cb5fb9f1a028b48"
-      ],
-      "summary": "AI in Science 관련 초기 인사이트 데이터가 공개되었습니다."
     }
   ],
   "seen_hashes": [
@@ -491,7 +494,9 @@
     "ad88486afcb221923120c26f806fc05ecd66d7d6729a01ebb10639a9ed4306bb",
     "af6aa4ad3655e3844d5e397396360c6047b28e482bfc038c8f9a1a3ad74f8dad",
     "affb0925a6e2194db1129c0b6bbf064599b32895b1cce6714d6c63bdb91f90ad",
+    "b68575a62c7986f8890de70ecf603ef318e0744c9f0272af2c1cc9941df331c7",
     "ba6f26db19865b3a449b977db08cf8071c2d05dae3a721bfa08148089ff71882",
+    "baa0fe1518c3529d81c19c4492761cc4abdac1a7243f718ee7cd0436f528a77d",
     "c9e7118463e0ff2f986200a7f648f354a2e9d5d6108b67d2d597f6406e9d8403",
     "ca7f7a21be8dbacfbb1a08b4866f40a3c13556b824073f2a2a88ead457549834",
     "d02b808db647b483bc4116f28e05fa3c286f047a06c8d055c7a41d76df13b185",
@@ -518,19 +523,20 @@
 
 ## 현재 상태
 
-구글은 프론티어 결정 모델인 Gemini Decision 2를 발표했습니다.
+구글은 Gemini Live 1, Gemini Live Duplex 1, 그리고 Gemini Titanium을 발표하며 자연스러운 대화와 사이버 방어 분야의 프런티어를 확장하고 있습니다.
 
 ## 핵심 정보
 
-- 새로운 프론티어 결정 모델인 Gemini Decision 2가 공개되었습니다.
+- Gemini Live 1 및 Gemini Live Duplex 1은 자연스러운 대화 기능을 확장하기 위해 공개되었습니다.
+- Gemini Titanium은 프런티어 사이버 방어를 발전시키기 위해 발표되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 17일 05:00 — Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
+- 2026년 12월 17일 05:00 — Gemini Live 1 및 Gemini Live Duplex 1 모델 관련 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
 - 2026년 12월 16일 06:00 — Gemini Decision 2 모델 관련 정보가 공식 블로그에 게시되었습니다. (출처: gemini-c876e3b0ceac1fe4b518)
 - 2026년 12월 16일 03:00 — 새로운 Gemini 에이전트 및 Gemini Live의 주요 업그레이드 내용이 발표되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 - 2026년 12월 16일 03:00 — Google Flow의 크리에이티브 에이전트 관련 출시 영상 및 프리뷰가 공개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
-- 2026년 12월 16일 03:00 — Gemini 4를 활용한 과학 연구 가속화 사례가 소개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
-- 2026년 12월 16일 03:00 — AI in Science 관련 초기 인사이트 데이터가 공개되었습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 
 ## 변경 이력
 
@@ -579,3 +585,4 @@
 - 2026년 12월 12일 02:00 — Nano Banana의 2026년 주요 트렌드 및 다양한 예술적 스타일 렌더링 사례가 새롭게 확인되었습니다. (출처: gemini-81712396f7219f4ef0e2)
 - 2026년 12월 16일 03:00 — 제공된 소스에 따르면 Google은 Google Flow 크리에이티브 에이전트, Gemini 4 과학 연구 활용, AI in Science 데이터, 새로운 Gemini 에이전트, Gemini Live 대규모 업그레이드에 관한 공식 블로그 소식을 발표했습니다. (출처: gemini-a1bd67d3452098ef5127, gemini-a97f5886210b87424268, gemini-8ab900543df3dcc01ff4, gemini-016b890a6914cff8a663, gemini-85466cb5fb9f1a028b48)
 - 2026년 12월 16일 06:00 — 구글은 Gemini Decision 2라는 새로운 프론티어 결정 모델을 발표했습니다. (출처: gemini-c876e3b0ceac1fe4b518)
+- 2026년 12월 17일 05:00 — 새로운 출처를 통해 Gemini Live 1, Gemini Live Duplex 1, Gemini Titanium의 발표 사실이 확인되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)

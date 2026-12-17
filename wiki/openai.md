@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "도이치 텔레콤(Deutsche Telekom)은 OpenAI 모델과 Codex를 활용하여 전화 통화 중 실시간 AI 번역 기능을 구축하고 있으며, 이를 통해 언어 장벽을 허물고 혁신을 가속화하고 있습니다.",
+  "current_state": "Brex는 보안 검토 속도를 높이기 위해 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -664,11 +664,18 @@
         "openai-b9e09e746230010f2793"
       ],
       "summary": "도이치 텔레콤이 OpenAI 모델과 Codex를 도입하여 전화 통화용 실시간 AI 번역 시스템을 구축한 초기 사례가 확인되었습니다."
+    },
+    {
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source_ids": [
+        "openai-620dd4cd8a62a45fc010"
+      ],
+      "summary": "Brex는 보안 검토 속도를 향상시키기 위해 Daybreak를 애플리케이션 보안 테스트에 활용하고 있으며, 초기 검토를 통한 엔지니어들의 학습 내용을 공유했습니다."
     }
   ],
   "key_facts": [
-    "도이치 텔레콤은 OpenAI 모델과 Codex를 사용합니다.",
-    "전화 통화에 실시간 AI 번역 기능을 통합하여 언어 장벽을 해소합니다."
+    "Brex가 애플리케이션 보안에서 Daybreak를 테스트 중입니다.",
+    "Trust 책임자가 초기 검토 과정에서 엔지니어들이 경고 우선순위 지정을 통해 배운 점을 공유했습니다."
   ],
   "recent_changes": [
     {
@@ -677,6 +684,13 @@
         "openai-b9e09e746230010f2793"
       ],
       "summary": "도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다."
+    },
+    {
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "source_ids": [
+        "openai-620dd4cd8a62a45fc010"
+      ],
+      "summary": "Brex가 Daybreak를 도입하여 보안 검토 프로세스를 테스트하기 시작했습니다."
     },
     {
       "published_at": "2026-12-15T18:00:00+00:00",
@@ -710,17 +724,6 @@
         "openai-974ad9b2839a5e5f6e74"
       ],
       "summary": "GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개"
-    },
-    {
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source_ids": [
-        "openai-4e15380ee7ce05b52ce0",
-        "openai-e86aae62215a24bc76a7",
-        "openai-4e8d7ac29fe69b03c9dc",
-        "openai-297804c941d40c1c012f",
-        "openai-974ad9b2839a5e5f6e74"
-      ],
-      "summary": "2027년 에이전트 기업 전환을 위한 2026년 기업용 AI 사용량 급증 트렌드 발표"
     }
   ],
   "seen_hashes": [
@@ -828,6 +831,7 @@
     "6fecaaaca8e738a8ed2d8d77a41f6bf829286fd08002436adef8c793fd4d06c3",
     "718457804a7ea8e07b19509c42395fb9236e8320683a78004d319f11275d7df5",
     "72b868f81e9a91a0793acbfb1c60d0075f3b9936129837cb6b6414b4ea3554ac",
+    "74c2bc7a8dd9479c811411edc44f4a9e6a305c1c887dea023278e3a3b30d1ad1",
     "7531a0ac830f04650e3208e3e43f3ea6504bca2e85383ce9ce924d84f53f61e4",
     "792ad46774cb8b2bca6a0792f965672c9220429163e6cdfd36ab1b2270655765",
     "7a3b160516d339624806bb902f8da225cabf550e6a464a5e11f3db58fad4fc7d",
@@ -963,20 +967,20 @@
 
 ## 현재 상태
 
-도이치 텔레콤(Deutsche Telekom)은 OpenAI 모델과 Codex를 활용하여 전화 통화 중 실시간 AI 번역 기능을 구축하고 있으며, 이를 통해 언어 장벽을 허물고 혁신을 가속화하고 있습니다.
+Brex는 보안 검토 속도를 높이기 위해 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다.
 
 ## 핵심 정보
 
-- 도이치 텔레콤은 OpenAI 모델과 Codex를 사용합니다.
-- 전화 통화에 실시간 AI 번역 기능을 통합하여 언어 장벽을 해소합니다.
+- Brex가 애플리케이션 보안에서 Daybreak를 테스트 중입니다.
+- Trust 책임자가 초기 검토 과정에서 엔지니어들이 경고 우선순위 지정을 통해 배운 점을 공유했습니다.
 
 ## 최근 변경 사항
 
 - 2026년 12월 16일 09:00 — 도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다. (출처: openai-b9e09e746230010f2793)
+- 2026년 12월 16일 09:00 — Brex가 Daybreak를 도입하여 보안 검토 프로세스를 테스트하기 시작했습니다. (출처: openai-620dd4cd8a62a45fc010)
 - 2026년 12월 16일 03:00 — NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 03:00 — GPT-6.1 Sol 및 Codex SDK를 도입한 Meesho의 코드 리뷰 자동화 시스템 소개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 03:00 — GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
-- 2026년 12월 16일 03:00 — 2027년 에이전트 기업 전환을 위한 2026년 기업용 AI 사용량 급증 트렌드 발표 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 
 ## 변경 이력
 
@@ -1052,3 +1056,4 @@
 - 2026년 12월 12일 04:00 — OpenAI는 고난도 작업을 위한 플래그십 모델인 GPT-6.3 Astra를 공개하였으며, Mozilla가 GPT-6 Cyber를 이용해 Firefox 브라우저의 보안 버그 146개를 발견한 고객 사례를 발표했습니다. (출처: openai-c530ccf1893932c2fbed, openai-e81222d1930030d56abf)
 - 2026년 12월 16일 03:00 — OpenAI의 최신 뉴스 및 기술 적용 사례로, 초지능 AI 시대의 판단력 분석, GPT-6 Cyber를 이용한 보안 취약점 진단, GPT-6.1 Sol 및 Codex SDK 기반의 기업 코드 리뷰 자동화, 2027년 기업용 에이전트 도입 전망, NORAD와의 홀리데이 이벤트 협업 내용이 새롭게 보도되었습니다. (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 09:00 — 도이치 텔레콤이 OpenAI 모델과 Codex를 도입하여 전화 통화용 실시간 AI 번역 시스템을 구축한 초기 사례가 확인되었습니다. (출처: openai-b9e09e746230010f2793)
+- 2026년 12월 16일 09:00 — Brex는 보안 검토 속도를 향상시키기 위해 Daybreak를 애플리케이션 보안 테스트에 활용하고 있으며, 초기 검토를 통한 엔지니어들의 학습 내용을 공유했습니다. (출처: openai-620dd4cd8a62a45fc010)
