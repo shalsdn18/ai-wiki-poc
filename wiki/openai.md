@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Brex는 보안 검토 속도를 높이기 위해 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다.",
+  "current_state": "OpenAI는 2026년 글로벌 선거에서 ChatGPT가 유권자에게 신뢰할 수 있는 정보를 제공한 사례를 검토하는 보고서를 발표하였으며, PerfectTed가 ChatGPT, Codex, OpenAI API를 활용하여 글로벌 말차 브랜드를 확장하고 있는 고객 사례를 공개했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -671,13 +671,37 @@
         "openai-620dd4cd8a62a45fc010"
       ],
       "summary": "Brex는 보안 검토 속도를 향상시키기 위해 Daybreak를 애플리케이션 보안 테스트에 활용하고 있으며, 초기 검토를 통한 엔지니어들의 학습 내용을 공유했습니다."
+    },
+    {
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "source_ids": [
+        "openai-87588e29dd0215bb9508",
+        "openai-a9e79e8ade0e86345d99"
+      ],
+      "summary": "OpenAI의 2026년 글로벌 선거 보고서 및 PerfectTed의 AI 활용 성공 사례가 새로 발표되었습니다."
     }
   ],
   "key_facts": [
-    "Brex가 애플리케이션 보안에서 Daybreak를 테스트 중입니다.",
-    "Trust 책임자가 초기 검토 과정에서 엔지니어들이 경고 우선순위 지정을 통해 배운 점을 공유했습니다."
+    "OpenAI는 2026년 선거 기간 동안 유권자가 신뢰할 수 있는 정보를 찾도록 돕고 AI 오남용 방지 및 선거 시스템 보호를 위한 노력을 다룬 보고서를 발표했습니다.",
+    "PerfectTed는 ChatGPT, Codex, OpenAI API를 사용하여 창의성을 높이고 워크플로우를 자동화하며 팀의 역량을 강화하고 있습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "source_ids": [
+        "openai-87588e29dd0215bb9508",
+        "openai-a9e79e8ade0e86345d99"
+      ],
+      "summary": "PerfectTed의 OpenAI 기술 활용 고객 사례(고객 스토리)가 등록되었습니다."
+    },
+    {
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "source_ids": [
+        "openai-87588e29dd0215bb9508",
+        "openai-a9e79e8ade0e86345d99"
+      ],
+      "summary": "Global post-election report가 공개되어 2026년 선거 관련 ChatGPT의 역할과 AI 오남용 억제 노력을 조명했습니다."
+    },
     {
       "published_at": "2026-12-16T00:00:00+00:00",
       "source_ids": [
@@ -702,28 +726,6 @@
         "openai-974ad9b2839a5e5f6e74"
       ],
       "summary": "NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개"
-    },
-    {
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source_ids": [
-        "openai-4e15380ee7ce05b52ce0",
-        "openai-e86aae62215a24bc76a7",
-        "openai-4e8d7ac29fe69b03c9dc",
-        "openai-297804c941d40c1c012f",
-        "openai-974ad9b2839a5e5f6e74"
-      ],
-      "summary": "GPT-6.1 Sol 및 Codex SDK를 도입한 Meesho의 코드 리뷰 자동화 시스템 소개"
-    },
-    {
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "source_ids": [
-        "openai-4e15380ee7ce05b52ce0",
-        "openai-e86aae62215a24bc76a7",
-        "openai-4e8d7ac29fe69b03c9dc",
-        "openai-297804c941d40c1c012f",
-        "openai-974ad9b2839a5e5f6e74"
-      ],
-      "summary": "GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개"
     }
   ],
   "seen_hashes": [
@@ -905,6 +907,7 @@
     "c0ebde0b8212cd6c3a08ae2b1f32fe40fe103060ccb4723243c8556057a32f38",
     "c1d7114bbfc38d3b425085fc94225bb06c09977e14f6054efca349182b339596",
     "c2173aac4050b98deb200ce550d4b6e6f7df3d1324808ef18be2f837e3be172f",
+    "c22651d3a349ab331fb0aad6a34474bb31cfe8c1c3913570195773d69b1d24ad",
     "c597f9098b7c0c0a6f51a3f3baa6bbe46a9766ebbfe2882e5281f0e9869dd7b3",
     "c62866b6ca33ad1f50f672b6efc0266594322d18b959e57385dcb4e6927e07b2",
     "c82f03807c9825282eec9b6c374a1cf718613b3364c36cc8110737a60288e598",
@@ -926,6 +929,7 @@
     "d756c85c743d57a36f01fba2eeff040c17ecdc657c5f3b4a5e25073b54ef5d3a",
     "d7f8032b38e26b89c89a0233416b59860aa6c83f5a6dbb7897fd191fbb5d4386",
     "db7a12eeab5c164d8191e9b6c05bce034e18ddf4c5b72b9ef013ee717be76787",
+    "dc3acb3e716258e74c3b583ee2b9851b7b492f37b66fbf2e1afc8977e4735156",
     "dc6f9c179d0b0edc3a1c1ee927123c991de436c011adc9dc3d851f09cba4382a",
     "dd03698cbb05c4a6d464f06061557b347e750b0c9c783cfb4d30ca95e0479aad",
     "de14aa574644e862895a7973a2a88dae79c383d09dbae8e1c1070e991ee59f84",
@@ -967,20 +971,20 @@
 
 ## 현재 상태
 
-Brex는 보안 검토 속도를 높이기 위해 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다.
+OpenAI는 2026년 글로벌 선거에서 ChatGPT가 유권자에게 신뢰할 수 있는 정보를 제공한 사례를 검토하는 보고서를 발표하였으며, PerfectTed가 ChatGPT, Codex, OpenAI API를 활용하여 글로벌 말차 브랜드를 확장하고 있는 고객 사례를 공개했습니다.
 
 ## 핵심 정보
 
-- Brex가 애플리케이션 보안에서 Daybreak를 테스트 중입니다.
-- Trust 책임자가 초기 검토 과정에서 엔지니어들이 경고 우선순위 지정을 통해 배운 점을 공유했습니다.
+- OpenAI는 2026년 선거 기간 동안 유권자가 신뢰할 수 있는 정보를 찾도록 돕고 AI 오남용 방지 및 선거 시스템 보호를 위한 노력을 다룬 보고서를 발표했습니다.
+- PerfectTed는 ChatGPT, Codex, OpenAI API를 사용하여 창의성을 높이고 워크플로우를 자동화하며 팀의 역량을 강화하고 있습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 18일 02:00 — PerfectTed의 OpenAI 기술 활용 고객 사례(고객 스토리)가 등록되었습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
+- 2026년 12월 18일 02:00 — Global post-election report가 공개되어 2026년 선거 관련 ChatGPT의 역할과 AI 오남용 억제 노력을 조명했습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
 - 2026년 12월 16일 09:00 — 도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다. (출처: openai-b9e09e746230010f2793)
 - 2026년 12월 16일 09:00 — Brex가 Daybreak를 도입하여 보안 검토 프로세스를 테스트하기 시작했습니다. (출처: openai-620dd4cd8a62a45fc010)
 - 2026년 12월 16일 03:00 — NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
-- 2026년 12월 16일 03:00 — GPT-6.1 Sol 및 Codex SDK를 도입한 Meesho의 코드 리뷰 자동화 시스템 소개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
-- 2026년 12월 16일 03:00 — GPT-6 Cyber를 활용한 NGINX HTTP/2 취약점 평가 사례 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 
 ## 변경 이력
 
@@ -1057,3 +1061,4 @@ Brex는 보안 검토 속도를 높이기 위해 애플리케이션 보안 분�
 - 2026년 12월 16일 03:00 — OpenAI의 최신 뉴스 및 기술 적용 사례로, 초지능 AI 시대의 판단력 분석, GPT-6 Cyber를 이용한 보안 취약점 진단, GPT-6.1 Sol 및 Codex SDK 기반의 기업 코드 리뷰 자동화, 2027년 기업용 에이전트 도입 전망, NORAD와의 홀리데이 이벤트 협업 내용이 새롭게 보도되었습니다. (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
 - 2026년 12월 16일 09:00 — 도이치 텔레콤이 OpenAI 모델과 Codex를 도입하여 전화 통화용 실시간 AI 번역 시스템을 구축한 초기 사례가 확인되었습니다. (출처: openai-b9e09e746230010f2793)
 - 2026년 12월 16일 09:00 — Brex는 보안 검토 속도를 향상시키기 위해 Daybreak를 애플리케이션 보안 테스트에 활용하고 있으며, 초기 검토를 통한 엔지니어들의 학습 내용을 공유했습니다. (출처: openai-620dd4cd8a62a45fc010)
+- 2026년 12월 18일 02:00 — OpenAI의 2026년 글로벌 선거 보고서 및 PerfectTed의 AI 활용 성공 사례가 새로 발표되었습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
