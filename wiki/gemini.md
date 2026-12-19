@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "제공된 소스에 따르면 과학자들이 AI 생성 아이디어를 검증할 수 있도록 돕는 새로운 펀드가 조성되었으며, 2026년 한 해 동안 예술가들이 크리에이티브 도구에 관해 시사한 교훈들이 조명되었습니다.",
+  "current_state": "Google에서 Gemini Helium 모델을 새롭게 발표하였습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -377,13 +377,26 @@
         "gemini-9c77a1b5e0b6291529fc"
       ],
       "summary": "제공된 새로운 소스들을 바탕으로 과학자 지원 AI 펀드 신설 및 2026년 예술가들의 크리에이티브 도구 관련 교훈에 대한 내용을 요약했습니다."
+    },
+    {
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "source_ids": [
+        "gemini-bbc9f70e777a5d3f8d06"
+      ],
+      "summary": "Gemini Helium 모델의 출시와 관련된 발표 내용이 확인되었습니다."
     }
   ],
   "key_facts": [
-    "과학자들의 AI 생성 아이디어 검증을 지원하기 위한 새로운 펀드가 발표되었습니다.",
-    "2026년 예술가들을 통해 크리에이티브 도구에 대한 교훈을 얻는 내용이 다뤄졌습니다."
+    "Gemini Helium이라는 새로운 모델이 소개되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "source_ids": [
+        "gemini-bbc9f70e777a5d3f8d06"
+      ],
+      "summary": "Gemini Helium 모델이 공식 블로그를 통해 공개되었습니다."
+    },
     {
       "published_at": "2026-12-17T17:00:00+00:00",
       "source_ids": [
@@ -415,13 +428,6 @@
         "gemini-624afa75f327c5f9ad8d"
       ],
       "summary": "Gemini Live 1 및 Gemini Live Duplex 1 모델 관련 발표 내용이 추가되었습니다."
-    },
-    {
-      "published_at": "2026-12-15T21:00:00+00:00",
-      "source_ids": [
-        "gemini-c876e3b0ceac1fe4b518"
-      ],
-      "summary": "Gemini Decision 2 모델 관련 정보가 공식 블로그에 게시되었습니다."
     }
   ],
   "seen_hashes": [
@@ -450,6 +456,7 @@
     "319df7fecd10f82839948a83de55440289ded38a0c05115f792220c51f439f74",
     "3231323776aecfbc84f3adff30bec78c75b9e9d2bea4081773b2f1355434c382",
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
+    "3987c39df895bb12e9b2b634e1215ab0294f61f3383aefb7b3866672e45b4bd3",
     "3ca64d30500d27df451e972bc2daaa9b2b3d56866fba16b33082c8f171585c6b",
     "3d93dab456ecb9c85f4de042ff22008afa1af046501d9905276a95eec267c5cd",
     "422c63f034135c8a107c513429e180eb7f7c37df4e688a4ad7576ba862d1b166",
@@ -527,20 +534,19 @@
 
 ## 현재 상태
 
-제공된 소스에 따르면 과학자들이 AI 생성 아이디어를 검증할 수 있도록 돕는 새로운 펀드가 조성되었으며, 2026년 한 해 동안 예술가들이 크리에이티브 도구에 관해 시사한 교훈들이 조명되었습니다.
+Google에서 Gemini Helium 모델을 새롭게 발표하였습니다.
 
 ## 핵심 정보
 
-- 과학자들의 AI 생성 아이디어 검증을 지원하기 위한 새로운 펀드가 발표되었습니다.
-- 2026년 예술가들을 통해 크리에이티브 도구에 대한 교훈을 얻는 내용이 다뤄졌습니다.
+- Gemini Helium이라는 새로운 모델이 소개되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 19일 01:00 — Gemini Helium 모델이 공식 블로그를 통해 공개되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
 - 2026년 12월 18일 02:00 — 과학자들의 AI 생성 아이디어 검증을 위한 신규 펀드 관련 소식이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 18일 02:00 — 2026년 예술가들과 크리에이티브 도구에 대한 회고 내용이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 17일 05:00 — Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
 - 2026년 12월 17일 05:00 — Gemini Live 1 및 Gemini Live Duplex 1 모델 관련 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
-- 2026년 12월 16일 06:00 — Gemini Decision 2 모델 관련 정보가 공식 블로그에 게시되었습니다. (출처: gemini-c876e3b0ceac1fe4b518)
 
 ## 변경 이력
 
@@ -591,3 +597,4 @@
 - 2026년 12월 16일 06:00 — 구글은 Gemini Decision 2라는 새로운 프론티어 결정 모델을 발표했습니다. (출처: gemini-c876e3b0ceac1fe4b518)
 - 2026년 12월 17일 05:00 — 새로운 출처를 통해 Gemini Live 1, Gemini Live Duplex 1, Gemini Titanium의 발표 사실이 확인되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
 - 2026년 12월 18일 02:00 — 제공된 새로운 소스들을 바탕으로 과학자 지원 AI 펀드 신설 및 2026년 예술가들의 크리에이티브 도구 관련 교훈에 대한 내용을 요약했습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
+- 2026년 12월 19일 01:00 — Gemini Helium 모델의 출시와 관련된 발표 내용이 확인되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)

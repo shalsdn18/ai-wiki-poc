@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 2026년 글로벌 선거에서 ChatGPT가 유권자에게 신뢰할 수 있는 정보를 제공한 사례를 검토하는 보고서를 발표하였으며, PerfectTed가 ChatGPT, Codex, OpenAI API를 활용하여 글로벌 말차 브랜드를 확장하고 있는 고객 사례를 공개했습니다.",
+  "current_state": "OpenAI는 에이전트 기반 AI 연구의 인간 개입 측정, ChatGPT 내 Intelligent UI 구축, 전이중(full-duplex) 비디오를 지원하는 GPT-Live-1.2 소개, 그리고 기업 고객 사례 등을 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -679,53 +679,81 @@
         "openai-a9e79e8ade0e86345d99"
       ],
       "summary": "OpenAI의 2026년 글로벌 선거 보고서 및 PerfectTed의 AI 활용 성공 사례가 새로 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "source_ids": [
+        "openai-88f5bfc0a828ea1a25fb",
+        "openai-88243b2551bd3a7bd598",
+        "openai-59a3bc9939b05d6be576",
+        "openai-5bd559d3620895a8d14f",
+        "openai-cafa28babd98a68fd2cb"
+      ],
+      "summary": "제공된 소스들을 바탕으로 OpenAI의 최신 연구 측정, Intelligent UI, GPT-Live-1.2, 그리고 기업 고객(Abundance Wealth Counselors, Qodo)의 AI 활용 사례 및 성능 개선 지표가 확인되었습니다."
     }
   ],
   "key_facts": [
-    "OpenAI는 2026년 선거 기간 동안 유권자가 신뢰할 수 있는 정보를 찾도록 돕고 AI 오남용 방지 및 선거 시스템 보호를 위한 노력을 다룬 보고서를 발표했습니다.",
-    "PerfectTed는 ChatGPT, Codex, OpenAI API를 사용하여 창의성을 높이고 워크플로우를 자동화하며 팀의 역량을 강화하고 있습니다."
+    "OpenAI는 Codex가 실험을 설계할 때의 결정과 연구자의 식별 빈도를 추적하여 AI 연구에 대한 인간의 감독을 측정합니다.",
+    "OpenAI는 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 사용하여 ChatGPT에 Intelligent UI를 구축했습니다.",
+    "GPT-Live-1.2는 ChatGPT와 OpenAI API에 전이중 비디오를 도입하여 실시간으로 보고 듣고 응답할 수 있게 합니다.",
+    "Abundance Wealth Counselors는 ChatGPT, Codex, dots를 활용하여 서류 작업을 자동화하고 맞춤형 도구를 구축합니다.",
+    "Qodo는 GPT-5.6을 통해 GPT-5.5 대비 1.5배 빠른 코드 검토와 50% 적은 토큰 사용량을 기록했으며, GPT-6은 사용자가 조치를 취하는 버그 발견 비율을 20% 높였습니다."
   ],
   "recent_changes": [
     {
-      "published_at": "2026-12-17T17:00:00+00:00",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "source_ids": [
-        "openai-87588e29dd0215bb9508",
-        "openai-a9e79e8ade0e86345d99"
+        "openai-88f5bfc0a828ea1a25fb",
+        "openai-88243b2551bd3a7bd598",
+        "openai-59a3bc9939b05d6be576",
+        "openai-5bd559d3620895a8d14f",
+        "openai-cafa28babd98a68fd2cb"
       ],
-      "summary": "PerfectTed의 OpenAI 기술 활용 고객 사례(고객 스토리)가 등록되었습니다."
+      "summary": "전이중 비디오 기능을 갖춘 GPT-Live-1.2 출시"
     },
     {
-      "published_at": "2026-12-17T17:00:00+00:00",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "source_ids": [
-        "openai-87588e29dd0215bb9508",
-        "openai-a9e79e8ade0e86345d99"
+        "openai-88f5bfc0a828ea1a25fb",
+        "openai-88243b2551bd3a7bd598",
+        "openai-59a3bc9939b05d6be576",
+        "openai-5bd559d3620895a8d14f",
+        "openai-cafa28babd98a68fd2cb"
       ],
-      "summary": "Global post-election report가 공개되어 2026년 선거 관련 ChatGPT의 역할과 AI 오남용 억제 노력을 조명했습니다."
+      "summary": "인간 개입 측정 연구 및 에이전트 기반 AI 연구 관련 내용 공개"
     },
     {
-      "published_at": "2026-12-16T00:00:00+00:00",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "source_ids": [
-        "openai-b9e09e746230010f2793"
+        "openai-88f5bfc0a828ea1a25fb",
+        "openai-88243b2551bd3a7bd598",
+        "openai-59a3bc9939b05d6be576",
+        "openai-5bd559d3620895a8d14f",
+        "openai-cafa28babd98a68fd2cb"
       ],
-      "summary": "도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다."
+      "summary": "GPT-5.6 및 GPT-6 도입에 따른 Qodo의 코드 검토 성능 향상 결과 공개"
     },
     {
-      "published_at": "2026-12-16T00:00:00+00:00",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "source_ids": [
-        "openai-620dd4cd8a62a45fc010"
+        "openai-88f5bfc0a828ea1a25fb",
+        "openai-88243b2551bd3a7bd598",
+        "openai-59a3bc9939b05d6be576",
+        "openai-5bd559d3620895a8d14f",
+        "openai-cafa28babd98a68fd2cb"
       ],
-      "summary": "Brex가 Daybreak를 도입하여 보안 검토 프로세스를 테스트하기 시작했습니다."
+      "summary": "ChatGPT 내 Intelligent UI 구축 방식 공개"
     },
     {
-      "published_at": "2026-12-15T18:00:00+00:00",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "source_ids": [
-        "openai-4e15380ee7ce05b52ce0",
-        "openai-e86aae62215a24bc76a7",
-        "openai-4e8d7ac29fe69b03c9dc",
-        "openai-297804c941d40c1c012f",
-        "openai-974ad9b2839a5e5f6e74"
+        "openai-88f5bfc0a828ea1a25fb",
+        "openai-88243b2551bd3a7bd598",
+        "openai-59a3bc9939b05d6be576",
+        "openai-5bd559d3620895a8d14f",
+        "openai-cafa28babd98a68fd2cb"
       ],
-      "summary": "NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개"
+      "summary": "Abundance Wealth Counselors의 기업 활용 사례 공개"
     }
   ],
   "seen_hashes": [
@@ -770,6 +798,7 @@
     "2b9c9d3e5c26e06da1cd132d3a69c40bd28215ccca0db48b8006c6faa7ce12e1",
     "3006e2562ed6d9b0ab928737199eb7df315b3d61251113325a29287808cac940",
     "30d5ccfbc3a76f8d5de1db763d91937890746f7d4903cc2b83d2d9f39fa05312",
+    "32a269daf3966f9d94464b4d60024315b5d47ebc546d7d831d8fef09304ce43d",
     "32d86dedafd17a52ba2336b0b3194fc9e8c6ff4698637666ddbfa8984b19d441",
     "32e75dfd7173585cca708dfb323e63df860f91fe82a2ba9f80f7431b00c20bac",
     "33297446ed46b3f83fd1bba9a83c0d75e5d1089bdff3ec66273c1ddf339188a1",
@@ -817,6 +846,7 @@
     "5dcfbcaafa7dd597ba2b0c966f4c162ed89dde3a872ac3861c62f1451830b336",
     "5de646b3ab370caa077a7cdc3e9b4bdea68367c77b722277fb1a8cd8815c67c5",
     "5ea94e4c4286a114581885473e04bf635cbaab0c1e61cf3ea7ccf8ff3f837ddb",
+    "5f54812685c5fdbb286e581ffb944bbf7a7d0e0fd4494e908bd2053b1c203979",
     "6088f4ea402783e64d6b87f81ec3f492eef9ec1ac39df0eefe939a28f93c5c4a",
     "62c7221dcc1c4de2cbc55751251b81d4275416056e1260a3a8270346823e7360",
     "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb",
@@ -859,6 +889,7 @@
     "8c241b2bedccb3e08a0ed89ef779eb1186ea96468904cabb7560dbbc3c1ad166",
     "8d12092b68bfc1ab466608b0125e1d38887ab520be32ed6edccd79442e6be4b5",
     "8f9b60dabe8f29402f9e09bd87ac7f24b371bf54a862ec3e8b205fb2c92f61fb",
+    "91c332cdd220da501e02373a33040a2eb345abe404d1634d9bd53308dd069bc0",
     "94b8084ecab5d1092c4ac4d5212173aee2844ececa0ccf99581bf1201139987e",
     "95e94d6b252d142b0a5165dd3f327fe52c2d920c0c725c016bbad224ef375ed5",
     "98763c378d4e8903722ba43e18bf8db6e9faf7666ca9bdbe8f153d7c717019fd",
@@ -887,7 +918,9 @@
     "aec25ffd9e3c32072bb6c9f19f12f158cbcf286c44bd2522df1b0a1fa55b3423",
     "af232761343ad3368fb104e6964ed0bf473ee97b3ec8e3a0d1a5b132a09ee7ca",
     "b0a77a64cbbe0ca1ce3d49be40429f75bc825a31adcf9dc0a856396e4fd84e44",
+    "b1455d66a96cce69a21252432d96aa15acbb3d51aac50039b1eeeaae707aac7e",
     "b15c49f1c74b12d7a75d75c264df14750c877e0981bb6e009a0e2b34190d11f0",
+    "b18a768aeecc31f1a7ea7bb2e0772ea90482f949da37d5de2f8be51c9d12bfb9",
     "b1c9bb0b0240f477bc33f5c7b8151c7b71103dc0fb03d2cdba5b891c18a94f30",
     "b470417c5e2e8e28fca2c57e8267a93466a49ff743d0209fc88aa1f1bfd68c0d",
     "b5805270b7462531537a8af7913816a5bf5ffc21d7bd592b82e85ed379673b78",
@@ -971,20 +1004,23 @@
 
 ## 현재 상태
 
-OpenAI는 2026년 글로벌 선거에서 ChatGPT가 유권자에게 신뢰할 수 있는 정보를 제공한 사례를 검토하는 보고서를 발표하였으며, PerfectTed가 ChatGPT, Codex, OpenAI API를 활용하여 글로벌 말차 브랜드를 확장하고 있는 고객 사례를 공개했습니다.
+OpenAI는 에이전트 기반 AI 연구의 인간 개입 측정, ChatGPT 내 Intelligent UI 구축, 전이중(full-duplex) 비디오를 지원하는 GPT-Live-1.2 소개, 그리고 기업 고객 사례 등을 발표했습니다.
 
 ## 핵심 정보
 
-- OpenAI는 2026년 선거 기간 동안 유권자가 신뢰할 수 있는 정보를 찾도록 돕고 AI 오남용 방지 및 선거 시스템 보호를 위한 노력을 다룬 보고서를 발표했습니다.
-- PerfectTed는 ChatGPT, Codex, OpenAI API를 사용하여 창의성을 높이고 워크플로우를 자동화하며 팀의 역량을 강화하고 있습니다.
+- OpenAI는 Codex가 실험을 설계할 때의 결정과 연구자의 식별 빈도를 추적하여 AI 연구에 대한 인간의 감독을 측정합니다.
+- OpenAI는 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 사용하여 ChatGPT에 Intelligent UI를 구축했습니다.
+- GPT-Live-1.2는 ChatGPT와 OpenAI API에 전이중 비디오를 도입하여 실시간으로 보고 듣고 응답할 수 있게 합니다.
+- Abundance Wealth Counselors는 ChatGPT, Codex, dots를 활용하여 서류 작업을 자동화하고 맞춤형 도구를 구축합니다.
+- Qodo는 GPT-5.6을 통해 GPT-5.5 대비 1.5배 빠른 코드 검토와 50% 적은 토큰 사용량을 기록했으며, GPT-6은 사용자가 조치를 취하는 버그 발견 비율을 20% 높였습니다.
 
 ## 최근 변경 사항
 
-- 2026년 12월 18일 02:00 — PerfectTed의 OpenAI 기술 활용 고객 사례(고객 스토리)가 등록되었습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
-- 2026년 12월 18일 02:00 — Global post-election report가 공개되어 2026년 선거 관련 ChatGPT의 역할과 AI 오남용 억제 노력을 조명했습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
-- 2026년 12월 16일 09:00 — 도이치 텔레콤의 고객 사례를 통해 OpenAI 기술이 실시간 전화 통화 번역 및 혁신 가속화에 활용되는 내용이 추가되었습니다. (출처: openai-b9e09e746230010f2793)
-- 2026년 12월 16일 09:00 — Brex가 Daybreak를 도입하여 보안 검토 프로세스를 테스트하기 시작했습니다. (출처: openai-620dd4cd8a62a45fc010)
-- 2026년 12월 16일 03:00 — NORAD Tracks Santa 협업을 통한 홀리데이 워크샵 콘텐츠 공개 (출처: openai-4e15380ee7ce05b52ce0, openai-e86aae62215a24bc76a7, openai-4e8d7ac29fe69b03c9dc, openai-297804c941d40c1c012f, openai-974ad9b2839a5e5f6e74)
+- 2026년 12월 18일 20:30 — 전이중 비디오 기능을 갖춘 GPT-Live-1.2 출시 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
+- 2026년 12월 18일 20:30 — 인간 개입 측정 연구 및 에이전트 기반 AI 연구 관련 내용 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
+- 2026년 12월 18일 20:30 — GPT-5.6 및 GPT-6 도입에 따른 Qodo의 코드 검토 성능 향상 결과 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
+- 2026년 12월 18일 20:30 — ChatGPT 내 Intelligent UI 구축 방식 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
+- 2026년 12월 18일 20:30 — Abundance Wealth Counselors의 기업 활용 사례 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
 
 ## 변경 이력
 
@@ -1062,3 +1098,4 @@ OpenAI는 2026년 글로벌 선거에서 ChatGPT가 유권자에게 신뢰할 �
 - 2026년 12월 16일 09:00 — 도이치 텔레콤이 OpenAI 모델과 Codex를 도입하여 전화 통화용 실시간 AI 번역 시스템을 구축한 초기 사례가 확인되었습니다. (출처: openai-b9e09e746230010f2793)
 - 2026년 12월 16일 09:00 — Brex는 보안 검토 속도를 향상시키기 위해 Daybreak를 애플리케이션 보안 테스트에 활용하고 있으며, 초기 검토를 통한 엔지니어들의 학습 내용을 공유했습니다. (출처: openai-620dd4cd8a62a45fc010)
 - 2026년 12월 18일 02:00 — OpenAI의 2026년 글로벌 선거 보고서 및 PerfectTed의 AI 활용 성공 사례가 새로 발표되었습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
+- 2026년 12월 18일 20:30 — 제공된 소스들을 바탕으로 OpenAI의 최신 연구 측정, Intelligent UI, GPT-Live-1.2, 그리고 기업 고객(Abundance Wealth Counselors, Qodo)의 AI 활용 사례 및 성능 개선 지표가 확인되었습니다. (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
