@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 에이전트 기반 AI 연구의 인간 개입 측정, ChatGPT 내 Intelligent UI 구축, 전이중(full-duplex) 비디오를 지원하는 GPT-Live-1.2 소개, 그리고 기업 고객 사례 등을 발표했습니다.",
+  "current_state": "OpenAI는 새로운 AI 프로그램인 OpenAI Voyager를 공개하고, 물리학 문제 해결에 기여하는 GPT-Ada, 게임 개발에 활용된 사례, 그리고 사이버 보안 모델인 GPT-6.2 Cyber와 GPT-6.3 Astra를 발표했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -690,70 +690,81 @@
         "openai-cafa28babd98a68fd2cb"
       ],
       "summary": "제공된 소스들을 바탕으로 OpenAI의 최신 연구 측정, Intelligent UI, GPT-Live-1.2, 그리고 기업 고객(Abundance Wealth Counselors, Qodo)의 AI 활용 사례 및 성능 개선 지표가 확인되었습니다."
+    },
+    {
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "source_ids": [
+        "openai-9935b53850acd7226995",
+        "openai-446ffdd3202a17c57ae8",
+        "openai-7686e777aa8296aa1571",
+        "openai-8d12fe1fc95325c9ac77",
+        "openai-7bcfd617ed679f324479"
+      ],
+      "summary": "OpenAI는 최신 AI 역량을 활용한 프로그램 OpenAI Voyager를 비롯하여, 물리학 및 게임 개발에 적용된 GPT-Ada, 비즈니스 효율성을 높이는 GPT-6.3 Astra, 그리고 사이버 보안 전용 모델인 GPT-6.2 Cyber를 새롭게 발표했습니다."
     }
   ],
   "key_facts": [
-    "OpenAI는 Codex가 실험을 설계할 때의 결정과 연구자의 식별 빈도를 추적하여 AI 연구에 대한 인간의 감독을 측정합니다.",
-    "OpenAI는 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 사용하여 ChatGPT에 Intelligent UI를 구축했습니다.",
-    "GPT-Live-1.2는 ChatGPT와 OpenAI API에 전이중 비디오를 도입하여 실시간으로 보고 듣고 응답할 수 있게 합니다.",
-    "Abundance Wealth Counselors는 ChatGPT, Codex, dots를 활용하여 서류 작업을 자동화하고 맞춤형 도구를 구축합니다.",
-    "Qodo는 GPT-5.6을 통해 GPT-5.5 대비 1.5배 빠른 코드 검토와 50% 적은 토큰 사용량을 기록했으며, GPT-6은 사용자가 조치를 취하는 버그 발견 비율을 20% 높였습니다."
+    "OpenAI Voyager는 기업과 연구자가 차세대 AI 기능에 접근하여 난제를 해결할 수 있도록 돕는 새로운 프로그램입니다.",
+    "물리학자들은 GPT-Ada의 도움을 받아 가속화되는 우주 모델링 및 표준 모형의 실시간 시뮬레이션 연구에서 진전을 이루었습니다.",
+    "OpenAI는 GPT-Ada를 활용하여 2주 만에 두 개의 게임(CRITTERZ 각색 및 Bite Size Town 자체 제작)을 개발했습니다.",
+    "Hebbia는 GPT-6.3 Astra를 도입하여 40% 더 적은 단계로 정확한 결과를 도출하고 있습니다.",
+    "OpenAI는 취약점 연구 및 바이너리 리버스 엔지니어링을 위한 새로운 사이버 보안 모델 GPT-6.2 Cyber를 Daybreak Red를 통해 조기 액세스로 공개했습니다."
   ],
   "recent_changes": [
     {
-      "published_at": "2026-12-18T11:30:00+00:00",
+      "published_at": "2026-12-21T14:00:00+00:00",
       "source_ids": [
-        "openai-88f5bfc0a828ea1a25fb",
-        "openai-88243b2551bd3a7bd598",
-        "openai-59a3bc9939b05d6be576",
-        "openai-5bd559d3620895a8d14f",
-        "openai-cafa28babd98a68fd2cb"
+        "openai-9935b53850acd7226995",
+        "openai-446ffdd3202a17c57ae8",
+        "openai-7686e777aa8296aa1571",
+        "openai-8d12fe1fc95325c9ac77",
+        "openai-7bcfd617ed679f324479"
       ],
-      "summary": "전이중 비디오 기능을 갖춘 GPT-Live-1.2 출시"
+      "summary": "우주 모델링과 표준 모형 시뮬레이션을 지원하는 GPT-Ada가 소개되었습니다."
     },
     {
-      "published_at": "2026-12-18T11:30:00+00:00",
+      "published_at": "2026-12-21T14:00:00+00:00",
       "source_ids": [
-        "openai-88f5bfc0a828ea1a25fb",
-        "openai-88243b2551bd3a7bd598",
-        "openai-59a3bc9939b05d6be576",
-        "openai-5bd559d3620895a8d14f",
-        "openai-cafa28babd98a68fd2cb"
+        "openai-9935b53850acd7226995",
+        "openai-446ffdd3202a17c57ae8",
+        "openai-7686e777aa8296aa1571",
+        "openai-8d12fe1fc95325c9ac77",
+        "openai-7bcfd617ed679f324479"
       ],
-      "summary": "인간 개입 측정 연구 및 에이전트 기반 AI 연구 관련 내용 공개"
+      "summary": "사이버 보안 및 리버스 엔지니어링을 위한 GPT-6.2 Cyber와 Daybreak Red 조기 액세스가 발표되었습니다."
     },
     {
-      "published_at": "2026-12-18T11:30:00+00:00",
+      "published_at": "2026-12-21T14:00:00+00:00",
       "source_ids": [
-        "openai-88f5bfc0a828ea1a25fb",
-        "openai-88243b2551bd3a7bd598",
-        "openai-59a3bc9939b05d6be576",
-        "openai-5bd559d3620895a8d14f",
-        "openai-cafa28babd98a68fd2cb"
+        "openai-9935b53850acd7226995",
+        "openai-446ffdd3202a17c57ae8",
+        "openai-7686e777aa8296aa1571",
+        "openai-8d12fe1fc95325c9ac77",
+        "openai-7bcfd617ed679f324479"
       ],
-      "summary": "GPT-5.6 및 GPT-6 도입에 따른 Qodo의 코드 검토 성능 향상 결과 공개"
+      "summary": "기업과 연구자 대상의 OpenAI Voyager 프로그램이 도입되었습니다."
     },
     {
-      "published_at": "2026-12-18T11:30:00+00:00",
+      "published_at": "2026-12-21T14:00:00+00:00",
       "source_ids": [
-        "openai-88f5bfc0a828ea1a25fb",
-        "openai-88243b2551bd3a7bd598",
-        "openai-59a3bc9939b05d6be576",
-        "openai-5bd559d3620895a8d14f",
-        "openai-cafa28babd98a68fd2cb"
+        "openai-9935b53850acd7226995",
+        "openai-446ffdd3202a17c57ae8",
+        "openai-7686e777aa8296aa1571",
+        "openai-8d12fe1fc95325c9ac77",
+        "openai-7bcfd617ed679f324479"
       ],
-      "summary": "ChatGPT 내 Intelligent UI 구축 방식 공개"
+      "summary": "Hebbia의 GPT-6.3 Astra 도입 사례가 공개되었습니다."
     },
     {
-      "published_at": "2026-12-18T11:30:00+00:00",
+      "published_at": "2026-12-21T14:00:00+00:00",
       "source_ids": [
-        "openai-88f5bfc0a828ea1a25fb",
-        "openai-88243b2551bd3a7bd598",
-        "openai-59a3bc9939b05d6be576",
-        "openai-5bd559d3620895a8d14f",
-        "openai-cafa28babd98a68fd2cb"
+        "openai-9935b53850acd7226995",
+        "openai-446ffdd3202a17c57ae8",
+        "openai-7686e777aa8296aa1571",
+        "openai-8d12fe1fc95325c9ac77",
+        "openai-7bcfd617ed679f324479"
       ],
-      "summary": "Abundance Wealth Counselors의 기업 활용 사례 공개"
+      "summary": "GPT-Ada를 활용한 차세대 게임 개발 사례(CRITTERZ, Bite Size Town)가 발표되었습니다."
     }
   ],
   "seen_hashes": [
@@ -812,6 +823,7 @@
     "3ef898e58e738e8ff03c8130399b584472c5f779c6f1cddd939c6c5a3b61572e",
     "3f5361340f7738466fc6fca1eeca9842e17d2760fc2cc1829f12bd9f693b5f96",
     "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78",
+    "402c28a28363e8db0ad4f0b0d610190eda22cad4823caa066759906407fa8578",
     "40fe4df18fa8f4b3f81b1b900ac4a2d82a97ca6ef8e3825eb319f1f279c4f421",
     "41c44dd9c9cbf81ec78ea14ca2e16291027db763a2753e8c902739f58ecfd872",
     "421fe0926ad6fab116baa772b585a66637b6bf4c51b40183032e21ad51f59da9",
@@ -890,12 +902,14 @@
     "8d12092b68bfc1ab466608b0125e1d38887ab520be32ed6edccd79442e6be4b5",
     "8f9b60dabe8f29402f9e09bd87ac7f24b371bf54a862ec3e8b205fb2c92f61fb",
     "91c332cdd220da501e02373a33040a2eb345abe404d1634d9bd53308dd069bc0",
+    "9232a59c129927a669de4a25e35e717599444de6586b78e1cf7c1e508a8583d2",
     "94b8084ecab5d1092c4ac4d5212173aee2844ececa0ccf99581bf1201139987e",
     "95e94d6b252d142b0a5165dd3f327fe52c2d920c0c725c016bbad224ef375ed5",
     "98763c378d4e8903722ba43e18bf8db6e9faf7666ca9bdbe8f153d7c717019fd",
     "98ff53fe555208d62d111c37eb75ef4144bae6492b6709dd99501ad89e1079d1",
     "9b12f5bcdc9230c49a50baae037dbb81e606ae036219b6db7cfeeb6c6c4dff82",
     "9b9c10b249cd7f896921abc00e77f00e5d9cdfc8535e451d660e1441da2d1e5e",
+    "9d6f1195b34805c45cbb98dadce2bc1973b00d3642b3ee4e39747de92d8caa29",
     "9d6f28fd9c87f4f5cd300854a097c97475907365139d5d0d2b5a9c0cc31448d5",
     "9df5b494bfb05b19513a2ffeee554d3023bf8ee974570091efa8f9693a013eb2",
     "9e4b2c83a815aa182fe45c8a44cbb1859260f2fa6ae0e170f57bfacd62f0df4f",
@@ -911,6 +925,7 @@
     "a714a8c6db9ff916dc060b2d218b6e1e3ca55479c6a675cc47a521d88acf9511",
     "a83d932617d56710902509a0160e38dfe7e74c1baf3b295a61a05da82b45d9ae",
     "a97cca53921476f73e640640ab87553ab40ee9ce86605d72180d35abadd44838",
+    "aaa4dadc28b8bca1fea49911d36c1a64d72282eb951ec54a2b85419e2c49693a",
     "aaeff6aff65867f4588251d5b604c28c96a333b2dcf6f27c3d0283eb5c8b1eb5",
     "ab7c4914332df1d16fac5827f6e61dc697a1c891f5ec6cafcfc8af95c63edec3",
     "ac08cc6d3755bd7519e29a514c269b7d2462c6d2b1a3a3de972a603f4bc03f8f",
@@ -952,6 +967,7 @@
     "d0ad00f6ddc85b8daa7351c84e75b15be5c6765fcdea3cb0882a864fb51fb52c",
     "d1b894933eb5d1a9bec0326fd2dc41cefac13edc75a9651a5154a2afff65bc39",
     "d1e0b89e34a843e87343fdd783ed56a84c48cbb9cbce13c10458d28ad212f780",
+    "d246e9fa7c15cf79a27706a21fc2284a9a54096614f2184131f3b29a278101bc",
     "d3f7ab77248681b650d815a56097fc612373afe2111693f88ab14b8e52f0ced0",
     "d3ffbfaa015f733a0ad06036a11a20c42ff0d4b249ba1a9e7e98f6fc91f6886f",
     "d4a14899f66cf2eed7347ee563781a2964b7ec74f7bf04543740776039f0ddfd",
@@ -1004,23 +1020,23 @@
 
 ## 현재 상태
 
-OpenAI는 에이전트 기반 AI 연구의 인간 개입 측정, ChatGPT 내 Intelligent UI 구축, 전이중(full-duplex) 비디오를 지원하는 GPT-Live-1.2 소개, 그리고 기업 고객 사례 등을 발표했습니다.
+OpenAI는 새로운 AI 프로그램인 OpenAI Voyager를 공개하고, 물리학 문제 해결에 기여하는 GPT-Ada, 게임 개발에 활용된 사례, 그리고 사이버 보안 모델인 GPT-6.2 Cyber와 GPT-6.3 Astra를 발표했습니다.
 
 ## 핵심 정보
 
-- OpenAI는 Codex가 실험을 설계할 때의 결정과 연구자의 식별 빈도를 추적하여 AI 연구에 대한 인간의 감독을 측정합니다.
-- OpenAI는 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 사용하여 ChatGPT에 Intelligent UI를 구축했습니다.
-- GPT-Live-1.2는 ChatGPT와 OpenAI API에 전이중 비디오를 도입하여 실시간으로 보고 듣고 응답할 수 있게 합니다.
-- Abundance Wealth Counselors는 ChatGPT, Codex, dots를 활용하여 서류 작업을 자동화하고 맞춤형 도구를 구축합니다.
-- Qodo는 GPT-5.6을 통해 GPT-5.5 대비 1.5배 빠른 코드 검토와 50% 적은 토큰 사용량을 기록했으며, GPT-6은 사용자가 조치를 취하는 버그 발견 비율을 20% 높였습니다.
+- OpenAI Voyager는 기업과 연구자가 차세대 AI 기능에 접근하여 난제를 해결할 수 있도록 돕는 새로운 프로그램입니다.
+- 물리학자들은 GPT-Ada의 도움을 받아 가속화되는 우주 모델링 및 표준 모형의 실시간 시뮬레이션 연구에서 진전을 이루었습니다.
+- OpenAI는 GPT-Ada를 활용하여 2주 만에 두 개의 게임(CRITTERZ 각색 및 Bite Size Town 자체 제작)을 개발했습니다.
+- Hebbia는 GPT-6.3 Astra를 도입하여 40% 더 적은 단계로 정확한 결과를 도출하고 있습니다.
+- OpenAI는 취약점 연구 및 바이너리 리버스 엔지니어링을 위한 새로운 사이버 보안 모델 GPT-6.2 Cyber를 Daybreak Red를 통해 조기 액세스로 공개했습니다.
 
 ## 최근 변경 사항
 
-- 2026년 12월 18일 20:30 — 전이중 비디오 기능을 갖춘 GPT-Live-1.2 출시 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
-- 2026년 12월 18일 20:30 — 인간 개입 측정 연구 및 에이전트 기반 AI 연구 관련 내용 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
-- 2026년 12월 18일 20:30 — GPT-5.6 및 GPT-6 도입에 따른 Qodo의 코드 검토 성능 향상 결과 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
-- 2026년 12월 18일 20:30 — ChatGPT 내 Intelligent UI 구축 방식 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
-- 2026년 12월 18일 20:30 — Abundance Wealth Counselors의 기업 활용 사례 공개 (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
+- 2026년 12월 21일 23:00 — 우주 모델링과 표준 모형 시뮬레이션을 지원하는 GPT-Ada가 소개되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
+- 2026년 12월 21일 23:00 — 사이버 보안 및 리버스 엔지니어링을 위한 GPT-6.2 Cyber와 Daybreak Red 조기 액세스가 발표되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
+- 2026년 12월 21일 23:00 — 기업과 연구자 대상의 OpenAI Voyager 프로그램이 도입되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
+- 2026년 12월 21일 23:00 — Hebbia의 GPT-6.3 Astra 도입 사례가 공개되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
+- 2026년 12월 21일 23:00 — GPT-Ada를 활용한 차세대 게임 개발 사례(CRITTERZ, Bite Size Town)가 발표되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
 
 ## 변경 이력
 
@@ -1099,3 +1115,4 @@ OpenAI는 에이전트 기반 AI 연구의 인간 개입 측정, ChatGPT 내 Int
 - 2026년 12월 16일 09:00 — Brex는 보안 검토 속도를 향상시키기 위해 Daybreak를 애플리케이션 보안 테스트에 활용하고 있으며, 초기 검토를 통한 엔지니어들의 학습 내용을 공유했습니다. (출처: openai-620dd4cd8a62a45fc010)
 - 2026년 12월 18일 02:00 — OpenAI의 2026년 글로벌 선거 보고서 및 PerfectTed의 AI 활용 성공 사례가 새로 발표되었습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
 - 2026년 12월 18일 20:30 — 제공된 소스들을 바탕으로 OpenAI의 최신 연구 측정, Intelligent UI, GPT-Live-1.2, 그리고 기업 고객(Abundance Wealth Counselors, Qodo)의 AI 활용 사례 및 성능 개선 지표가 확인되었습니다. (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
+- 2026년 12월 21일 23:00 — OpenAI는 최신 AI 역량을 활용한 프로그램 OpenAI Voyager를 비롯하여, 물리학 및 게임 개발에 적용된 GPT-Ada, 비즈니스 효율성을 높이는 GPT-6.3 Astra, 그리고 사이버 보안 전용 모델인 GPT-6.2 Cyber를 새롭게 발표했습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)

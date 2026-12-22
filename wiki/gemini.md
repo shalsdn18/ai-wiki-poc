@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google에서 Gemini Helium 모델을 새롭게 발표하였습니다.",
+  "current_state": "Google은 2026년 12월 21일자 공식 블로그를 통해 9개 주제에 걸쳐 활용할 수 있는 2026년 최고의 도움말 및 프롬프트 70가지를 공개했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -384,12 +384,27 @@
         "gemini-bbc9f70e777a5d3f8d06"
       ],
       "summary": "Gemini Helium 모델의 출시와 관련된 발표 내용이 확인되었습니다."
+    },
+    {
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "source_ids": [
+        "gemini-f4ae65540302e79dac62"
+      ],
+      "summary": "Google 공식 블로그에서 2026년도 AI 및 기술 활용을 위한 70가지 유용한 팁과 프롬프트를 발표했습니다."
     }
   ],
   "key_facts": [
-    "Gemini Helium이라는 새로운 모델이 소개되었습니다."
+    "70 of our most helpful tips and prompts of 2026",
+    "9개의 주제에 걸친 도움말과 프롬프트 제공"
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "source_ids": [
+        "gemini-f4ae65540302e79dac62"
+      ],
+      "summary": "2026년 AI 활용 팁과 프롬프트 70가지 모음 배너 및 가이드 공개"
+    },
     {
       "published_at": "2026-12-18T16:00:00+00:00",
       "source_ids": [
@@ -420,14 +435,6 @@
         "gemini-624afa75f327c5f9ad8d"
       ],
       "summary": "Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다."
-    },
-    {
-      "published_at": "2026-12-16T20:00:00+00:00",
-      "source_ids": [
-        "gemini-aca19848d698d837b3fd",
-        "gemini-624afa75f327c5f9ad8d"
-      ],
-      "summary": "Gemini Live 1 및 Gemini Live Duplex 1 모델 관련 발표 내용이 추가되었습니다."
     }
   ],
   "seen_hashes": [
@@ -453,6 +460,7 @@
     "25a006db28eb2cb6b57ad593e2de393aff31ddddde30c531cd65191f0a3eb10c",
     "262548d61629550daa97fd66c73dcecabbc60ee7fa5f57132376362a53af6240",
     "29492e345aec0e851b6b0dd6d8726acdae915b252096ef74c7dc2748c0bc6d5c",
+    "2e04054e6040a95b9f5300e56d00d8f2404608b1779744c4fa2e331b95000df4",
     "319df7fecd10f82839948a83de55440289ded38a0c05115f792220c51f439f74",
     "3231323776aecfbc84f3adff30bec78c75b9e9d2bea4081773b2f1355434c382",
     "32fd750cc355ba3b8aa1bb2402d34714f57cc7d1f267f79bb80a7c504bd6c2d1",
@@ -534,19 +542,20 @@
 
 ## 현재 상태
 
-Google에서 Gemini Helium 모델을 새롭게 발표하였습니다.
+Google은 2026년 12월 21일자 공식 블로그를 통해 9개 주제에 걸쳐 활용할 수 있는 2026년 최고의 도움말 및 프롬프트 70가지를 공개했습니다.
 
 ## 핵심 정보
 
-- Gemini Helium이라는 새로운 모델이 소개되었습니다.
+- 70 of our most helpful tips and prompts of 2026
+- 9개의 주제에 걸친 도움말과 프롬프트 제공
 
 ## 최근 변경 사항
 
+- 2026년 12월 22일 01:00 — 2026년 AI 활용 팁과 프롬프트 70가지 모음 배너 및 가이드 공개 (출처: gemini-f4ae65540302e79dac62)
 - 2026년 12월 19일 01:00 — Gemini Helium 모델이 공식 블로그를 통해 공개되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
 - 2026년 12월 18일 02:00 — 과학자들의 AI 생성 아이디어 검증을 위한 신규 펀드 관련 소식이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 18일 02:00 — 2026년 예술가들과 크리에이티브 도구에 대한 회고 내용이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 17일 05:00 — Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
-- 2026년 12월 17일 05:00 — Gemini Live 1 및 Gemini Live Duplex 1 모델 관련 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
 
 ## 변경 이력
 
@@ -598,3 +607,4 @@ Google에서 Gemini Helium 모델을 새롭게 발표하였습니다.
 - 2026년 12월 17일 05:00 — 새로운 출처를 통해 Gemini Live 1, Gemini Live Duplex 1, Gemini Titanium의 발표 사실이 확인되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
 - 2026년 12월 18일 02:00 — 제공된 새로운 소스들을 바탕으로 과학자 지원 AI 펀드 신설 및 2026년 예술가들의 크리에이티브 도구 관련 교훈에 대한 내용을 요약했습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 19일 01:00 — Gemini Helium 모델의 출시와 관련된 발표 내용이 확인되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
+- 2026년 12월 22일 01:00 — Google 공식 블로그에서 2026년도 AI 및 기술 활용을 위한 70가지 유용한 팁과 프롬프트를 발표했습니다. (출처: gemini-f4ae65540302e79dac62)
