@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Google은 2026년 12월 21일자 공식 블로그를 통해 9개 주제에 걸쳐 활용할 수 있는 2026년 최고의 도움말 및 프롬프트 70가지를 공개했습니다.",
+  "current_state": "Melvin Johnson이 어두운 푸른 성운 배경 속에서 헬륨(Helium) 및 네온(Neon)을 포함한 Gemini 모델 카드들에 둘러싸여 미소 짓고 있는 초상화가 공개되었습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -391,13 +391,27 @@
         "gemini-f4ae65540302e79dac62"
       ],
       "summary": "Google 공식 블로그에서 2026년도 AI 및 기술 활용을 위한 70가지 유용한 팁과 프롬프트를 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-22T19:20:00+00:00",
+      "source_ids": [
+        "gemini-c05100c725de54f9b182"
+      ],
+      "summary": "Google DeepMind의 Gemini 모델과 관련하여 멜빈 존슨의 초상화 및 관련 모델 카드(Helium, Neon)가 공개된 상태입니다."
     }
   ],
   "key_facts": [
-    "70 of our most helpful tips and prompts of 2026",
-    "9개의 주제에 걸친 도움말과 프롬프트 제공"
+    "멜빈 존슨(Melvin Johnson)의 미소 짓는 초상화가 공개됨",
+    "초상화 배경에는 헬륨과 네온을 포함한 Gemini 모델 카드들이 포함되어 있음"
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-22T19:20:00+00:00",
+      "source_ids": [
+        "gemini-c05100c725de54f9b182"
+      ],
+      "summary": "Gemini 모델 카드 및 멜빈 존슨 관련 공식 블로그 콘텐츠가 공개됨"
+    },
     {
       "published_at": "2026-12-21T16:00:00+00:00",
       "source_ids": [
@@ -427,14 +441,6 @@
         "gemini-9c77a1b5e0b6291529fc"
       ],
       "summary": "2026년 예술가들과 크리에이티브 도구에 대한 회고 내용이 추가되었습니다."
-    },
-    {
-      "published_at": "2026-12-16T20:00:00+00:00",
-      "source_ids": [
-        "gemini-aca19848d698d837b3fd",
-        "gemini-624afa75f327c5f9ad8d"
-      ],
-      "summary": "Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다."
     }
   ],
   "seen_hashes": [
@@ -483,6 +489,7 @@
     "6ded721b9a9f48c598d5d5e5db13b781b80bdb335d573e63d7afc21ddc9b2434",
     "71dcf779c2201e303f5b6cfb2f582085d6a65e03a5ca0b9a85658599dc4ea51b",
     "770a94f1c51cff98767321e4e2bca289def95eeb50f46948d4b9b1b1a0b678eb",
+    "7718734e54cab65bae5af23a246f44466355073fe8ace94fb7522af3a6c2c803",
     "79ae93cd4800f6d7809d07bd99b1f1194d71db6d2da39c3bb607fdd4190cf18d",
     "79c905cea98af87de5f5a09db9e02e0f1a5b05951ab2d3423554004e66cd0c67",
     "79eeed36296fbc9a422ad5aaf7d249edf910ef54e00fba0bb8dee0d95b129be0",
@@ -542,20 +549,20 @@
 
 ## 현재 상태
 
-Google은 2026년 12월 21일자 공식 블로그를 통해 9개 주제에 걸쳐 활용할 수 있는 2026년 최고의 도움말 및 프롬프트 70가지를 공개했습니다.
+Melvin Johnson이 어두운 푸른 성운 배경 속에서 헬륨(Helium) 및 네온(Neon)을 포함한 Gemini 모델 카드들에 둘러싸여 미소 짓고 있는 초상화가 공개되었습니다.
 
 ## 핵심 정보
 
-- 70 of our most helpful tips and prompts of 2026
-- 9개의 주제에 걸친 도움말과 프롬프트 제공
+- 멜빈 존슨(Melvin Johnson)의 미소 짓는 초상화가 공개됨
+- 초상화 배경에는 헬륨과 네온을 포함한 Gemini 모델 카드들이 포함되어 있음
 
 ## 최근 변경 사항
 
+- 2026년 12월 23일 04:20 — Gemini 모델 카드 및 멜빈 존슨 관련 공식 블로그 콘텐츠가 공개됨 (출처: gemini-c05100c725de54f9b182)
 - 2026년 12월 22일 01:00 — 2026년 AI 활용 팁과 프롬프트 70가지 모음 배너 및 가이드 공개 (출처: gemini-f4ae65540302e79dac62)
 - 2026년 12월 19일 01:00 — Gemini Helium 모델이 공식 블로그를 통해 공개되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
 - 2026년 12월 18일 02:00 — 과학자들의 AI 생성 아이디어 검증을 위한 신규 펀드 관련 소식이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 18일 02:00 — 2026년 예술가들과 크리에이티브 도구에 대한 회고 내용이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
-- 2026년 12월 17일 05:00 — Gemini Titanium 모델을 통한 사이버 방어 기능 발표 내용이 추가되었습니다. (출처: gemini-aca19848d698d837b3fd, gemini-624afa75f327c5f9ad8d)
 
 ## 변경 이력
 
@@ -608,3 +615,4 @@ Google은 2026년 12월 21일자 공식 블로그를 통해 9개 주제에 걸�
 - 2026년 12월 18일 02:00 — 제공된 새로운 소스들을 바탕으로 과학자 지원 AI 펀드 신설 및 2026년 예술가들의 크리에이티브 도구 관련 교훈에 대한 내용을 요약했습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 - 2026년 12월 19일 01:00 — Gemini Helium 모델의 출시와 관련된 발표 내용이 확인되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
 - 2026년 12월 22일 01:00 — Google 공식 블로그에서 2026년도 AI 및 기술 활용을 위한 70가지 유용한 팁과 프롬프트를 발표했습니다. (출처: gemini-f4ae65540302e79dac62)
+- 2026년 12월 23일 04:20 — Google DeepMind의 Gemini 모델과 관련하여 멜빈 존슨의 초상화 및 관련 모델 카드(Helium, Neon)가 공개된 상태입니다. (출처: gemini-c05100c725de54f9b182)

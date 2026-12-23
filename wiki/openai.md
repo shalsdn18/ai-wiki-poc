@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 새로운 AI 프로그램인 OpenAI Voyager를 공개하고, 물리학 문제 해결에 기여하는 GPT-Ada, 게임 개발에 활용된 사례, 그리고 사이버 보안 모델인 GPT-6.2 Cyber와 GPT-6.3 Astra를 발표했습니다.",
+  "current_state": "OpenAI는 GPT-6.3 Astra를 탑재한 금융 서비스용 새로운 ChatGPT를 공개하고, 캐나다 토론토에 신규 사무소 개설 및 현지 채용 계획을 발표했으며, 안전 사례(safety cases) 접근법에 대한 업데이트를 공유했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -701,16 +701,50 @@
         "openai-7bcfd617ed679f324479"
       ],
       "summary": "OpenAI는 최신 AI 역량을 활용한 프로그램 OpenAI Voyager를 비롯하여, 물리학 및 게임 개발에 적용된 GPT-Ada, 비즈니스 효율성을 높이는 GPT-6.3 Astra, 그리고 사이버 보안 전용 모델인 GPT-6.2 Cyber를 새롭게 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source_ids": [
+        "openai-485b3725f878d0a2ea3e",
+        "openai-bcb138e2775990be6991",
+        "openai-f0d10c2831494cc6f6ac"
+      ],
+      "summary": "OpenAI는 금융 서비스에 특화된 GPT-6.3 Astra 기반 ChatGPT를 선보였으며, AI 안전 관리 체계인 안전 사례 업데이트와 캐나다 토론토 지사 설립 등의 주요 소식을 발표했습니다."
     }
   ],
   "key_facts": [
-    "OpenAI Voyager는 기업과 연구자가 차세대 AI 기능에 접근하여 난제를 해결할 수 있도록 돕는 새로운 프로그램입니다.",
-    "물리학자들은 GPT-Ada의 도움을 받아 가속화되는 우주 모델링 및 표준 모형의 실시간 시뮬레이션 연구에서 진전을 이루었습니다.",
-    "OpenAI는 GPT-Ada를 활용하여 2주 만에 두 개의 게임(CRITTERZ 각색 및 Bite Size Town 자체 제작)을 개발했습니다.",
-    "Hebbia는 GPT-6.3 Astra를 도입하여 40% 더 적은 단계로 정확한 결과를 도출하고 있습니다.",
-    "OpenAI는 취약점 연구 및 바이너리 리버스 엔지니어링을 위한 새로운 사이버 보안 모델 GPT-6.2 Cyber를 Daybreak Red를 통해 조기 액세스로 공개했습니다."
+    "금융 서비스용 새로운 ChatGPT는 GPT-6.3 Astra를 탑재하여 강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구 및 확장된 금융 데이터를 제공합니다.",
+    "OpenAI는 훈련 실행 시기나 중단 여부를 결정하기 위해 정렬, 격리 및 모니터링을 평가하는 안전 사례를 활용합니다.",
+    "OpenAI는 캐나다 토론토에 사무소를 열고 현지 채용을 진행하며, 캐나다 기업들이 재고 관리 및 재무 문서 검토에 AI를 활용하고 있음을 소개했습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source_ids": [
+        "openai-485b3725f878d0a2ea3e",
+        "openai-bcb138e2775990be6991",
+        "openai-f0d10c2831494cc6f6ac"
+      ],
+      "summary": "캐나다 토론토 신규 사무소 개설 및 현지 채용 계획 발표"
+    },
+    {
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source_ids": [
+        "openai-485b3725f878d0a2ea3e",
+        "openai-bcb138e2775990be6991",
+        "openai-f0d10c2831494cc6f6ac"
+      ],
+      "summary": "안전 사례(safety cases) 관리 및 훈련 실행 접근법 업데이트 발표"
+    },
+    {
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source_ids": [
+        "openai-485b3725f878d0a2ea3e",
+        "openai-bcb138e2775990be6991",
+        "openai-f0d10c2831494cc6f6ac"
+      ],
+      "summary": "GPT-6.3 Astra 기반의 금융 서비스용 ChatGPT 기능 확장"
+    },
     {
       "published_at": "2026-12-21T14:00:00+00:00",
       "source_ids": [
@@ -732,39 +766,6 @@
         "openai-7bcfd617ed679f324479"
       ],
       "summary": "사이버 보안 및 리버스 엔지니어링을 위한 GPT-6.2 Cyber와 Daybreak Red 조기 액세스가 발표되었습니다."
-    },
-    {
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source_ids": [
-        "openai-9935b53850acd7226995",
-        "openai-446ffdd3202a17c57ae8",
-        "openai-7686e777aa8296aa1571",
-        "openai-8d12fe1fc95325c9ac77",
-        "openai-7bcfd617ed679f324479"
-      ],
-      "summary": "기업과 연구자 대상의 OpenAI Voyager 프로그램이 도입되었습니다."
-    },
-    {
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source_ids": [
-        "openai-9935b53850acd7226995",
-        "openai-446ffdd3202a17c57ae8",
-        "openai-7686e777aa8296aa1571",
-        "openai-8d12fe1fc95325c9ac77",
-        "openai-7bcfd617ed679f324479"
-      ],
-      "summary": "Hebbia의 GPT-6.3 Astra 도입 사례가 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source_ids": [
-        "openai-9935b53850acd7226995",
-        "openai-446ffdd3202a17c57ae8",
-        "openai-7686e777aa8296aa1571",
-        "openai-8d12fe1fc95325c9ac77",
-        "openai-7bcfd617ed679f324479"
-      ],
-      "summary": "GPT-Ada를 활용한 차세대 게임 개발 사례(CRITTERZ, Bite Size Town)가 발표되었습니다."
     }
   ],
   "seen_hashes": [
@@ -803,6 +804,7 @@
     "26847aaf596f24cd9ef4dbe3da5975c957687b0d4567ad856c1314aaaf6f7217",
     "27890fe0d2926ff9d0a3e6c5ddf876fcabd5c713dc19910ca5e0a0d8cb8d3810",
     "28dfe1fc07b1686164cf6c6ecb2802cb3e0abde61e25422442e5a04d7e6f8537",
+    "292e11cbabe1f0cb33499bc67d149ffd32e9d432d6957a807d58bdd9aa55df56",
     "29b92c1f5c2e2ea91b9175563bd2047641efd938584acf0bc6a7c341fd3037ed",
     "2aac48a05cd79ccc46d75205d8e904d647e03e69ff89da11809cb3c556201abf",
     "2b3e12cb9d7455307ac91c9cf4693b41b8e4bd861a9c045711a6184d48259f50",
@@ -880,6 +882,7 @@
     "792ad46774cb8b2bca6a0792f965672c9220429163e6cdfd36ab1b2270655765",
     "7a3b160516d339624806bb902f8da225cabf550e6a464a5e11f3db58fad4fc7d",
     "7b0998feb986630c353ea69fc70f9eae3419419719ce9571158a4083031e1a8a",
+    "7bb00484bb43c6a2e903b819cb052ede489617e1d97251a4070d452e5dba9939",
     "7c8932bb544e4d56c9887104de9351f5fa07a22ba815208730bc6aaab8e62875",
     "7e0d43fccd20430eeec388f37f6bde346aa90195b58c9e254ecdcc7a71681bbb",
     "7e2cea82fc626b90fef309e59b73e5270efaa62f50d402768d1089b7be5d92df",
@@ -962,6 +965,7 @@
     "ca132ab622250535a56242db73f75e73d7d3d571b59942c802d2c061b82f18f0",
     "cdb1f58bcbc6981aa685f3d301e1500d122a21b9f439ace0b50d7a3379094efe",
     "ce04fd7a964d5d596076b142987bc6215c70c83d85f26d0c2ad37cafcd2ec139",
+    "cea652730f1292653dfa110ff8a7bf39c97a03d911a62b35a782f45978716246",
     "ceb9c9ce83118afc0ee1368f7a4098dfd98990f56ef520825b407c617e96711d",
     "ceeb0818d1d3f99857bc04f3c702fb9e46be74ede59da5e3f7420a0a071b735c",
     "d0ad00f6ddc85b8daa7351c84e75b15be5c6765fcdea3cb0882a864fb51fb52c",
@@ -1020,23 +1024,21 @@
 
 ## 현재 상태
 
-OpenAI는 새로운 AI 프로그램인 OpenAI Voyager를 공개하고, 물리학 문제 해결에 기여하는 GPT-Ada, 게임 개발에 활용된 사례, 그리고 사이버 보안 모델인 GPT-6.2 Cyber와 GPT-6.3 Astra를 발표했습니다.
+OpenAI는 GPT-6.3 Astra를 탑재한 금융 서비스용 새로운 ChatGPT를 공개하고, 캐나다 토론토에 신규 사무소 개설 및 현지 채용 계획을 발표했으며, 안전 사례(safety cases) 접근법에 대한 업데이트를 공유했습니다.
 
 ## 핵심 정보
 
-- OpenAI Voyager는 기업과 연구자가 차세대 AI 기능에 접근하여 난제를 해결할 수 있도록 돕는 새로운 프로그램입니다.
-- 물리학자들은 GPT-Ada의 도움을 받아 가속화되는 우주 모델링 및 표준 모형의 실시간 시뮬레이션 연구에서 진전을 이루었습니다.
-- OpenAI는 GPT-Ada를 활용하여 2주 만에 두 개의 게임(CRITTERZ 각색 및 Bite Size Town 자체 제작)을 개발했습니다.
-- Hebbia는 GPT-6.3 Astra를 도입하여 40% 더 적은 단계로 정확한 결과를 도출하고 있습니다.
-- OpenAI는 취약점 연구 및 바이너리 리버스 엔지니어링을 위한 새로운 사이버 보안 모델 GPT-6.2 Cyber를 Daybreak Red를 통해 조기 액세스로 공개했습니다.
+- 금융 서비스용 새로운 ChatGPT는 GPT-6.3 Astra를 탑재하여 강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구 및 확장된 금융 데이터를 제공합니다.
+- OpenAI는 훈련 실행 시기나 중단 여부를 결정하기 위해 정렬, 격리 및 모니터링을 평가하는 안전 사례를 활용합니다.
+- OpenAI는 캐나다 토론토에 사무소를 열고 현지 채용을 진행하며, 캐나다 기업들이 재고 관리 및 재무 문서 검토에 AI를 활용하고 있음을 소개했습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 23일 04:00 — 캐나다 토론토 신규 사무소 개설 및 현지 채용 계획 발표 (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
+- 2026년 12월 23일 04:00 — 안전 사례(safety cases) 관리 및 훈련 실행 접근법 업데이트 발표 (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
+- 2026년 12월 23일 04:00 — GPT-6.3 Astra 기반의 금융 서비스용 ChatGPT 기능 확장 (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
 - 2026년 12월 21일 23:00 — 우주 모델링과 표준 모형 시뮬레이션을 지원하는 GPT-Ada가 소개되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
 - 2026년 12월 21일 23:00 — 사이버 보안 및 리버스 엔지니어링을 위한 GPT-6.2 Cyber와 Daybreak Red 조기 액세스가 발표되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
-- 2026년 12월 21일 23:00 — 기업과 연구자 대상의 OpenAI Voyager 프로그램이 도입되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
-- 2026년 12월 21일 23:00 — Hebbia의 GPT-6.3 Astra 도입 사례가 공개되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
-- 2026년 12월 21일 23:00 — GPT-Ada를 활용한 차세대 게임 개발 사례(CRITTERZ, Bite Size Town)가 발표되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
 
 ## 변경 이력
 
@@ -1116,3 +1118,4 @@ OpenAI는 새로운 AI 프로그램인 OpenAI Voyager를 공개하고, 물리학
 - 2026년 12월 18일 02:00 — OpenAI의 2026년 글로벌 선거 보고서 및 PerfectTed의 AI 활용 성공 사례가 새로 발표되었습니다. (출처: openai-87588e29dd0215bb9508, openai-a9e79e8ade0e86345d99)
 - 2026년 12월 18일 20:30 — 제공된 소스들을 바탕으로 OpenAI의 최신 연구 측정, Intelligent UI, GPT-Live-1.2, 그리고 기업 고객(Abundance Wealth Counselors, Qodo)의 AI 활용 사례 및 성능 개선 지표가 확인되었습니다. (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
 - 2026년 12월 21일 23:00 — OpenAI는 최신 AI 역량을 활용한 프로그램 OpenAI Voyager를 비롯하여, 물리학 및 게임 개발에 적용된 GPT-Ada, 비즈니스 효율성을 높이는 GPT-6.3 Astra, 그리고 사이버 보안 전용 모델인 GPT-6.2 Cyber를 새롭게 발표했습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
+- 2026년 12월 23일 04:00 — OpenAI는 금융 서비스에 특화된 GPT-6.3 Astra 기반 ChatGPT를 선보였으며, AI 안전 관리 체계인 안전 사례 업데이트와 캐나다 토론토 지사 설립 등의 주요 소식을 발표했습니다. (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
