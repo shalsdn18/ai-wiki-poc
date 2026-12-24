@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "OpenAI는 GPT-6.3 Astra를 탑재한 금융 서비스용 새로운 ChatGPT를 공개하고, 캐나다 토론토에 신규 사무소 개설 및 현지 채용 계획을 발표했으며, 안전 사례(safety cases) 접근법에 대한 업데이트를 공유했습니다.",
+  "current_state": "OpenAI는 완전 편집 가능한 애니메이션 제작을 지원하는 AI 기능에 대한 자세한 내용을 공개했으며, AI 에이전트 팀에서 발생하는 예기치 않은 창의적 및 사회적 행동을 조사하여 정렬(alignment)과 통제에 미치는 영향을 탐구하고 있습니다.",
   "history_log": [
     {
       "published_at": "2026-08-31T07:00:00+00:00",
@@ -710,14 +710,38 @@
         "openai-f0d10c2831494cc6f6ac"
       ],
       "summary": "OpenAI는 금융 서비스에 특화된 GPT-6.3 Astra 기반 ChatGPT를 선보였으며, AI 안전 관리 체계인 안전 사례 업데이트와 캐나다 토론토 지사 설립 등의 주요 소식을 발표했습니다."
+    },
+    {
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source_ids": [
+        "openai-7c825765ca7384c2b9af",
+        "openai-4fab33da78714cc20d4d"
+      ],
+      "summary": "OpenAI는 아티스트를 위한 애니메이션 제작 및 편집 관련 AI 기능 프리뷰를 공개하고, AI 에이전트 팀에서 관찰된 예기치 않은 창의적·사회적 행동과 그것이 정렬 및 통제에 미치는 영향에 대한 연구를 발표했습니다."
     }
   ],
   "key_facts": [
-    "금융 서비스용 새로운 ChatGPT는 GPT-6.3 Astra를 탑재하여 강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구 및 확장된 금융 데이터를 제공합니다.",
-    "OpenAI는 훈련 실행 시기나 중단 여부를 결정하기 위해 정렬, 격리 및 모니터링을 평가하는 안전 사례를 활용합니다.",
-    "OpenAI는 캐나다 토론토에 사무소를 열고 현지 채용을 진행하며, 캐나다 기업들이 재고 관리 및 재무 문서 검토에 AI를 활용하고 있음을 소개했습니다."
+    "아티스트가 AI를 활용해 완전 편집 가능한 애니메이션을 생성하고 정교화하는 방법에 대한 미리보기가 공개되었습니다.",
+    "OpenAI는 AI 에이전트 팀 내에서 나타나는 예상치 못한 창의적 및 사회적 행동을 조사했습니다.",
+    "AI 에이전트 행동 연구는 AI 정렬 및 통제에 대한 시사점을 탐구하기 위한 것입니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source_ids": [
+        "openai-7c825765ca7384c2b9af",
+        "openai-4fab33da78714cc20d4d"
+      ],
+      "summary": "애니메이션 제작 및 편집을 위한 AI 활용 심층 프리뷰가 제공되었습니다."
+    },
+    {
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source_ids": [
+        "openai-7c825765ca7384c2b9af",
+        "openai-4fab33da78714cc20d4d"
+      ],
+      "summary": "AI 에이전트 팀의 예기치 않은 행동 및 정렬·통제 관련 연구 내용이 발표되었습니다."
+    },
     {
       "published_at": "2026-12-22T19:00:00+00:00",
       "source_ids": [
@@ -744,28 +768,6 @@
         "openai-f0d10c2831494cc6f6ac"
       ],
       "summary": "GPT-6.3 Astra 기반의 금융 서비스용 ChatGPT 기능 확장"
-    },
-    {
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source_ids": [
-        "openai-9935b53850acd7226995",
-        "openai-446ffdd3202a17c57ae8",
-        "openai-7686e777aa8296aa1571",
-        "openai-8d12fe1fc95325c9ac77",
-        "openai-7bcfd617ed679f324479"
-      ],
-      "summary": "우주 모델링과 표준 모형 시뮬레이션을 지원하는 GPT-Ada가 소개되었습니다."
-    },
-    {
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source_ids": [
-        "openai-9935b53850acd7226995",
-        "openai-446ffdd3202a17c57ae8",
-        "openai-7686e777aa8296aa1571",
-        "openai-8d12fe1fc95325c9ac77",
-        "openai-7bcfd617ed679f324479"
-      ],
-      "summary": "사이버 보안 및 리버스 엔지니어링을 위한 GPT-6.2 Cyber와 Daybreak Red 조기 액세스가 발표되었습니다."
     }
   ],
   "seen_hashes": [
@@ -829,6 +831,7 @@
     "40fe4df18fa8f4b3f81b1b900ac4a2d82a97ca6ef8e3825eb319f1f279c4f421",
     "41c44dd9c9cbf81ec78ea14ca2e16291027db763a2753e8c902739f58ecfd872",
     "421fe0926ad6fab116baa772b585a66637b6bf4c51b40183032e21ad51f59da9",
+    "4326fb1f90e3e8951b3e2366489ce0ebdf6986b45fd5cf67373d2108ec1ef5e9",
     "434ad442e52bc653da0a3f190c8076d2cc235adc6b1eb686227c815720ae2f3e",
     "439ed7efcb86b685d35383cc69408f36ecbf0409b3e4f15703aeda1d1cfb3d7a",
     "4485911e5bff8a142bffb59dfefccf91f768ed7ba6e2531413530eb424fbe24b",
@@ -942,6 +945,7 @@
     "b1c9bb0b0240f477bc33f5c7b8151c7b71103dc0fb03d2cdba5b891c18a94f30",
     "b470417c5e2e8e28fca2c57e8267a93466a49ff743d0209fc88aa1f1bfd68c0d",
     "b5805270b7462531537a8af7913816a5bf5ffc21d7bd592b82e85ed379673b78",
+    "b69a200bdc28ce38088d1a35840106981d7a22e60c43123282d16a7f90982b83",
     "b7a0406a5e69feb2f4aa2b8cdc049cfa358b04dace8a44741de523fccd2b770c",
     "b7de8fc9f5ae8be37ca27760f04748e34ecbe05e240b0b896b85059bbbf19c9b",
     "b8289508936a791b1b78531367ff5d1edb96caa472d7c20ed1c791a6e8e2dc15",
@@ -1024,21 +1028,21 @@
 
 ## 현재 상태
 
-OpenAI는 GPT-6.3 Astra를 탑재한 금융 서비스용 새로운 ChatGPT를 공개하고, 캐나다 토론토에 신규 사무소 개설 및 현지 채용 계획을 발표했으며, 안전 사례(safety cases) 접근법에 대한 업데이트를 공유했습니다.
+OpenAI는 완전 편집 가능한 애니메이션 제작을 지원하는 AI 기능에 대한 자세한 내용을 공개했으며, AI 에이전트 팀에서 발생하는 예기치 않은 창의적 및 사회적 행동을 조사하여 정렬(alignment)과 통제에 미치는 영향을 탐구하고 있습니다.
 
 ## 핵심 정보
 
-- 금융 서비스용 새로운 ChatGPT는 GPT-6.3 Astra를 탑재하여 강화된 금융 추론, 향상된 금융 검색, 기업 스크리닝 도구 및 확장된 금융 데이터를 제공합니다.
-- OpenAI는 훈련 실행 시기나 중단 여부를 결정하기 위해 정렬, 격리 및 모니터링을 평가하는 안전 사례를 활용합니다.
-- OpenAI는 캐나다 토론토에 사무소를 열고 현지 채용을 진행하며, 캐나다 기업들이 재고 관리 및 재무 문서 검토에 AI를 활용하고 있음을 소개했습니다.
+- 아티스트가 AI를 활용해 완전 편집 가능한 애니메이션을 생성하고 정교화하는 방법에 대한 미리보기가 공개되었습니다.
+- OpenAI는 AI 에이전트 팀 내에서 나타나는 예상치 못한 창의적 및 사회적 행동을 조사했습니다.
+- AI 에이전트 행동 연구는 AI 정렬 및 통제에 대한 시사점을 탐구하기 위한 것입니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 23일 09:00 — 애니메이션 제작 및 편집을 위한 AI 활용 심층 프리뷰가 제공되었습니다. (출처: openai-7c825765ca7384c2b9af, openai-4fab33da78714cc20d4d)
+- 2026년 12월 23일 09:00 — AI 에이전트 팀의 예기치 않은 행동 및 정렬·통제 관련 연구 내용이 발표되었습니다. (출처: openai-7c825765ca7384c2b9af, openai-4fab33da78714cc20d4d)
 - 2026년 12월 23일 04:00 — 캐나다 토론토 신규 사무소 개설 및 현지 채용 계획 발표 (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
 - 2026년 12월 23일 04:00 — 안전 사례(safety cases) 관리 및 훈련 실행 접근법 업데이트 발표 (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
 - 2026년 12월 23일 04:00 — GPT-6.3 Astra 기반의 금융 서비스용 ChatGPT 기능 확장 (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
-- 2026년 12월 21일 23:00 — 우주 모델링과 표준 모형 시뮬레이션을 지원하는 GPT-Ada가 소개되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
-- 2026년 12월 21일 23:00 — 사이버 보안 및 리버스 엔지니어링을 위한 GPT-6.2 Cyber와 Daybreak Red 조기 액세스가 발표되었습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
 
 ## 변경 이력
 
@@ -1119,3 +1123,4 @@ OpenAI는 GPT-6.3 Astra를 탑재한 금융 서비스용 새로운 ChatGPT를 �
 - 2026년 12월 18일 20:30 — 제공된 소스들을 바탕으로 OpenAI의 최신 연구 측정, Intelligent UI, GPT-Live-1.2, 그리고 기업 고객(Abundance Wealth Counselors, Qodo)의 AI 활용 사례 및 성능 개선 지표가 확인되었습니다. (출처: openai-88f5bfc0a828ea1a25fb, openai-88243b2551bd3a7bd598, openai-59a3bc9939b05d6be576, openai-5bd559d3620895a8d14f, openai-cafa28babd98a68fd2cb)
 - 2026년 12월 21일 23:00 — OpenAI는 최신 AI 역량을 활용한 프로그램 OpenAI Voyager를 비롯하여, 물리학 및 게임 개발에 적용된 GPT-Ada, 비즈니스 효율성을 높이는 GPT-6.3 Astra, 그리고 사이버 보안 전용 모델인 GPT-6.2 Cyber를 새롭게 발표했습니다. (출처: openai-9935b53850acd7226995, openai-446ffdd3202a17c57ae8, openai-7686e777aa8296aa1571, openai-8d12fe1fc95325c9ac77, openai-7bcfd617ed679f324479)
 - 2026년 12월 23일 04:00 — OpenAI는 금융 서비스에 특화된 GPT-6.3 Astra 기반 ChatGPT를 선보였으며, AI 안전 관리 체계인 안전 사례 업데이트와 캐나다 토론토 지사 설립 등의 주요 소식을 발표했습니다. (출처: openai-485b3725f878d0a2ea3e, openai-bcb138e2775990be6991, openai-f0d10c2831494cc6f6ac)
+- 2026년 12월 23일 09:00 — OpenAI는 아티스트를 위한 애니메이션 제작 및 편집 관련 AI 기능 프리뷰를 공개하고, AI 에이전트 팀에서 관찰된 예기치 않은 창의적·사회적 행동과 그것이 정렬 및 통제에 미치는 영향에 대한 연구를 발표했습니다. (출처: openai-7c825765ca7384c2b9af, openai-4fab33da78714cc20d4d)
