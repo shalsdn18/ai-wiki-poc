@@ -1,6 +1,6 @@
 ---
 {
-  "current_state": "Melvin Johnson이 어두운 푸른 성운 배경 속에서 헬륨(Helium) 및 네온(Neon)을 포함한 Gemini 모델 카드들에 둘러싸여 미소 짓고 있는 초상화가 공개되었습니다.",
+  "current_state": "Google은 2026년 12월에 Gemini Titanium, Nano Banana 3, Lyria 4를 포함한 최신 AI 관련 소식과 60가지의 주요 발표 내용을 공개했습니다.",
   "history_log": [
     {
       "published_at": "2026-08-27T16:00:00+00:00",
@@ -398,13 +398,37 @@
         "gemini-c05100c725de54f9b182"
       ],
       "summary": "Google DeepMind의 Gemini 모델과 관련하여 멜빈 존슨의 초상화 및 관련 모델 카드(Helium, Neon)가 공개된 상태입니다."
+    },
+    {
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "source_ids": [
+        "gemini-cfa353ab78cfbcc42a22",
+        "gemini-e69ef195ac7c92080dfb"
+      ],
+      "summary": "Google 공식 블로그를 통해 2026년 12월 및 연간 주요 AI 발표 내용과 신규 모델인 Gemini Titanium, Nano Banana 3, Lyria 4에 대한 소식이 공개되었습니다."
     }
   ],
   "key_facts": [
-    "멜빈 존슨(Melvin Johnson)의 미소 짓는 초상화가 공개됨",
-    "초상화 배경에는 헬륨과 네온을 포함한 Gemini 모델 카드들이 포함되어 있음"
+    "Google은 2026년에 제품, 하드웨어, AI 런칭과 관련된 60가지의 주요 발표를 진행했습니다.",
+    "2026년 12월에 Frontier 및 창의적 모델과 함께 Gemini Titanium, Nano Banana 3, Lyria 4가 발표되었습니다."
   ],
   "recent_changes": [
+    {
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "source_ids": [
+        "gemini-cfa353ab78cfbcc42a22",
+        "gemini-e69ef195ac7c92080dfb"
+      ],
+      "summary": "Gemini Titanium, Nano Banana 3, Lyria 4 모델이 새롭게 언급 및 발표되었습니다."
+    },
+    {
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "source_ids": [
+        "gemini-cfa353ab78cfbcc42a22",
+        "gemini-e69ef195ac7c92080dfb"
+      ],
+      "summary": "2026년 한 해 동안 60가지의 주요 Google 발표 내용이 정리 및 공개되었습니다."
+    },
     {
       "published_at": "2026-12-22T19:20:00+00:00",
       "source_ids": [
@@ -425,22 +449,6 @@
         "gemini-bbc9f70e777a5d3f8d06"
       ],
       "summary": "Gemini Helium 모델이 공식 블로그를 통해 공개되었습니다."
-    },
-    {
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source_ids": [
-        "gemini-fca3793196762dbcd9dc",
-        "gemini-9c77a1b5e0b6291529fc"
-      ],
-      "summary": "과학자들의 AI 생성 아이디어 검증을 위한 신규 펀드 관련 소식이 추가되었습니다."
-    },
-    {
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source_ids": [
-        "gemini-fca3793196762dbcd9dc",
-        "gemini-9c77a1b5e0b6291529fc"
-      ],
-      "summary": "2026년 예술가들과 크리에이티브 도구에 대한 회고 내용이 추가되었습니다."
     }
   ],
   "seen_hashes": [
@@ -463,6 +471,7 @@
     "1c075f576c4c1a83a5f1160cf1e57ef62f20bb1a7da6fbc0e9a8d8681ddecddc",
     "205edede835e230f47bd9b48c99c2872a996df5ce983d0853dd693ad8122d2e1",
     "232ac1ecf683baf142febc1f331fb5ee1760f425f41e8c832357a01a5acbf6f2",
+    "24fc67ca5f93195652f3392e96cd8dc35af9f55d78f37b1fc5a8e9a424aa6df3",
     "25a006db28eb2cb6b57ad593e2de393aff31ddddde30c531cd65191f0a3eb10c",
     "262548d61629550daa97fd66c73dcecabbc60ee7fa5f57132376362a53af6240",
     "29492e345aec0e851b6b0dd6d8726acdae915b252096ef74c7dc2748c0bc6d5c",
@@ -536,6 +545,7 @@
     "e2885b8a993bc904afd97781e9e23a8f980fecfe83857a76d60570e3732563d8",
     "e70c4edc61206ec270998a84ecddb7db0eae932d5c8b20901f6e118bf3cdd172",
     "e73e9f12bfe22a4cb06a5ba8177ee4e55a51d7e572241d4e07c36448c3259aed",
+    "e7c6934e25fc60a2c3cab77e83e85685604c748272875bc202008fc30e8d8223",
     "e818521d1f56cb5af5080f61925c2a25aaa18a293d2ae2a0f644c734e7b54912",
     "ea9e209513ed1903904a7131f6b2f92cf1054c3677697c78b47661ca1974ba2c",
     "eed20851a650de03d0e4db00a8529d09da1ccb22f55738ac2a8214a3020e5619",
@@ -549,20 +559,20 @@
 
 ## 현재 상태
 
-Melvin Johnson이 어두운 푸른 성운 배경 속에서 헬륨(Helium) 및 네온(Neon)을 포함한 Gemini 모델 카드들에 둘러싸여 미소 짓고 있는 초상화가 공개되었습니다.
+Google은 2026년 12월에 Gemini Titanium, Nano Banana 3, Lyria 4를 포함한 최신 AI 관련 소식과 60가지의 주요 발표 내용을 공개했습니다.
 
 ## 핵심 정보
 
-- 멜빈 존슨(Melvin Johnson)의 미소 짓는 초상화가 공개됨
-- 초상화 배경에는 헬륨과 네온을 포함한 Gemini 모델 카드들이 포함되어 있음
+- Google은 2026년에 제품, 하드웨어, AI 런칭과 관련된 60가지의 주요 발표를 진행했습니다.
+- 2026년 12월에 Frontier 및 창의적 모델과 함께 Gemini Titanium, Nano Banana 3, Lyria 4가 발표되었습니다.
 
 ## 최근 변경 사항
 
+- 2026년 12월 30일 00:00 — Gemini Titanium, Nano Banana 3, Lyria 4 모델이 새롭게 언급 및 발표되었습니다. (출처: gemini-cfa353ab78cfbcc42a22, gemini-e69ef195ac7c92080dfb)
+- 2026년 12월 30일 00:00 — 2026년 한 해 동안 60가지의 주요 Google 발표 내용이 정리 및 공개되었습니다. (출처: gemini-cfa353ab78cfbcc42a22, gemini-e69ef195ac7c92080dfb)
 - 2026년 12월 23일 04:20 — Gemini 모델 카드 및 멜빈 존슨 관련 공식 블로그 콘텐츠가 공개됨 (출처: gemini-c05100c725de54f9b182)
 - 2026년 12월 22일 01:00 — 2026년 AI 활용 팁과 프롬프트 70가지 모음 배너 및 가이드 공개 (출처: gemini-f4ae65540302e79dac62)
 - 2026년 12월 19일 01:00 — Gemini Helium 모델이 공식 블로그를 통해 공개되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
-- 2026년 12월 18일 02:00 — 과학자들의 AI 생성 아이디어 검증을 위한 신규 펀드 관련 소식이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
-- 2026년 12월 18일 02:00 — 2026년 예술가들과 크리에이티브 도구에 대한 회고 내용이 추가되었습니다. (출처: gemini-fca3793196762dbcd9dc, gemini-9c77a1b5e0b6291529fc)
 
 ## 변경 이력
 
@@ -616,3 +626,4 @@ Melvin Johnson이 어두운 푸른 성운 배경 속에서 헬륨(Helium) 및 �
 - 2026년 12월 19일 01:00 — Gemini Helium 모델의 출시와 관련된 발표 내용이 확인되었습니다. (출처: gemini-bbc9f70e777a5d3f8d06)
 - 2026년 12월 22일 01:00 — Google 공식 블로그에서 2026년도 AI 및 기술 활용을 위한 70가지 유용한 팁과 프롬프트를 발표했습니다. (출처: gemini-f4ae65540302e79dac62)
 - 2026년 12월 23일 04:20 — Google DeepMind의 Gemini 모델과 관련하여 멜빈 존슨의 초상화 및 관련 모델 카드(Helium, Neon)가 공개된 상태입니다. (출처: gemini-c05100c725de54f9b182)
+- 2026년 12월 30일 00:00 — Google 공식 블로그를 통해 2026년 12월 및 연간 주요 AI 발표 내용과 신규 모델인 Gemini Titanium, Nano Banana 3, Lyria 4에 대한 소식이 공개되었습니다. (출처: gemini-cfa353ab78cfbcc42a22, gemini-e69ef195ac7c92080dfb)
